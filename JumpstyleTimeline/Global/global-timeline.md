@@ -116,6 +116,10 @@ Add your Nation's information.
 #### 1998 🇫🇷 : 
 - **January**:
   - Jump naturally spreads to France, where Belgium acts like a bridge for Netherlands and vice versa.
+- **March 28**:
+  - [DJ Da Rick's “Attention”, released on Jumper Records in 1997, enters the Flemish Ultratop on March 28, 1998, and goes on to peak at number 12. The chart entry establishes radio-era reach for the new label before the better-known 1999 hits.](https://www.ultratop.be/nl/song/5cc78/DJ-Da-Rick-Attention) <!-- jun-event:274 -->
+- **October 31**:
+  - [Da Rick's “Bill & Monica” enters the Flemish singles chart, spends 13 weeks on the list and peaks at number nine. Jumper Records lists the vinyl in its 1998 catalogue.](https://www.ultratop.be/nl/song/5740c/Da-Rick-Bill-%26-Monica) [Label catalogue.](https://www.jumperrecords.com/history) <!-- jun-event:275 -->
 - **During 1998**:
   - The [2025 community review](global-review.md) also records Skïen circulating across the Belgian-Dutch border during this period, while treating the precise route and month as unresolved.
 
@@ -151,6 +155,12 @@ Add your Nation's information.
   - [Jumpstyle undergoes a period of growth in Belgium and Northern France, with new upbeat sounds. The genre became a counter-movement to Hardstyle gaining traction in the Netherlands, getting more melodic.](https://www.youtube.com/watch?v=Sk_xD1_OlSg)
 - **During 2002**:
   - [Coone releases his first EP, "Protect the Innocent", an early milestone in the career of the Belgian producer who would become one of the genre's central figures.](https://music.apple.com/us/artist/coone/218861949)
+
+---
+
+#### 2003 🇧🇪 :
+- **During 2003**:
+  - [DJ Furax's “Big Orgus” becomes a Belgian club hit. In an interview about the Liège scene, Furax identifies the hit version as a new mix of an earlier trance track. The chronology records the 2003 crossover without assigning that year to the earliest version.](https://www.boulettesmagazine.be/?p=10701) [Record listing.](https://www.swedishcharts.com/showitem.asp?cat=s&interpret=DJ+Furax+vs.+Redshark&titel=Big+Orgus) [Later audio published on the artist's official channel.](https://www.youtube.com/watch?v=qqDLTk6Hu9k) <!-- jun-event:276 -->
 
 ---
 
@@ -221,9 +231,13 @@ Add your Nation's information.
   - [One of the most famous Duo Jump's videos, is released to promote belgian-jumpstyle.com. It is already possible to see hardjump moves being performed.](https://youtu.be/IUbh_FCo8QU?si=Fs3egYB4yKgmQ5Rb)
   - [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall)
   - [On March 31, VPRO's 3voor12 devotes a radio hour to Jumpstyle and reports that Dutch teenagers Jesse and Rick had begun learning from shared videos in October 2006; roughly ten clips had already accumulated about 600,000 views.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html)
+- **March 14 (broadcast)**:
+  - [Dutch current-affairs programme EenVandaag covers Jumpstyle, an early example of national television documenting the jumpen craze as it was unfolding.](https://eenvandaag.avrotros.nl/artikelen/jump-31815) <!-- jun-event:277 -->
 - **April**:
   - The Germans create meetings focused on the massive MultiJump, the first meeting takes place in Berlin and around this time the dance officially migrates to digital via YouTube, becoming famous globally.
   - [On April 25, VPRO reports that clubs in Amsterdam, Rotterdam and The Hague were considering restrictions on Jumpstyle because crowded-floor collisions had become common, evidence of the dance's rapid mainstream saturation.](https://3voor12.vpro.nl/artikelen/jump-adepten-snappen-niks-van-jumpstyle-verbod)
+- **April 19 (photograph)**:
+  - [A production photo shows the Dutch television satire Koefnoen staging Jumpstyle with actors impersonating three cabinet politicians in The Hague. It documents the dance's use in public satire during the Dutch craze.](https://commons.wikimedia.org/wiki/File:Koefnoen_jumpstyle.jpg) <!-- jun-event:278 -->
 - **May**:
   - The Jumpstyle Polska league is created, and Cebul is the first jumper to gain notoriety, along with Rumun (also known by his DJ name: Freakaz, who made great music for the community) and Queyd, taking part in the first meeting recorded in Poland.
   - [Google search interest for `Jumpstyle` reaches its historical peak, reflecting the height of the online discovery wave.](https://knowyourmeme.com/memes/jumpstyle)
@@ -250,6 +264,8 @@ Add your Nation's information.
   - [Scooter releases the album `Jumping All Over the World`, pairing Jumpstyle-oriented music with choreography and giving the style a major international pop vehicle.](https://music.apple.com/us/album/jumping-all-over-the-world/1692324761)
 - **December 7**:
   - [The first European Jump Masters is held at Sotto's in Zottegem, Belgium; the organizer's following-edition film confirms that jumpers from Belgium, France and the Netherlands took part.](https://partyflock.nl/news_comment%3A392898) [The retrospective organizer film preserves the cross-border participation record.](https://www.dailymotion.com/video/x5utfv)
+- **December 8**:
+  - [Footage titled “1. Jumpstyle Meeting in Berlin” gives December 8 as the date of the gathering and was uploaded December 9. The numbering is the uploader's title; the clip establishes a dated Berlin meeting.](https://www.youtube.com/watch?v=U7S8venJ6B0) <!-- jun-event:279 -->
 - **During 2007**:
   - [Jeckyll & Hyde's "Freefall" becomes the only Jumpstyle track to reach number one in the Dutch Top 40; Patrick Jumpen's "Holiday" peaks at number five.](https://www.top40.nl/nieuws-nieuws-back-to-the-zeros-wat-was-hot)
   - [The compilation `Jumping Is Not a Crime 2007, Vol. 1` turns the community slogan into a commercial series and collects music by DJ Pat B, Coone, Binum, Jeckyll & Hyde and other scene artists.](https://www.muziekweb.nl/Link/JK139940/Jumping-is-not-a-crime-2007-vol-1)
@@ -297,6 +313,8 @@ Add your Nation's information.
   - [Jumpstyle Switzerland's official archive records the first Swiss Jumpstyle Meeting at Globus and the Museum für Gestaltung in Zürich, beginning at 14:00.](https://www.jump-style.ch/jumpstyleswitzerland/Event/Index/2008)
 - **November 22**:
   - [France Jumpstyle's event film documents the second European Jump Masters at Sotto's in Zottegem, preserving another organized link between the French and Belgian scenes.](https://www.dailymotion.com/video/x7l1g0)
+- **November 2 (upload)**:
+  - [A copy of Olympikus's Brazilian commercial featuring Jumpstyle is published online. The upload documents the 2008 advertising campaign; the national meeting remembered by the Brazilian community is separately recorded in 2009.](https://www.youtube.com/watch?v=tXq1O-RtMqs) <!-- jun-event:280 -->
 - **December**:
   - [A major Krakow meeting gathers jumpers from across Poland; footage preserves the scale of the Polish scene as Ownstyle and competitive formats take shape.](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB)
   - [The preview for the First Russian Jumpstyle League is uploaded on December 10, documenting that the national online competition was already underway before the end of 2008.](https://www.youtube.com/watch?v=bEzrZSwCEnM)
@@ -323,10 +341,14 @@ Add your Nation's information.
   - [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/)
 - **March 7**:
   - [Jumpsession Bremen Vol. 6 takes place at the Bremer Dom, followed by the X-Flowsion Part IV afterparty; the official aftermovie was published on March 20.](https://www.youtube.com/watch?v=WDaI-8tSG60)
+- **March 14–October 3**:
+  - [Jumpstyle Switzerland's 2009 calendar lists numbered Swiss Jumpstyle and Hardstyle meetings in Zürich on March 14, Aarau on June 13 and Bern on October 3, tracing the series beyond its 2008 opening in Zürich.](https://www.jump-style.ch/jumpstyleswitzerland/Event/Index/2009) <!-- jun-event:293 -->
 - **April**:
   - [The shoe brand Olympikus invests in a sneaker model aimed at Jumpstyle, organizing the largest national Jumpstyle meeting in Brazil through Orkut together with the Jumpstyle Brasil community.](https://www.youtube.com/watch?v=B4FP-ACzWks)
 - **April 18–19**:
   - [Hardjump.lt announces a Kaunas Jump Meeting at Dainų slėnis for April 18, while its later official-video post identifies the gathering as April 19; the surviving Lithuanian sources therefore leave the exact day unresolved.](https://web.archive.org/web/20090531032444/http://www.hardjump.lt/index.php?option=com_content&view=category&layout=blog&id=48&Itemid=97&lang=) [The official film preserves the meeting itself.](https://www.youtube.com/watch?v=3ufg2AcCzPM)
+- **April 20 (publication)**:
+  - [Folha de Londrina reports on Brazilian Jumpstyle dancers exchanging material through YouTube, Orkut and MSN. It records RafaJumpen's High Jumpers as an 18-member crew and explains the “feat” format for combining independently filmed performances.](https://www.folhadelondrina.com.br/cadernos-especiais/balancou-gravou-postou-680084.html) <!-- jun-event:281 -->
 - **May**:
   - [The most famous virtual meeting of all time is held in Berlin.](https://www.youtube.com/watch?v=iWRolPgp9JY)
 - **May 23**:
@@ -376,7 +398,7 @@ Add your Nation's information.
   - [Dance Generation USA publishes `Binda Jump Style Promo`, documenting Connecticut jumper Binda in the United States; no separate recording date survives, so the YouTube upload date is used.](https://youtu.be/YLgdoXLyab8)
 - **April**:
   - From 2010 onwards, Russia and Poland emerged as the biggest powers in Jumpstyle, definitively tracing its destiny and evolution. The leagues became increasingly international and more serious and consequently the rivalries too. Here the competitiveness evolved the jumpstyle in the repertoire of tricks (maneuvers) to be performed and each one developed their own style following the bases.
-  - [A Prague Jumpstyle gathering at Hřiště hrdinů is documented by a video published on April 19; because no separate event date is stated, the upload date is used.](https://youtu.be/hx0jyzKvTTo)
+  - The former Prague attribution for this date is unresolved. The [video previously cited for Prague](https://youtu.be/hx0jyzKvTTo) uses the Hungarian title “JumpStyle Találkozó Hősök Terénél” and does not establish a Czech event. The 2013 film below supplies separate documentation of the Prague scene.
 - **May**:
   - [France develops a distinct competitive generation around figures such as Spiady and Rey'Steal, whose videos carry French technique, spins and style into international leagues.](https://youtu.be/1uTKW-AYsr4?si=m-qe5D1zRxad6ncw)
   - The [2025 community review](global-review.md) records Spiady founding HardSexionAddicted (HSA) around February–March and the team's rivalry with Jumperz Evolution.
@@ -404,6 +426,8 @@ Add your Nation's information.
 - **February**:
   - These were outstanding years for jumpers who would influence an entire generation, Kamill, Effect, Kadze and Xardas. Patrick Jumpen admires Polish Jumping and travels to Poznan with Dion Teurlings for a national meeting.
   - [An International Meet Up in Bilbao brings together jumpers from Brazil, France and Spain; because no event date is stated, the February 6 upload date is used.](https://youtu.be/5fRHXHdWSnI)
+- **February 26 (publication)**:
+  - [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- jun-event:282 -->
 - **March**:
   - [Russian jumpers unite at a famous dance studio to record the video that would be one of the most famous over Jumpstyle in YouTube. They're dancing to Noisecontrollers - Confucius.](https://www.youtube.com/watch?v=xQIGg9rXsb0)
 - **April**:
@@ -490,6 +514,8 @@ Add your Nation's information.
   - [Ownstylerz.ID holds its second Indonesian Jump Meeting, continuing the organized Jakarta-area community documented the previous year.](https://youtu.be/Xx5RLkz2mK0)
 - **July 26**:
   - [An Argentina Jumpstyle Meeting takes place at Puerto Madero in Buenos Aires; because no separate event date is stated, the upload date is used.](https://youtu.be/YhvNyxMt9Ng)
+- **Early September**:
+  - [The first local Jumpstyle gathering in Tuczępy, Poland, closes the youth project “Skacząc w dorosłość”. Its participant report names visiting dancers from Piekary Śląskie, Katowice, Bielsko-Biała, Kraków and Pabianice; the Piekary youth centre confirms Total Monkey Squad attended.](https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf) [Youth centre record.](https://mdk2.piekary.pl/page/96/) <!-- jun-event:283 -->
 - **During 2015**:
   - [Jumpstylers.ru preserves a dedicated Russian Jumpstyle League 2015 index as well as the fourth Russian championship, showing that the competitive archive remained active well beyond its first wave.](https://jumpstylers.ru/site-map.html)
   - The [2025 community review](global-review.md) records Kuba and Jacopo in Italy taking over organization of the World Jumpstyle League.
@@ -500,11 +526,14 @@ Add your Nation's information.
 #### 2016 🇧🇷 🌎 : 
 - **January**:
   - Mreaggle decides to return and invites Dourado, they start practicing together at school and try to rescue the old guard of Jumpstyle to hold meetings.
+- **July (reported July 11–12)**:
+  - [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- jun-event:284 -->
 - **August 7**:
   - [The second Jump Meeting in Toluca, Mexico, is preserved by its organizers; because no separate event date is stated, the upload date is used.](https://youtu.be/y3PsWBdDMCs)
 - **August 27**:
   - [Gliwice hosts a nationwide Polish Jumpstyle meeting organized by JumpIsLife, with workshops, a tournament and teams travelling from cities including Łódź, Pabianice, Poznań, Kraków and Olsztyn.](https://gliwice.eu/wydarzenia/kulturalne/2016-08-27/i-ogolnopolski-zlot-jumpstyle-w-gliwicach)
 - **During 2016**:
+  - [A ten-minute version of (LA)HORDE's “To Da Bone” earns second prize at Danse Élargie in Paris. The Ballet National de Marseille identifies that work as the first part of the full-length 2017/18 production.](https://www.ballet-de-marseille.com/en/activites/to-da-bone) [The collective's teaser.](https://www.youtube.com/watch?v=s9leiul63ic) <!-- jun-event:285 -->
   - The [2025 community review](global-review.md) records Jelle's visibility through the Jumpers Versus Project in the Netherlands and Smaill's Ukrainian `golden year` videos, some of which were later deleted.
 
 ---
@@ -542,6 +571,8 @@ Add your Nation's information.
   - Another meeting will take place in December at Ibirapuera with the presence of old-school jumpers from all over the country who have not appeared for years, such as Kaykee and Rafa3l.
 - **February**:
   - A few more videos of Mreaggle and Dourado are released, now including LuFe, the new FBS member.
+- **April 13**:
+  - [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- jun-event:286 -->
 - **April 21**:
   - [VEED'S marks its sixth CDMX meeting and sixth year in Jumpstyle; because no separate event date is stated, the upload date is used.](https://youtu.be/kMkB08ZXo1k)
 - **September 14**:
@@ -590,6 +621,8 @@ Add your Nation's information.
   - Travsz is Global champion for the WJL against Ivi.
 - **May 13**:
   - [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival)
+- **August 7**:
+  - [Mr. Polska, Natte Visstick and Vieze Asbak release “Polska Jumpstyle”. The distributor's listing dates the release to August 7, 2023, one day after the public YouTube upload.](https://www.youtube.com/watch?v=sAY4KVtsTUE) <!-- jun-event:287 -->
 - **August**:
   - [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto)
 
@@ -606,7 +639,7 @@ Add your Nation's information.
 - **March**:
   - Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw.
 - **March 27**:
-  - [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792)
+  - [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00)
 - **April**:
   - New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood.
 
@@ -658,6 +691,8 @@ Add your Nation's information.
 #### 2026 🇧🇪 🇩🇪 🇵🇱 🇷🇺 🌎 :
 - **January**:
   - [Da Rick officially revives Jumper Records in Belgium with new releases, events and an active catalogue, reconnecting the label that helped name the sound in 1997 with a new global audience.](https://www.jumperrecords.com/)
+- **April 24**:
+  - [“Polska Jumpstyle VIP” revisits the 2023 single with the same credited trio. The artist channel lists April 24 as the release date and its public video was posted April 23.](https://www.youtube.com/watch?v=YctK0i45tDA) <!-- jun-event:288 -->
 - **April 25**:
   - [The TAF German Jumpstyle Championship in Lehrte records roughly 300 starts and crowns 13 national champions; teams travel from several cities and the event closes with a community mass jump.](https://www.lehrtersv.de/tsa-aktuelles/1062-taf-deutsche-meisterschaft-jumpstyle-und-deutschland-cup-shuffle-lehrte-praesentiert-sich-als-top-ausrichter)
 - **May 1**:
@@ -666,5 +701,13 @@ Add your Nation's information.
   - [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/)
 - **July 13–26**:
   - [TOPJUMPERZ League 2026 reaches the 1/8 finals; the remaining competitors are asked to publish two complementary solo submissions, assessed for technique, variety, energy, style and on-beat execution.](https://www.youtube.com/watch?v=sgtaBNigIM8)
+- **August 3 (publication)**:
+  - [TOPJUMPERZ publishes an official compilation of ten July 2026 league solos, preserving participants' performances as a separate record from the competition bracket.](https://topjumperz.com/videos/) <!-- jun-event:289 -->
+- **October 30**:
+  - [Natte Visstick releases the five-track EP “Jumpstyle Revolution” on 4 THE PEOPLE. Its track “Energy” with RomancePlanet connects the new release to artists associated with the online revival.](https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800) [Artist's release links.](https://linktr.ee/nattevisstick) <!-- jun-event:290 -->
+- **October 31**:
+  - [B2S brings Pussy Lounge back to Rotterdam Ahoy for its 25th anniversary. The announced line-up includes Pat B, Dr. Rude and Ruthless; the production partner's recap confirms the Rotterdam date. The event covered multiple harder styles.](https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete) [Production recap.](https://www.backbone-international.com/portfolio/pussy-lounge-2026/) <!-- jun-event:291 -->
+- **November 8–18 (judging window)**:
+  - [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- jun-event:292 -->
 
 ---

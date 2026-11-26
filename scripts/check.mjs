@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { markdownLinks, parseGlobalTimeline } from "./lib/timeline.mjs";
+import { youtubeId } from "./lib/search.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -23,6 +25,7 @@ const requiredFiles = [
   "data/country-research.json",
   "data/global-event-countries.json",
   "data/source-registry.json",
+  "data/video-index.json",
   "llms.txt",
   "JumpstyleTimeline/Global/global-timeline.md",
 ];
@@ -87,6 +90,21 @@ if (fs.statSync(resolve("assets/jun-logo.png")).size < 10_000)
 const globalTimeline = read("JumpstyleTimeline/Global/global-timeline.md");
 if (globalTimeline.includes("[Event or Contribution 1](#)"))
   errors.push("Global timeline contains legacy placeholders");
+const events = parseGlobalTimeline(globalTimeline).events;
+const eventIds = new Set(events.map(({ id }) => id));
+const videoIndex = readJson("data/video-index.json");
+const sourceVideos = new Set([
+  ...events.flatMap(({ markdown }) => [...markdownLinks(markdown)].map(({ url }) => youtubeId(url))),
+  ...sources.sources.map(({ url }) => youtubeId(url)),
+]);
+if (videoIndex.schemaVersion !== 1 || !/^\d{4}-\d{2}-\d{2}$/.test(videoIndex.lastChecked))
+  errors.push("Invalid public video index metadata");
+for (const [id, { title, channel }] of Object.entries(videoIndex.videos)) {
+  if (!sourceVideos.has(id) || !title || !channel) errors.push(`Invalid or orphaned video in the public index: ${id}`);
+}
+for (const source of sources.sources) {
+  if (source.recordIds?.some((id) => !eventIds.has(id))) errors.push(`Unknown record ID in source ${source.id}`);
+}
 
 const gitignore = read(".gitignore");
 if (

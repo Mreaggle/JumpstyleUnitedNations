@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-08-10",
+  "lastReviewed": "2026-11-26",
   "sources": [
     {
       "id": "jumper-records",
@@ -793,6 +793,508 @@
       "countries": ["NL"],
       "status": "verified",
       "url": "https://www.q-dance.com/en/static/hardstyle"
+    },
+    {
+      "id": "ultratop-attention",
+      "type": "official-chart",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.ultratop.be/nl/song/5cc78/DJ-Da-Rick-Attention",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "274"
+      ],
+      "eventDate": "1998-03-28"
+    },
+    {
+      "id": "ultratop-bill-monica",
+      "type": "official-chart",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.ultratop.be/nl/song/5740c/Da-Rick-Bill-%26-Monica",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "275"
+      ],
+      "eventDate": "1998-10-31"
+    },
+    {
+      "id": "jumper-records-catalogue",
+      "type": "official-label",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.jumperrecords.com/history",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "274",
+        "275"
+      ]
+    },
+    {
+      "id": "furax-big-orgus-interview",
+      "type": "first-person-interview",
+      "language": "fr",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.boulettesmagazine.be/?p=10701",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "276"
+      ],
+      "eventDate": "2003"
+    },
+    {
+      "id": "furax-big-orgus-catalogue",
+      "type": "public-release-catalogue",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.swedishcharts.com/showitem.asp?cat=s&interpret=DJ+Furax+vs.+Redshark&titel=Big+Orgus",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "276"
+      ],
+      "eventDate": "2003"
+    },
+    {
+      "id": "furax-big-orgus-artist-audio",
+      "type": "official-release",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=qqDLTk6Hu9k",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "276"
+      ],
+      "uploadDate": "2026-05-07",
+      "publicationDate": "2026-05-08"
+    },
+    {
+      "id": "eenvandaag-jump-2007",
+      "type": "broadcast-archive",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://eenvandaag.avrotros.nl/artikelen/jump-31815",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "277"
+      ],
+      "publicationDate": "2007-03-14"
+    },
+    {
+      "id": "koefnoen-jumpstyle-photo",
+      "type": "original-photograph",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://commons.wikimedia.org/wiki/File:Koefnoen_jumpstyle.jpg",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "278"
+      ],
+      "eventDate": "2007-04-19"
+    },
+    {
+      "id": "berlin-meeting-december-2007",
+      "type": "original-video",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=U7S8venJ6B0",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "279"
+      ],
+      "eventDate": "2007-12-08",
+      "uploadDate": "2007-12-09"
+    },
+    {
+      "id": "olympikus-jumpstyle-commercial",
+      "type": "archival-video",
+      "language": "pt-BR",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=tXq1O-RtMqs",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "280"
+      ],
+      "uploadDate": "2008-11-02"
+    },
+    {
+      "id": "folha-londrina-jumpstyle-2009",
+      "type": "contemporary-press",
+      "language": "pt-BR",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.folhadelondrina.com.br/cadernos-especiais/balancou-gravou-postou-680084.html",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "281"
+      ],
+      "publicationDate": "2009-04-20"
+    },
+    {
+      "id": "guadalajara-jump-lords-2011",
+      "type": "contemporary-press",
+      "language": "es",
+      "countries": [
+        "MX",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "282"
+      ],
+      "publicationDate": "2011-02-26"
+    },
+    {
+      "id": "tuczepy-youth-meeting-2015",
+      "type": "municipal-community-report",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "283"
+      ],
+      "eventDate": "2015-09"
+    },
+    {
+      "id": "piekary-tms-2015",
+      "type": "youth-centre-record",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://mdk2.piekary.pl/page/96/",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "283"
+      ],
+      "publicationDate": "2015-09-23"
+    },
+    {
+      "id": "kedzierzyn-kozle-meeting-2016",
+      "type": "contemporary-press",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://sbc.org.pl/Content/457778/26.pdf",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "284"
+      ],
+      "eventDate": "2016-07",
+      "publicationDate": "2016-07-12"
+    },
+    {
+      "id": "to-da-bone-ballet-record",
+      "type": "official-cultural-record",
+      "language": "en",
+      "countries": [
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.ballet-de-marseille.com/en/activites/to-da-bone",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "285"
+      ],
+      "eventDate": "2016"
+    },
+    {
+      "id": "to-da-bone-lahorde-teaser",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=s9leiul63ic",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "285"
+      ]
+    },
+    {
+      "id": "wojkowice-tournament-2019",
+      "type": "organizer-results",
+      "language": "pl",
+      "countries": [
+        "PL",
+        "UA"
+      ],
+      "status": "verified",
+      "url": "https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "286"
+      ],
+      "eventDate": "2019-04-13",
+      "publicationDate": "2019-04-24"
+    },
+    {
+      "id": "polska-jumpstyle-2023",
+      "type": "official-release",
+      "language": "en",
+      "countries": [
+        "NL",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=sAY4KVtsTUE",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "287"
+      ],
+      "eventDate": "2023-08-07",
+      "uploadDate": "2023-08-06"
+    },
+    {
+      "id": "d-stroyer-official-video",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=AxL1BJcTx00",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "249"
+      ],
+      "uploadDate": "2024-03-27"
+    },
+    {
+      "id": "polska-jumpstyle-vip-2026",
+      "type": "official-release",
+      "language": "en",
+      "countries": [
+        "NL",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=YctK0i45tDA",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "288"
+      ],
+      "eventDate": "2026-04-24",
+      "uploadDate": "2026-04-23"
+    },
+    {
+      "id": "topjumperz-july-solos-2026",
+      "type": "organizer-video-index",
+      "language": "en",
+      "countries": [
+        "RU",
+        "GLOBAL"
+      ],
+      "status": "verified",
+      "url": "https://topjumperz.com/videos/",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "289"
+      ],
+      "publicationDate": "2026-08-03"
+    },
+    {
+      "id": "natte-visstick-jumpstyle-revolution",
+      "type": "official-release",
+      "language": "en",
+      "countries": [
+        "NL",
+        "US"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "290"
+      ],
+      "eventDate": "2026-10-30"
+    },
+    {
+      "id": "pussy-lounge-2026-lineup",
+      "type": "official-event",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "291"
+      ],
+      "eventDate": "2026-10-31"
+    },
+    {
+      "id": "pussy-lounge-2026-recap",
+      "type": "production-partner-recap",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.backbone-international.com/portfolio/pussy-lounge-2026/",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "291"
+      ],
+      "eventDate": "2026-10-31"
+    },
+    {
+      "id": "topjumperz-final-bracket-2026",
+      "type": "organizer-results",
+      "language": "en",
+      "countries": [
+        "MX",
+        "PL",
+        "ES",
+        "ID",
+        "GLOBAL"
+      ],
+      "status": "verified",
+      "url": "https://topjumperz.com/league/?id=lg-d1",
+      "accessDate": "2026-11-26",
+      "recordIds": [
+        "292"
+      ],
+      "eventDate": "2026-09-25/2026-11-08",
+      "judgingDates": "2026-11-08/2026-11-18"
+    },
+    {
+      "id": "patrick-jumpen-english-tutorial",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QNNUDS_hgUk",
+      "accessDate": "2026-11-26",
+      "uploadDate": "2013-12-08"
+    },
+    {
+      "id": "switzerland-meetings-2009",
+      "type": "organizer-calendar",
+      "language": "de",
+      "countries": [
+        "CH"
+      ],
+      "status": "verified",
+      "url": "https://www.jump-style.ch/jumpstyleswitzerland/Event/Index/2009",
+      "recordIds": [
+        "293"
+      ],
+      "accessDate": "2026-11-26"
+    },
+    {
+      "id": "argentina-national-day-1-2017",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "AR"
+      ],
+      "status": "supported",
+      "url": "https://youtu.be/1MWGNirsNRg",
+      "recordIds": [
+        "217"
+      ],
+      "accessDate": "2026-11-26"
+    },
+    {
+      "id": "together-in-prague-film",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "CZ"
+      ],
+      "status": "supported",
+      "url": "https://youtu.be/48b5BNfX94o",
+      "recordIds": [
+        "195"
+      ],
+      "accessDate": "2026-11-26"
+    },
+    {
+      "id": "osaka-tasshi-meet",
+      "type": "original-video",
+      "language": "ja",
+      "countries": [
+        "JP"
+      ],
+      "status": "supported",
+      "url": "https://youtu.be/hrx4WNu1Rzg",
+      "recordIds": [
+        "224"
+      ],
+      "accessDate": "2026-11-26"
+    },
+    {
+      "id": "japan-sudden-meetup-2020",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "JP"
+      ],
+      "status": "supported",
+      "url": "https://youtu.be/cVOy9rEKXYU",
+      "recordIds": [
+        "233"
+      ],
+      "accessDate": "2026-11-26"
+    },
+    {
+      "id": "lepax-malaysian-meeting",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "MY"
+      ],
+      "status": "supported",
+      "url": "https://youtu.be/FjW2o8VJDoU",
+      "recordIds": [
+        "198"
+      ],
+      "accessDate": "2026-11-26"
     }
   ]
 }

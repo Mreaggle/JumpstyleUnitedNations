@@ -1145,7 +1145,7 @@
 
 #### 2010
 
-- **April**: [A Prague Jumpstyle gathering at Hřiště hrdinů is documented by a video published on April 19; because no separate event date is stated, the upload date is used.](https://youtu.be/hx0jyzKvTTo) <!-- global-event:156 -->
+- **April**: The former Prague attribution for this date is unresolved. The [video previously cited for Prague](https://youtu.be/hx0jyzKvTTo) uses the Hungarian title “JumpStyle Találkozó Hősök Terénél” and does not establish a Czech event. The 2013 film below supplies separate documentation of the Prague scene. <!-- global-event:156 -->
 
 #### 2011
 

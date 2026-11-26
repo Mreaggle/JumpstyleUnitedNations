@@ -1206,6 +1206,10 @@
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
+#### 2016
+
+- **During 2016**: [A ten-minute version of (LA)HORDE's “To Da Bone” earns second prize at Danse Élargie in Paris. The Ballet National de Marseille identifies that work as the first part of the full-length 2017/18 production.](https://www.ballet-de-marseille.com/en/activites/to-da-bone) [The collective's teaser.](https://www.youtube.com/watch?v=s9leiul63ic) <!-- global-event:285 -->
+
 #### 2017
 
 - **September 27**: [(LA)HORDE premieres "To Da Bone" at the Charleroi Dance Biennale with eleven jumpers recruited across Europe, bringing an internet-native Jumpstyle community onto a major contemporary-dance stage.](https://collectiflahorde.com/production/age-of-content) <!-- global-event:219 -->

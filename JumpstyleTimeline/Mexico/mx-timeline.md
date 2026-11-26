@@ -1143,6 +1143,10 @@
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
+#### 2011
+
+- **February 26 (publication)**: [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- global-event:282 -->
+
 #### 2012
 
 - **April**: A new internationally visible generation expands the map beyond Europe, including [Dany in Italy](https://youtu.be/RVzg5YvG6k0?si=M6SME41IskQXaMBB), [Walle in Mexico](https://youtu.be/yiLAYlTyR4g?si=SkabFusK1aK4gG9X), [Lauth in Chile](https://youtu.be/1_Z3f4ZFfxQ?si=4LoSb9p35vwbYG1E) and [Cosmic in Indonesia](https://youtu.be/dR5fJsl9dXw?si=5pJfj-LB-1AoaAD8). <!-- global-event:183 -->
@@ -1162,5 +1166,11 @@
 #### 2019
 
 - **April 21**: [VEED'S marks its sixth CDMX meeting and sixth year in Jumpstyle; because no separate event date is stated, the upload date is used.](https://youtu.be/kMkB08ZXo1k) <!-- global-event:227 -->
+
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **November 8–18 (judging window)**: [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- global-event:292 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

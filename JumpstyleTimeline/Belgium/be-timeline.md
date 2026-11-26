@@ -1186,6 +1186,8 @@
 #### 1998
 
 - **January**: Jump naturally spreads to France, where Belgium acts like a bridge for Netherlands and vice versa. <!-- global-event:030 -->
+- **March 28**: [DJ Da Rick's “Attention”, released on Jumper Records in 1997, enters the Flemish Ultratop on March 28, 1998, and goes on to peak at number 12. The chart entry establishes radio-era reach for the new label before the better-known 1999 hits.](https://www.ultratop.be/nl/song/5cc78/DJ-Da-Rick-Attention) <!-- global-event:274 -->
+- **October 31**: [Da Rick's “Bill & Monica” enters the Flemish singles chart, spends 13 weeks on the list and peaks at number nine. Jumper Records lists the vinyl in its 1998 catalogue.](https://www.ultratop.be/nl/song/5740c/Da-Rick-Bill-%26-Monica) [Label catalogue.](https://www.jumperrecords.com/history) <!-- global-event:275 -->
 - **During 1998**: The [2025 community review](global-review.md) also records Skïen circulating across the Belgian-Dutch border during this period, while treating the precise route and month as unresolved. <!-- global-event:031 -->
 
 #### 1999
@@ -1203,6 +1205,10 @@
 
 - **January**: [Jumpstyle undergoes a period of growth in Belgium and Northern France, with new upbeat sounds. The genre became a counter-movement to Hardstyle gaining traction in the Netherlands, getting more melodic.](https://www.youtube.com/watch?v=Sk_xD1_OlSg) <!-- global-event:039 -->
 - **During 2002**: [Coone releases his first EP, "Protect the Innocent", an early milestone in the career of the Belgian producer who would become one of the genre's central figures.](https://music.apple.com/us/artist/coone/218861949) <!-- global-event:040 -->
+
+#### 2003
+
+- **During 2003**: [DJ Furax's “Big Orgus” becomes a Belgian club hit. In an interview about the Liège scene, Furax identifies the hit version as a new mix of an earlier trance track. The chronology records the 2003 crossover without assigning that year to the earliest version.](https://www.boulettesmagazine.be/?p=10701) [Record listing.](https://www.swedishcharts.com/showitem.asp?cat=s&interpret=DJ+Furax+vs.+Redshark&titel=Big+Orgus) [Later audio published on the artist's official channel.](https://www.youtube.com/watch?v=qqDLTk6Hu9k) <!-- global-event:276 -->
 
 #### 2004
 

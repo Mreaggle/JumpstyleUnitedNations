@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://jumpstyle.com.br/JUN/"><img alt="Official museum" src="https://img.shields.io/badge/official_museum-jumpstyle.com.br%2FJUN-25b8f4"></a>
-  <a href="JumpstyleTimeline/Global/global-timeline.md"><img alt="Global timeline" src="https://img.shields.io/badge/global_timeline-259_records-69df43"></a>
-  <a href="data/source-registry.json"><img alt="Public sources" src="https://img.shields.io/badge/public_sources-84-25b8f4"></a>
+  <a href="JumpstyleTimeline/Global/global-timeline.md"><img alt="Global timeline" src="https://img.shields.io/badge/global_timeline-open-69df43"></a>
+  <a href="data/source-registry.json"><img alt="Public sources" src="https://img.shields.io/badge/public_sources-registry-25b8f4"></a>
   <a href="data/country-research.json"><img alt="National research" src="https://img.shields.io/badge/national_structure-250_archives-1677ff"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/Mreaggle/JumpstyleUnitedNations?color=ffffff"></a>
   <a href="https://github.com/Mreaggle/JumpstyleUnitedNations/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Mreaggle/JumpstyleUnitedNations?color=69df43"></a>
@@ -100,6 +100,20 @@ from the parsed detailed records and fail if the site copy or source manifest
 differs. After a timeline update reaches `main`, dispatch
 `jun-timeline-updated` (or manually run the Pages workflow) in
 `Mreaggle/jumpstylebrasil`; never change the front-end number by hand.
+
+## Research tools
+
+Use `npm run research -- coverage --from 1991 --to 2026` to find thin
+years and distinguish cited records from entries awaiting a public link.
+`npm run research -- plan --from 1991 --to 2026` generates multilingual search
+queries by era. `npm run research -- search 'encontro Brasil' --country BR`
+searches the timeline and source registry with the same language matching as
+the public museum. Use `search --url <URL>` to check for an existing source,
+including a video shared through a shortened YouTube link. See the
+[November research notes](docs/RESEARCH_STATUS.md) for the last pass.
+
+`npm run research:videos` refreshes the public player index using YouTube's
+oEmbed endpoint. The published archive keeps source links alongside any player.
 
 ## License
 

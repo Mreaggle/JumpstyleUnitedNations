@@ -1,6 +1,44 @@
 # Research Status
 
-Last reviewed: 2026-07-16
+Last reviewed: 2026-11-26
+
+## November 2026 research pass
+
+The archive went from 273 to 293 detailed records. The coverage command found
+two years in the club period with no public links attached to their own year
+heading: 1998 and 2003. Ultratop and the Jumper Records catalogue establish
+the 1998 chart entries. An interview with DJ Furax and catalogue records
+document the 2003 circulation of “Big Orgus”; the interview distinguishes the
+club hit from an earlier mix.
+
+The multilingual era queries and normalized URL matching helped check for prior
+coverage before reviewing the public documents themselves. The new records
+include 2007 Dutch television and Berlin footage, Olympikus's 2008 commercial
+and a separate 2009 Brazilian newspaper report, the Swiss meeting circuit,
+the Jump Lords in Guadalajara,
+Polish meetings and a municipal tournament from the 2010s, and the 2016 short
+version of `To Da Bone`. The 2026 update includes new releases, the October
+Rotterdam event and TOPJUMPERZ's official final bracket. The league calendar
+supplies November 8–18 as the judging window. The bracket gives the result
+without an exact publication date.
+
+The national files are regenerated from the canonical timeline. New additions
+use explicit `<!-- jun-event:NNN -->` markers with the next unused ID in the
+assignment manifest, so adding a record to an early year preserves the IDs
+of older entries. The public museum consumes the same parser, assignments,
+search vocabulary and checked video index.
+
+Reinspection of source records brought Argentina, Bulgaria, the Czech Republic,
+India, Japan, Malaysia and Switzerland into the documented group. India's
+entry concerns a touring performance at KNMA. The former 2010 Prague claim
+is flagged because its linked video title names a Hungarian location. The
+2013 Prague film is separate evidence for the Czech archive.
+
+Priority gaps remain within covered years, especially early club footage,
+older national leagues, and dates of entries preserved only in community
+accounts. The 2007 Jodoigne class is one example. Its public video has a March
+upload date and gives February 29, 2007 as the event date. The exact event date
+needs a second source.
 
 ## Direct answer about coverage
 

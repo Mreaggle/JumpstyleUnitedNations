@@ -1176,4 +1176,8 @@
 
 - **August 14**: [Kyiv's ninth Ukrainian Hard Dance Meet Up is documented with a participant list spanning multiple generations; because no separate event date is stated, the upload date is used.](https://youtu.be/-E5KIjjq1dM) <!-- global-event:218 -->
 
+#### 2019
+
+- **April 13**: [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- global-event:286 -->
+
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -16,6 +16,7 @@
 - **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) <!-- global-event:069 -->
 - **April**: The Germans create meetings focused on the massive MultiJump, the first meeting takes place in Berlin and around this time the dance officially migrates to digital via YouTube, becoming famous globally. <!-- global-event:071 -->
 - **November 30**: [Scooter releases the album `Jumping All Over the World`, pairing Jumpstyle-oriented music with choreography and giving the style a major international pop vehicle.](https://music.apple.com/us/album/jumping-all-over-the-world/1692324761) <!-- global-event:086 -->
+- **December 8**: [Footage titled “1. Jumpstyle Meeting in Berlin” gives December 8 as the date of the gathering and was uploaded December 9. The numbering is the uploader's title; the clip establishes a dated Berlin meeting.](https://www.youtube.com/watch?v=U7S8venJ6B0) <!-- global-event:279 -->
 
 ### Internet/Competitive | Random Terminology Era
 
@@ -41,6 +42,10 @@
 
 - **January 14**: [JumpLycan publishes `Hard Jump Is Lifestyle`, a seven-minute Hardjump compilation credited to The Big Jumpaz (TBJ).](https://www.youtube.com/watch?v=J3vQS_kBNeQ) [A contemporary German scene post identifies the duo as two jumpers from Mittweida](https://sven-l.blogspot.com/2009/09/show-weekend.html); no filming date survives, so the YouTube upload date is used. <!-- global-event:150 -->
 - **January–May**: [An archived Jumpstyle Germany calendar documents nine regional meetings across Burghausen, Osnabrück, Bochum, Cologne, Erfurt, Bielefeld, Essen, Wilhelmshaven and Cottbus, showing the density of Germany's organized meeting network in early 2010.](https://web.archive.org/web/20100129093807/http://jumpstyle-germany.eu/index.php?option=com_eventing&task=view&id=375) <!-- global-event:151 -->
+
+#### 2011
+
+- **February 26 (publication)**: [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- global-event:282 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

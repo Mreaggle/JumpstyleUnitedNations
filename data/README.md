@@ -33,6 +33,9 @@ Each public source contains:
 - `url`: canonical public or archived URL.
 
 The registry is not a complete bibliography yet. It records sources independently checked during the current research pass and should grow as national reviews progress.
+New records can add `recordIds`, `eventDate`, `uploadDate`, `publicationDate`,
+`archiveDate` and `accessDate`. Record partial dates at the precision supported
+by the source. Example date forms are `1998`, `2015-09` and `2026-11-08/2026-11-18`.
 
 ## `global-event-countries.json`
 
@@ -40,6 +43,12 @@ This manifest assigns every detailed Global Timeline record to zero or more
 countries. An empty country array means that a record is global context and
 should not be duplicated into a national history. Run `npm run sync:national`
 after changing the Global Timeline or its assignments.
+
+## `video-index.json`
+
+Checked YouTube video IDs and their public titles and channel names. The museum
+uses this file for click-to-load players. Run `npm run research:videos` to
+refresh it before promoting new videos into the exhibition.
 
 ## Privacy boundary
 

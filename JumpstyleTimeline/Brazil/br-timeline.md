@@ -1153,12 +1153,14 @@
 #### 2008
 
 - **January**: Anaobr, Tibirius, Viitiinho, Natin, Iolando and Grilox are names that emerge between this year and the next. Teams like Xtreme - Phodonikus and Drop Jumperz emerge. <!-- global-event:091 -->
+- **November 2 (upload)**: [A copy of Olympikus's Brazilian commercial featuring Jumpstyle is published online. The upload documents the 2008 advertising campaign; the national meeting remembered by the Brazilian community is separately recorded in 2009.](https://www.youtube.com/watch?v=tXq1O-RtMqs) <!-- global-event:280 -->
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
 #### 2009
 
 - **April**: [The shoe brand Olympikus invests in a sneaker model aimed at Jumpstyle, organizing the largest national Jumpstyle meeting in Brazil through Orkut together with the Jumpstyle Brasil community.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:129 -->
+- **April 20 (publication)**: [Folha de Londrina reports on Brazilian Jumpstyle dancers exchanging material through YouTube, Orkut and MSN. It records RafaJumpen's High Jumpers as an 18-member crew and explains the “feat” format for combining independently filmed performances.](https://www.folhadelondrina.com.br/cadernos-especiais/balancou-gravou-postou-680084.html) <!-- global-event:281 -->
 
 #### 2010
 
@@ -1214,7 +1216,7 @@
 
 - **February**: Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`. The event and creative collaboration are documented by Jumpstyle Brasil's public archive and the maintainer's approved first-person record. <!-- global-event:245 -->
 - **March 5**: [Jumpstyle dancers perform live for eight minutes on Rede Globo's national morning programme `Mais Você`, one of the largest Brazilian television exposures in the dance's history.](https://gshow.globo.com/tv/mais-voce/episodio/2024/03/05/videos-do-episodio-de-mais-voce-de-terca-feira-5-de-marco-de-2024.ghtml) <!-- global-event:247 -->
-- **March 27**: [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) <!-- global-event:249 -->
+- **March 27**: [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00) <!-- global-event:249 -->
 - **April**: New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood. <!-- global-event:250 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era

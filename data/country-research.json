@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-07-16",
+  "lastReviewed": "2026-11-26",
   "statuses": [
     "research-in-progress",
     "research-needed",
@@ -81,7 +81,7 @@
       "code": "AR",
       "name": "Argentina",
       "timeline": "JumpstyleTimeline/Argentina/ar-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": true
     },
     {
@@ -249,7 +249,7 @@
       "code": "BG",
       "name": "Bulgaria",
       "timeline": "JumpstyleTimeline/Bulgaria/bg-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -424,7 +424,7 @@
       "code": "CZ",
       "name": "Czech Republic",
       "timeline": "JumpstyleTimeline/Czech Republic/cz-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": true
     },
     {
@@ -732,7 +732,7 @@
       "code": "IN",
       "name": "India",
       "timeline": "JumpstyleTimeline/India/in-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -795,7 +795,7 @@
       "code": "JP",
       "name": "Japan",
       "timeline": "JumpstyleTimeline/Japan/jp-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": true
     },
     {
@@ -956,7 +956,7 @@
       "code": "MY",
       "name": "Malaysia",
       "timeline": "JumpstyleTimeline/Malaysia/my-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": true
     },
     {
@@ -1523,7 +1523,7 @@
       "code": "CH",
       "name": "Switzerland",
       "timeline": "JumpstyleTimeline/Switzerland/ch-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {

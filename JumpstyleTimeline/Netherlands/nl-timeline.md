@@ -1232,7 +1232,9 @@
 
 - **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) <!-- global-event:069 -->
 - **March**: [On March 31, VPRO's 3voor12 devotes a radio hour to Jumpstyle and reports that Dutch teenagers Jesse and Rick had begun learning from shared videos in October 2006; roughly ten clips had already accumulated about 600,000 views.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html) <!-- global-event:070 -->
+- **March 14 (broadcast)**: [Dutch current-affairs programme EenVandaag covers Jumpstyle, an early example of national television documenting the jumpen craze as it was unfolding.](https://eenvandaag.avrotros.nl/artikelen/jump-31815) <!-- global-event:277 -->
 - **April**: [On April 25, VPRO reports that clubs in Amsterdam, Rotterdam and The Hague were considering restrictions on Jumpstyle because crowded-floor collisions had become common, evidence of the dance's rapid mainstream saturation.](https://3voor12.vpro.nl/artikelen/jump-adepten-snappen-niks-van-jumpstyle-verbod) <!-- global-event:072 -->
+- **April 19 (photograph)**: [A production photo shows the Dutch television satire Koefnoen staging Jumpstyle with actors impersonating three cabinet politicians in The Hague. It documents the dance's use in public satire during the Dutch craze.](https://commons.wikimedia.org/wiki/File:Koefnoen_jumpstyle.jpg) <!-- global-event:278 -->
 - **June**: [Dutch technology press describes teenagers filling YouTube with Jumpstyle videos and traces the craze spreading from Flanders and the southern Netherlands since 2005.](https://www.emerce.nl/nieuws/jumpende-pubers-vullen-youtube) <!-- global-event:077 -->
 - **June**: [On June 30, Patrick Jumpen's "Holiday" reaches its number-five peak in the Dutch Top 40. It remains on the chart for eleven weeks; it did not reach number one.](https://www.top40.nl/patrick-jumpen/patrick-jumpen-holiday-7706) <!-- global-event:078 -->
 - **July 6**: [All 320 pupils at CBS De Borg receive a Jumpstyle lesson to close the Dutch school year, a local record of the dance's penetration into everyday youth culture.](https://www.harendekrant.nl/nieuws/cbs-de-borg-luidt-vakantie-met-jump-style-in/) <!-- global-event:080 -->
@@ -1280,11 +1282,23 @@
 
 - **July 14**: ["To Da Bone" reaches Amsterdam's Julidans festival during an international tour that also takes the European Jumpstyle cast to Portugal, Canada and other stages.](https://www.institutfrancais.com/fr/magazine/spectacle-vivant-musique/da-bone-lahorde) <!-- global-event:222 -->
 
+### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2023
+
+- **August 7**: [Mr. Polska, Natte Visstick and Vieze Asbak release “Polska Jumpstyle”. The distributor's listing dates the release to August 7, 2023, one day after the public YouTube upload.](https://www.youtube.com/watch?v=sAY4KVtsTUE) <!-- global-event:287 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2024
 
 - **November 21**: [Geck-o and Cut Sphere release "That Boogie", preserving a contemporary Dutch connection to the harder, retro-informed dance sound.](https://hardstyle.com/en/tracks/749790a0-a0ea-4e66-8b62-388772c4b116/that-boogie) <!-- global-event:256 -->
 - **During November**: The community review records the JumpstyleAI project being announced, renewed debate over competitive culture and community health, and Jelle leaving the JUN discussion group. <!-- global-event:257 -->
+
+#### 2026
+
+- **April 24**: [“Polska Jumpstyle VIP” revisits the 2023 single with the same credited trio. The artist channel lists April 24 as the release date and its public video was posted April 23.](https://www.youtube.com/watch?v=YctK0i45tDA) <!-- global-event:288 -->
+- **October 30**: [Natte Visstick releases the five-track EP “Jumpstyle Revolution” on 4 THE PEOPLE. Its track “Energy” with RomancePlanet connects the new release to artists associated with the online revival.](https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800) [Artist's release links.](https://linktr.ee/nattevisstick) <!-- global-event:290 -->
+- **October 31**: [B2S brings Pussy Lounge back to Rotterdam Ahoy for its 25th anniversary. The announced line-up includes Pat B, Dr. Rude and Ruthless; the production partner's recap confirms the Rotterdam date. The event covered multiple harder styles.](https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete) [Production recap.](https://www.backbone-international.com/portfolio/pussy-lounge-2026/) <!-- global-event:291 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

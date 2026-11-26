@@ -2,6 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseGlobalTimeline } from "./lib/timeline.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const checkOnly = process.argv.includes("--check");
@@ -16,7 +17,8 @@ if (sourceHash !== mapping.sourceSha256) {
   );
 }
 
-const parsed = parseGlobalTimeline(source);
+const parsed = parseGlobalTimeline(source, { includeSectionEras: false });
+if (!parsed.intro) fail("Global Timeline introduction was not found.");
 if (parsed.events.length !== mapping.expectedEventCount) {
   fail(
     `Expected ${mapping.expectedEventCount} global events, found ${parsed.events.length}.`,
@@ -69,52 +71,6 @@ if (stale.length) fail(`National timeline sync is stale:\n${stale.join("\n")}`);
 console.log(
   `${checkOnly ? "check" : "sync"}: national timelines ok - ${parsed.events.length} global events mapped across ${registry.countries.length} countries`,
 );
-
-function parseGlobalTimeline(markdown) {
-  const lines = markdown.split(/\r?\n/);
-  const events = [];
-  let era = "Global context";
-  let year = "";
-  let month = "Context";
-  let intro = null;
-
-  for (const line of lines) {
-    if (/^### (?!#)/.test(line)) era = line.replace(/^### /, "").trim();
-    const yearMatch = line.match(/^#### (\d{4})/);
-    if (yearMatch) {
-      year = yearMatch[1];
-      month = "Context";
-      continue;
-    }
-    const monthMatch = line.match(/^\s*-\s+\*\*([^*]+)\*\*:\s*$/);
-    if (monthMatch) {
-      month = monthMatch[1].trim();
-      continue;
-    }
-    if (!intro && year === "1991" && /^>/.test(line)) {
-      intro = {
-        id: "000",
-        era,
-        year,
-        month: "Context",
-        markdown: line.replace(/^>\s?/, ""),
-      };
-      continue;
-    }
-    if (/^\s{2}-\s+/.test(line)) {
-      events.push({
-        id: String(events.length + 1).padStart(3, "0"),
-        era,
-        year,
-        month,
-        markdown: line.replace(/^\s{2}-\s+/, ""),
-      });
-    }
-  }
-
-  if (!intro) fail("Global Timeline introduction was not found.");
-  return { intro, events };
-}
 
 function renderCountryBlock(country, events) {
   const lines = [
