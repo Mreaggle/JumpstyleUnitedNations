@@ -74,6 +74,7 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 ### 🇷🇺 Russia
 
 - [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA)
+- [Badsz](https://www.youtube.com/watch?v=xQIGg9rXsb0)
 
 ### 🇪🇸 Spain
 
