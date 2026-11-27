@@ -1,37 +1,19 @@
-# 🤝 Volunteers 🌱
+# Volunteers
 
-Welcome to the **Jumpstyle United Nations** Volunteers page! 🌍 This list recognizes the amazing Jumpers contributing to the **Jumpstyle Timeline** project, among them: engaged jumpers, artists, influencers and event organizers. Each participant is a key player in documenting our global community's history. You can find the volunteers listed by their respective countries below.
+The volunteers listed here embraced the ideals of Jumpstyle United Nations when it was founded. They brought together knowledge from many different scenes, sharing the music, dances, and clubs that shaped Jumpstyle.
 
-### Overview
+Each person shared what they could. Every lead, piece of evidence, statement of support, and hour spent checking events and sources helped build the archive we have today. Thank you to everyone who made it possible.
 
-| 🇧🇷 (9) | 🇻🇪 (1) | 🇳🇱 (2) | 🇨🇱 (3) |
-|--------|---------|---------|---------|
-| 🇪🇸 (2) | 🇵🇱 (4) | 🇷🇺 (1) | 🇯🇵 (1) |
-| 🇧🇪 (1) | 🇮🇹 (2) | 🇫🇷 (3) | 🇦🇷 (1) |
-| 🇮🇩 (2) | 🇺🇸 (2) | 🇱🇹 (1) |         |
+## Volunteers by country
 
-## How to Find Your Fellow Volunteers
+### 🇦🇷 Argentina
 
-Click on the country flag to jump directly to the list of volunteers from that nation!
+- [IvaN](https://www.youtube.com/watch?v=p6JSrUMydo8)
 
-### Volunteer Countries:
+### 🇧🇪 Belgium
 
-- 🇧🇷 [Brazil](#brazil)
-- 🇻🇪 [Venezuela](#venezuela)
-- 🇳🇱 [Netherlands](#netherlands)
-- 🇨🇱 [Chile](#chile)
-- 🇪🇸 [Spain](#spain)
-- 🇵🇱 [Poland](#poland)
-- 🇷🇺 [Russia](#russia)
-- 🇯🇵 [Japan](#japan)
-- 🇧🇪 [Belgium](#belgium)
-- 🇮🇹 [Italy](#italy)
-- 🇫🇷 [France](#france)
-- 🇮🇩 [Indonesia](#indonesia)
-- 🇺🇸 [United States](#united-states)
-- 🇦🇷 [Argentina](#argentina)
-- 🇱🇹 [Lithuania](#lithuania)
----
+- [Marjin](https://www.youtube.com/watch?v=NEPB82CmrKc)
+- [DJ D-Nello](https://www.beatport.com/artist/dj-dnello/1193280)
 
 ### 🇧🇷 Brazil
 
@@ -44,15 +26,7 @@ Click on the country flag to jump directly to the list of volunteers from that n
 - [XaFiix](https://www.youtube.com/watch?v=24a0M-mvaJk)
 - [LuVa](https://www.youtube.com/watch?v=vQ3dJW-b61U)
 - [Digo](https://www.tiktok.com/@digo3492_)
-
-### 🇻🇪 Venezuela
-
-- [Honterz](https://www.youtube.com/watch?v=QDzlQnJdQZ0)
-
-### 🇳🇱 Netherlands
-
-- [Dion](https://www.youtube.com/watch?v=VFVM0Y0X9Hg)
-- [Jelle](https://www.youtube.com/watch?v=bt8yiCr8rYA)
+- [D-Stroyer](https://www.youtube.com/watch?v=AxL1BJcTx00)
 
 ### 🇨🇱 Chile
 
@@ -60,36 +34,6 @@ Click on the country flag to jump directly to the list of volunteers from that n
 - [Neon](https://www.youtube.com/watch?v=SvcU5TYQ0rE)
 - [Lauth](https://www.youtube.com/watch?v=SFzQ39aGNgQ)
 - [Kada](https://www.youtube.com/watch?v=1_Z3f4ZFfxQ)
-
-
-### 🇪🇸 Spain
-
-- [DejuX](https://www.youtube.com/watch?v=jPVgsIIdS74)
-- [Daiser](https://www.youtube.com/watch?v=m-cVISRWK5Y)
-
-### 🇵🇱 Poland
-
-- [Zygzak](https://www.youtube.com/watch?v=4bTkK6e9UWw)
-- [Philip](https://www.youtube.com/watch?v=PN_u9Yuwiuw)
-- [Effect](https://www.youtube.com/watch?v=smAqN_S9-4g)
-- [Żyto](https://www.youtube.com/watch?v=wk1Tl1nGswg)
-
-### 🇷🇺 Russia
-
-- [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA)
-
-### 🇯🇵 Japan
-
-- [SolaR](https://www.youtube.com/watch?v=N7gq0IPX7X8)
-
-### 🇧🇪 Belgium
-
-- [Marjin](https://www.youtube.com/watch?v=NEPB82CmrKc)
-
-### 🇮🇹 Italy
-
-- [Yalser](https://www.youtube.com/watch?v=hJJ0aRSNXdY)
-- [2jumperz](https://www.youtube.com/watch?v=bHNFVX0OcG4)
 
 ### 🇫🇷 France
 
@@ -101,39 +45,51 @@ Click on the country flag to jump directly to the list of volunteers from that n
 - [MKP](https://www.youtube.com/watch?v=3jJh3cZB3Xk)
 - [Jaegar](https://www.youtube.com/watch?v=n7lZ06jKFYU)
 
-### 🇺🇸 United States
+### 🇮🇹 Italy
 
-- [Zöe](https://www.youtube.com/watch?v=dODSFjRBjPw)
-- [Grinzler](https://www.youtube.com/watch?v=w53EWqLCERI)
+- [Yalser](https://www.youtube.com/watch?v=hJJ0aRSNXdY)
+- [2jumperz](https://www.youtube.com/watch?v=bHNFVX0OcG4)
 
-### 🇦🇷 Argentina
+### 🇯🇵 Japan
 
-- [IvaN](https://www.youtube.com/watch?v=p6JSrUMydo8)
+- [SolaR](https://www.youtube.com/watch?v=N7gq0IPX7X8)
 
 ### 🇱🇹 Lithuania
 
 - [Decade](https://www.youtube.com/watch?v=qdjhTgYcxA8)
 
----
+### 🇳🇱 Netherlands
 
-# Thank you for your contributions! Together, we're preserving and sharing the legacy of Jumpstyle for future generations. 💪✨
+- [Dion Teurlings](https://www.youtube.com/watch?v=VFVM0Y0X9Hg)
+- [Jelle](https://www.youtube.com/watch?v=bt8yiCr8rYA)
 
----
+### 🇵🇱 Poland
 
-## Macro:
+- [Zygzak](https://www.youtube.com/watch?v=4bTkK6e9UWw)
+- [Philip](https://www.youtube.com/watch?v=PN_u9Yuwiuw)
+- [Effect](https://www.youtube.com/watch?v=smAqN_S9-4g)
+- Luksy
+- [Żyto](https://www.youtube.com/watch?v=wk1Tl1nGswg)
 
-- 🇧🇷 (8) - RafaJ, Mreaggle, Tibirius, Matrix, ELNT, LuFe, Xafiix, LuVa, Digo
-- 🇻🇪 (1) - Honterz
-- 🇳🇱 (2) - Dion, Jelle
-- 🇨🇱 (3) - Lauth, Mat1, Neon
-- 🇪🇸 (2) - DejuX, Daiser
-- 🇵🇱 (4) - Zygzak, Philip, Effect, Luksy, Żyto
-- 🇷🇺 (1) - SheVa
-- 🇯🇵 (1) - SolaR
-- 🇧🇪 (1) - Marjin
-- 🇮🇹 (2) - Yalser, 2jumperz
-- 🇫🇷 (3) - Snak’e, EDX
-- 🇮🇩 (1) - MKP, Jaegar
-- 🇺🇸 (2) - Zöe, Grinzler
-- 🇦🇷 (1) - IvaN
-- 🇱🇹 (1) - Decade
+### 🇷🇺 Russia
+
+- [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA)
+
+### 🇪🇸 Spain
+
+- [DejuX](https://www.youtube.com/watch?v=jPVgsIIdS74)
+- [Daiser](https://www.youtube.com/watch?v=m-cVISRWK5Y)
+
+### 🇺🇦 Ukraine
+
+- [Shkap](https://www.youtube.com/watch?v=kC3M8yRA8ng)
+
+### 🇺🇸 United States
+
+- [Zöe](https://www.youtube.com/watch?v=dODSFjRBjPw)
+- [Grinzler](https://www.youtube.com/watch?v=w53EWqLCERI)
+- [ilyhiryu](https://www.youtube.com/watch?v=7xoM8-8Uawk) — Born in Russia and based in the United States.
+
+### 🇻🇪 Venezuela
+
+- [Honterz](https://www.youtube.com/watch?v=QDzlQnJdQZ0)
