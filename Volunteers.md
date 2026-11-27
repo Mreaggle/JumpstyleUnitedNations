@@ -68,7 +68,7 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Zygzak](https://www.youtube.com/watch?v=4bTkK6e9UWw)
 - [Philip](https://www.youtube.com/watch?v=PN_u9Yuwiuw)
 - [Effect](https://www.youtube.com/watch?v=smAqN_S9-4g)
-- Luksy
+- [Luksy](https://www.youtube.com/watch?v=rz0_a7cEA28)
 - [Żyto](https://www.youtube.com/watch?v=wk1Tl1nGswg)
 
 ### 🇷🇺 Russia
