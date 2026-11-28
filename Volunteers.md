@@ -40,6 +40,10 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Snak’e](https://www.youtube.com/watch?v=LeOlwyupC7s)
 - [EDX](https://www.youtube.com/watch?v=fxVIcp4OpeQ)
 
+### 🇩🇪 Germany
+
+- [Badsz](https://www.instagram.com/dimabadsz/) (From Russia)
+
 ### 🇮🇩 Indonesia
 
 - [MKP](https://www.youtube.com/watch?v=3jJh3cZB3Xk)
@@ -59,10 +63,18 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Decade](https://www.youtube.com/watch?v=qdjhTgYcxA8)
 - [EV](https://www.youtube.com/watch?v=v6SJkzxRa8s)
 
+### 🇲🇪 Montenegro
+
+- [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA) (From Russia)
+
 ### 🇳🇱 Netherlands
 
 - [Dion Teurlings](https://www.youtube.com/watch?v=VFVM0Y0X9Hg)
 - [Jelle](https://www.youtube.com/watch?v=bt8yiCr8rYA)
+
+### 🇵🇪 Peru
+
+- [Honterz](https://www.youtube.com/watch?v=QDzlQnJdQZ0) (From Venezuela)
 
 ### 🇵🇱 Poland
 
@@ -91,7 +103,8 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 
 - [Zöe](https://www.youtube.com/watch?v=dODSFjRBjPw)
 - [Grinzler](https://www.youtube.com/watch?v=w53EWqLCERI)
+- [ilyhiryu](https://www.youtube.com/watch?v=7xoM8-8Uawk) (From Russia)
 
 ### 🇻🇪 Venezuela
 
-- [Honterz](https://www.youtube.com/watch?v=QDzlQnJdQZ0)
+- [Honterz](https://www.youtube.com/watch?v=QDzlQnJdQZ0) (Based in Peru)
