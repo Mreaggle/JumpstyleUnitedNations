@@ -40,10 +40,6 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Snak’e](https://www.youtube.com/watch?v=LeOlwyupC7s)
 - [EDX](https://www.youtube.com/watch?v=fxVIcp4OpeQ)
 
-### 🇩🇪 Germany
-
-- [Badsz](https://www.instagram.com/dimabadsz/) — From Russia and based in Germany.
-
 ### 🇮🇩 Indonesia
 
 - [MKP](https://www.youtube.com/watch?v=3jJh3cZB3Xk)
@@ -63,10 +59,6 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Decade](https://www.youtube.com/watch?v=qdjhTgYcxA8)
 - [EV](https://www.youtube.com/watch?v=v6SJkzxRa8s)
 
-### 🇲🇪 Montenegro
-
-- [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA) — From Russia and based in Montenegro.
-
 ### 🇳🇱 Netherlands
 
 - [Dion Teurlings](https://www.youtube.com/watch?v=VFVM0Y0X9Hg)
@@ -79,6 +71,12 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Effect](https://www.youtube.com/watch?v=smAqN_S9-4g)
 - [Luksy](https://www.youtube.com/watch?v=rz0_a7cEA28)
 - [Żyto](https://www.youtube.com/watch?v=wk1Tl1nGswg)
+
+### 🇷🇺 Russia
+
+- [Badsz](https://www.instagram.com/dimabadsz/) (Based in Germany)
+- [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA) (Based in Montenegro)
+- [ilyhiryu](https://www.youtube.com/watch?v=7xoM8-8Uawk) (Based in the United States)
 
 ### 🇪🇸 Spain
 
@@ -93,7 +91,6 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 
 - [Zöe](https://www.youtube.com/watch?v=dODSFjRBjPw)
 - [Grinzler](https://www.youtube.com/watch?v=w53EWqLCERI)
-- [ilyhiryu](https://www.youtube.com/watch?v=7xoM8-8Uawk) — Born in Russia and based in the United States.
 
 ### 🇻🇪 Venezuela
 
