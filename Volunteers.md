@@ -40,6 +40,10 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Snak’e](https://www.youtube.com/watch?v=LeOlwyupC7s)
 - [EDX](https://www.youtube.com/watch?v=fxVIcp4OpeQ)
 
+### 🇩🇪 Germany
+
+- [Badsz](https://www.youtube.com/watch?v=xQIGg9rXsb0) — From Russia and based in Germany.
+
 ### 🇮🇩 Indonesia
 
 - [MKP](https://www.youtube.com/watch?v=3jJh3cZB3Xk)
@@ -75,7 +79,6 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 ### 🇷🇺 Russia
 
 - [SheVa](https://www.youtube.com/watch?v=qS9-_yTgQQA)
-- [Badsz](https://www.youtube.com/watch?v=xQIGg9rXsb0)
 
 ### 🇪🇸 Spain
 
