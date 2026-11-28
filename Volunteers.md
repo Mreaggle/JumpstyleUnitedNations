@@ -42,7 +42,7 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 
 ### 🇩🇪 Germany
 
-- [Badsz](https://www.youtube.com/watch?v=xQIGg9rXsb0) — From Russia and based in Germany.
+- [Badsz](https://www.instagram.com/dimabadsz/) — From Russia and based in Germany.
 
 ### 🇮🇩 Indonesia
 
