@@ -109,7 +109,7 @@
       "code": "AT",
       "name": "Austria",
       "timeline": "JumpstyleTimeline/Austria/at-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -291,7 +291,7 @@
       "code": "CA",
       "name": "Canada",
       "timeline": "JumpstyleTimeline/Canada/ca-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -326,7 +326,7 @@
       "code": "CN",
       "name": "China",
       "timeline": "JumpstyleTimeline/China/cn-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -494,7 +494,7 @@
       "code": "EE",
       "name": "Estonia",
       "timeline": "JumpstyleTimeline/Estonia/ee-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -844,7 +844,7 @@
       "code": "KR",
       "name": "Korea, Republic of",
       "timeline": "JumpstyleTimeline/Korea, Republic of/kr-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1180,7 +1180,7 @@
       "code": "NO",
       "name": "Norway",
       "timeline": "JumpstyleTimeline/Norway/no-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1264,7 +1264,7 @@
       "code": "PT",
       "name": "Portugal",
       "timeline": "JumpstyleTimeline/Portugal/pt-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1397,7 +1397,7 @@
       "code": "RS",
       "name": "Serbia",
       "timeline": "JumpstyleTimeline/Serbia/rs-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1418,7 +1418,7 @@
       "code": "SG",
       "name": "Singapore",
       "timeline": "JumpstyleTimeline/Singapore/sg-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1432,7 +1432,7 @@
       "code": "SK",
       "name": "Slovakia",
       "timeline": "JumpstyleTimeline/Slovakia/sk-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1516,7 +1516,7 @@
       "code": "SE",
       "name": "Sweden",
       "timeline": "JumpstyleTimeline/Sweden/se-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1537,7 +1537,7 @@
       "code": "TW",
       "name": "Taiwan, Province of China",
       "timeline": "JumpstyleTimeline/Taiwan, Province of China/tw-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1705,7 +1705,7 @@
       "code": "VN",
       "name": "Viet Nam",
       "timeline": "JumpstyleTimeline/Viet Nam/vn-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {

@@ -11,6 +11,16 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Viet Nam._
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **June 7 (upload)**: [A video on a Singapore Jumpstyle account is titled as the second of its Vietnam clips. June 7 is the upload date. The surviving title identifies the country, while the description gives no city or filming date.](https://www.youtube.com/watch?v=1v0hhb6Lv_0) <!-- global-event:316 -->
+
+### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2024
+
+- **December 11 (publication)**: [A public video titled Melbourne Shuffle & JumpStyle Vietnam Compilation / RUVN preserves a mixed dance compilation labelled Vietnam. December 11 is its publication date.](https://www.youtube.com/watch?v=ggvK1qk1cK4) <!-- global-event:330 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

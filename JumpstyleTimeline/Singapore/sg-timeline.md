@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Singapore._
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **August 1 (upload)**: [JumP'Plan publishes a film identified as Singapore Jumpstyle at Zhenghua Secondary School, with solo sequences by Qim'miX and Hyper. The location is in the uploader's description.](https://www.youtube.com/watch?v=dj062-EWj68) <!-- global-event:315 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

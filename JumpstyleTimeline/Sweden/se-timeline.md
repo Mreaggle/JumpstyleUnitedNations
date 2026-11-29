@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Sweden._
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2019
+
+- **March 29–30**: [Dansens Hus programmes To Da Bone in Stockholm, bringing Jumpstyle to its main stage over two days. Its year-end report records the run.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- global-event:325 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Canada._
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2017
+
+- **May 31–June 1**: [Festival TransAmériques presents (LA)HORDE's To Da Bone at Théâtre Rouge du Conservatoire in Montréal. The festival archive records the May 31 and June 1 performances of the work developed with Jumpstyle dancers.](https://fta.ca/en/programme/to-da-bone) <!-- global-event:323 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

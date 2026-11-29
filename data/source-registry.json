@@ -1495,6 +1495,281 @@
         "313"
       ],
       "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-at-314",
+      "type": "contemporary-report",
+      "language": "de",
+      "countries": [
+        "AT"
+      ],
+      "status": "supported",
+      "url": "https://www.derstandard.at/story/3326850/wir-sagen-nicht-nach-jedem-satz-bam-oida",
+      "recordIds": [
+        "314"
+      ],
+      "eventDate": "2008-05-02",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-sg-315",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "SG"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=dj062-EWj68",
+      "recordIds": [
+        "315"
+      ],
+      "uploadDate": "2008-08-01",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-vn-316",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "VN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=1v0hhb6Lv_0",
+      "recordIds": [
+        "316"
+      ],
+      "uploadDate": "2008-06-07",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-no-317",
+      "type": "first-person-event-report",
+      "language": "no",
+      "countries": [
+        "NO"
+      ],
+      "status": "supported",
+      "url": "https://maritashage.blogspot.com/2009/11/",
+      "recordIds": [
+        "317"
+      ],
+      "eventDate": "2009-03",
+      "uploadDate": "2009-03-21",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-sk-318",
+      "type": "contemporary-announcement",
+      "language": "cs",
+      "countries": [
+        "SK"
+      ],
+      "status": "supported",
+      "url": "https://www.chrudimka.cz/1-esko-slovenska-jumpstyle-liga",
+      "recordIds": [
+        "318"
+      ],
+      "eventDate": "2010-04-03",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-rs-319",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "RS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ycSJMEOLieM",
+      "recordIds": [
+        "319"
+      ],
+      "eventDate": "2011-09-24",
+      "uploadDate": "2012-06-09",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-rs-320",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "RS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=q6ucPABectQ",
+      "recordIds": [
+        "320"
+      ],
+      "eventDate": "2012-07-10",
+      "uploadDate": "2012-09-03",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-rs-321",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "RS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=DPc1zGEh0xk",
+      "recordIds": [
+        "321"
+      ],
+      "eventDate": "2013-08",
+      "uploadDate": "2014-04-02",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-rs-322",
+      "type": "community-broadcast-copy",
+      "language": "sr",
+      "countries": [
+        "RS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uMv_I6W_gsw",
+      "recordIds": [
+        "322"
+      ],
+      "uploadDate": "2014-08-24",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-ca-323",
+      "type": "festival-programme",
+      "language": "en",
+      "countries": [
+        "CA"
+      ],
+      "status": "verified",
+      "url": "https://fta.ca/en/programme/to-da-bone",
+      "recordIds": [
+        "323"
+      ],
+      "eventDate": "2017-05-31/2017-06-01",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-pt-324",
+      "type": "venue-programme",
+      "language": "pt",
+      "countries": [
+        "PT"
+      ],
+      "status": "verified",
+      "url": "https://www.teatromunicipaldoporto.pt/pt/programa/la-horde-fr-to-da-bone-estreia-nacional-coproducao/",
+      "recordIds": [
+        "324"
+      ],
+      "eventDate": "2018-05-12",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-se-325",
+      "type": "venue-programme",
+      "language": "sv",
+      "countries": [
+        "SE"
+      ],
+      "status": "verified",
+      "url": "https://dansenshus.se/program/to-da-bone/",
+      "recordIds": [
+        "325"
+      ],
+      "eventDate": "2019-03-29/2019-03-30",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-tw-326",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "TW"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FHv2PIAJyZ4",
+      "recordIds": [
+        "326"
+      ],
+      "uploadDate": "2019-05-12",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-kr-327",
+      "type": "original-video",
+      "language": "ko",
+      "countries": [
+        "KR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=nQHQ-j5H4yo",
+      "recordIds": [
+        "327"
+      ],
+      "eventDate": "2023-08-04",
+      "uploadDate": "2023-08-07",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-tw-328",
+      "type": "original-tutorial",
+      "language": "zh",
+      "countries": [
+        "TW"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=-q2CCH_baf0",
+      "recordIds": [
+        "328"
+      ],
+      "uploadDate": "2023-10-06",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-ee-329",
+      "type": "venue-programme",
+      "language": "en",
+      "countries": [
+        "EE"
+      ],
+      "status": "verified",
+      "url": "https://www.spiritstudio.ee/event-details-registration/jumpstyle-shuffle-with-infinity",
+      "recordIds": [
+        "329"
+      ],
+      "eventDate": "2024-10-11/2024-10-12",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-vn-330",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "VN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ggvK1qk1cK4",
+      "recordIds": [
+        "330"
+      ],
+      "uploadDate": "2024-12-11",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "country-round-2-cn-331",
+      "type": "promoter-listing",
+      "language": "en",
+      "countries": [
+        "CN"
+      ],
+      "status": "verified",
+      "url": "https://ra.co/events/2577977",
+      "recordIds": [
+        "331"
+      ],
+      "eventDate": "2026-11-07",
+      "accessDate": "2026-11-29"
     }
   ]
 }

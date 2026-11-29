@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Slovakia._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2010
+
+- **April 3 (announced start)**: [A contemporary notice announces the first Czech–Slovak Jumpstyle league, organized online by Jump4.cz and Jumpstyle.sk. It names April 3 as the scheduled start and describes video submissions from both countries.](https://www.chrudimka.cz/1-esko-slovenska-jumpstyle-liga) <!-- global-event:318 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->
