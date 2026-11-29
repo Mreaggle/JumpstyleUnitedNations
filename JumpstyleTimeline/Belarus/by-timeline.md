@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Belarus._
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2019
+
+- **December 7 (upload)**: [Anor, a jumper from Belarus, publishes his semifinal entry against Bio' in the seventh edition of IJL UK.](https://www.youtube.com/watch?v=4yHXmLFpfEM) <!-- global-event:333 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

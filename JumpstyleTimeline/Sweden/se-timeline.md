@@ -15,6 +15,6 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2019
 
-- **March 29–30**: [Dansens Hus programmes To Da Bone in Stockholm, bringing Jumpstyle to its main stage over two days. Its year-end report records the run.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- global-event:325 -->
+- **March 29–30**: [Dansens Hus programmes two main-stage performances of (LA)HORDE's To Da Bone in Stockholm on March 29 and 30. The programme describes a cast of European Jumpstyle dancers.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- global-event:325 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

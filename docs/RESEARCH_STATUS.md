@@ -6,11 +6,17 @@ Last reviewed: 2026-11-29
 
 The [Round 2 research log](COUNTRY_RESEARCH_ROUND_2.md) records searches of all
 225 countries and territories that were in the queue after Round 1. The pass
-found 19 dated records for 14 entries and brought the timeline to 332 records.
-The log lists the places still in the queue and leads that need corroboration,
-including the Belarus attribution for Anor.
+found 20 dated records for 15 entries and brought the timeline to 333 records.
+The log lists the places still in the queue and records Anor's league footage
+under Belarus.
 
 ## Round 1 – JumpstylePolska.pl and JumpStylers.ru
+
+This pass covered selected forum sections and result threads. The Polish
+sources were the archived homepage, league boards, JumpBattles and meeting
+board. The Russian sources included the organizer's winners index, the site
+map, the 2015 final announcement and its judging threads. The full forum
+inventories remain open for review. [Source list](../JumpstyleArchive/JumpstyleCompetitionsDatabase/README.md)
 
 Before this pass, the timeline named k4^Jumpen and Jagr as Summer League
 division winners in 2009 and Alinka as Women's World League winner. It also

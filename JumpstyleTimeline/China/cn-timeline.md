@@ -15,6 +15,6 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2026
 
-- **November 7 (programme)**: [The promoter's Doop programme for DJ WÜRM's Shanghai date includes Jumpstyle among several advertised club styles. The listing documents the bill and its genre descriptions.](https://ra.co/events/2577977) <!-- global-event:331 -->
+- **November 7 (programme)**: [The promoter lists Jumpstyle among the advertised styles for DJ WÜRM's November 7 date at Doop in Shanghai.](https://ra.co/events/2577977) <!-- global-event:331 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

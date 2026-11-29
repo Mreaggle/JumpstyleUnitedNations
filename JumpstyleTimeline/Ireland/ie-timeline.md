@@ -15,6 +15,6 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2009
 
-- **December 6 (upload)**: [A participant video identifies Tommy and Shane as an Irish Jumpstyle duo. The title identifies Ireland, and the description names both dancers. December 6 is the publication date. The filming date and town remain open.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- global-event:332 -->
+- **December 6 (upload)**: [A participant video published on December 6 identifies the Jumpstyle duo as Irish in its title and names the dancers as Tommy and Shane in its description. The filming date and town remain unknown.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- global-event:332 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

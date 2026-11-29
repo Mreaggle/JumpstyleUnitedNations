@@ -292,7 +292,7 @@ Add your Nation's information.
   - [Kraków hosts another documented Jump Meeting on May 2, demonstrating the frequency of organized Polish gatherings during the formative Ownstyle period.](https://jumpstylers.ru/forum/23-Event-Movies/78-jump-meeting-in-krakw-02-05-2008.html)
   - [On May 17, Scooter's `Jumping All Over the World` reaches number one on the United Kingdom's Official Albums Chart. It spends seven weeks in the top ten and 21 weeks in the top 100, marking Jumpstyle's clearest album-chart crossover outside continental Europe.](https://www.officialcharts.com/albums/scooter-jumping-all-over-the-world/)
 - **May 2**:
-  - [Der Standard documents a Jumpstyle contest at the first Krocha party in Vienna's Lugner City. The contest brought Jumpstyle into a local youth event with a separate style component.](https://www.derstandard.at/story/3326850/wir-sagen-nicht-nach-jedem-satz-bam-oida) <!-- jun-event:314 -->
+  - [Der Standard reports that the first Krocha party at Vienna's Lugner City held a contest that judged both clothing style and Jumpstyle dancing.](https://www.derstandard.at/story/3326850/wir-sagen-nicht-nach-jedem-satz-bam-oida) <!-- jun-event:314 -->
 - **June**:
   - Techniques are well-established and keep evolving every second, Germany, Poland and Russia start to develop their own techniques. People are now dancing to Hardstyle as Jumpstyle is slower than their needs to evolve in speed technique.
 - **June 7 (upload)**:
@@ -345,7 +345,7 @@ Add your Nation's information.
   - [A preserved April 2009 snapshot of JumpstylePolska.pl shows dedicated forum sections for `Zloty` (meetings) and `Liga Jumpstyle Polska`, confirming the community infrastructure behind Poland's events and leagues.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
   - [A JumpForce UK meeting in Cardiff is preserved by a video published on February 11; because the event date is not stated, the upload date is used.](https://youtu.be/F_jQO7fKimA)
 - **March**:
-  - [A first-person account places a Jumpstyle duo at the Let's Dance competition run by Filadelfia in Drammen. The linked performance video independently records their third place.](https://maritashage.blogspot.com/2009/11/) [Competition performance.](https://www.youtube.com/watch?v=_39gH2wRV2Q) <!-- jun-event:317 -->
+  - [A first-person account places a Jumpstyle duo at the Let's Dance competition run by Filadelfia in Drammen.](https://maritashage.blogspot.com/2009/11/) [The performance video identifies the duo as third-place finishers.](https://www.youtube.com/watch?v=_39gH2wRV2Q) <!-- jun-event:317 -->
 - **March 1 (league end)**:
   - [JumpStylers.ru's first all-Russian league, listed from October 1, 2008 to March 1, 2009, awards HardFreeStyle to Lonelyhawk, FreeStyle to k4^Jumpen, SideJump to Samurai and RealHardJump to Yarche.](https://jumpstylers.ru/jumpstyle-league-winners.html) [FreeStyle final.](https://www.youtube.com/watch?v=Intj8PORYag) [SideJump final.](https://www.youtube.com/watch?v=igoxerV3D3M) [JUN competition index.](https://github.com/Mreaggle/JumpstyleUnitedNations/tree/main/JumpstyleArchive/JumpstyleCompetitionsDatabase) <!-- jun-event:299 -->
 - **March**:
@@ -372,7 +372,7 @@ Add your Nation's information.
   - [Atomic Destination Team founded in 2009 (ADT) participates in Poland's Got Talent program.](https://www.youtube.com/watch?v=B4FP-ACzWks)
 - **June 2 (archive captures)**:
   - [The JumpstylePolska league board lists four archived editions, with edition IV designated Duo, and separate areas for registration, matches and league discussion.](https://web.archive.org/web/20090602014856/http://www.jumpstylepolska.pl:80/viewforum.php?f=33) [The fourth-edition board preserves the bracket, including Cebul and dRac appearing against Sato and Messi in the round of 16 and against Tabuz and Chruściel in the quarterfinals.](https://web.archive.org/web/20090602015400/http://www.jumpstylepolska.pl:80/viewforum.php?f=49) <!-- jun-event:311 -->
-  - [JumpstylePolska's meeting board lists June announcements for Zawadka on June 13, Wrocław on a revised June 20 date and a national gathering in Przemyśl on June 26–27. These surviving announcements document planning across cities.](https://web.archive.org/web/20090602015246/http://www.jumpstylepolska.pl:80/viewforum.php?f=19) <!-- jun-event:312 -->
+  - [JumpstylePolska's meeting board lists a meeting in Zawadka for June 13, a revised meeting date of June 20 for Wrocław and a national gathering in Przemyśl for June 26–27.](https://web.archive.org/web/20090602015246/http://www.jumpstylepolska.pl:80/viewforum.php?f=19) <!-- jun-event:312 -->
 - **July 14 (league end)**:
   - [The Main JumpStyle League and its parallel New Generation competition run from April 1 to July 14. The main winners are LonelyHawk (FreeStyle), ch4mpl8 (SideJump), and 1px and OopS (DuoJump). LookAtMeOnly (HardFreeStyle) and djingle (SideJump) win the New Generation divisions.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Main league DuoJump final.](https://www.youtube.com/watch?v=j-436tDWeWg) [New Generation SideJump final.](https://www.youtube.com/watch?v=Kc84Feom3nA) <!-- jun-event:300 -->
 - **July**:
@@ -398,7 +398,7 @@ Add your Nation's information.
   - The [2025 community review](global-review.md) records Snak'e joining Hardzone, Jumperz Evolution merging with Hard Zone, Dutch-style influence reaching German and Spanish dancers through JumperKelvin, and a period of intense Russian-Ukrainian experimentation.
   - The same review preserves the planned Furious Squad/Wawa Jumpers collaboration and the Tapsik versus DannieL battle at a Kraków meeting as community testimony requiring further event-level documentation.
 - **December 6 (upload)**:
-  - [A participant video identifies Tommy and Shane as an Irish Jumpstyle duo. The title identifies Ireland, and the description names both dancers. December 6 is the publication date. The filming date and town remain open.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- jun-event:332 -->
+  - [A participant video published on December 6 identifies the Jumpstyle duo as Irish in its title and names the dancers as Tommy and Shane in its description. The filming date and town remain unknown.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- jun-event:332 -->
 
 ---
 
@@ -632,7 +632,7 @@ Add your Nation's information.
 - **February**:
   - A few more videos of Mreaggle and Dourado are released, now including LuFe, the new FBS member.
 - **March 29–30**:
-  - [Dansens Hus programmes To Da Bone in Stockholm, bringing Jumpstyle to its main stage over two days. Its year-end report records the run.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- jun-event:325 -->
+  - [Dansens Hus programmes two main-stage performances of (LA)HORDE's To Da Bone in Stockholm on March 29 and 30. The programme describes a cast of European Jumpstyle dancers.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- jun-event:325 -->
 - **April 13**:
   - [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- jun-event:286 -->
 - **April 21**:
@@ -643,6 +643,8 @@ Add your Nation's information.
   - [Flashback Festival returns for its second Belgian edition, confirming an organized audience for Jump-era repertory after the commercial peak.](https://www.bassevents.be/tags/flashback-festival)
 - **October 13**:
   - [Jumpers reunite for a Jumpstyle Meeting in Milan, Italy, under the explicit message "We are back."](https://youtu.be/eShvP6R8d4g)
+- **December 7 (upload)**:
+  - [Anor, a jumper from Belarus, publishes his semifinal entry against Bio' in the seventh edition of IJL UK.](https://www.youtube.com/watch?v=4yHXmLFpfEM) <!-- jun-event:333 -->
 - **During 2019**:
   - The [2025 community review](global-review.md) records a more cohesive United States online community taking shape alongside the renewed Brazilian meetings.
 
@@ -780,7 +782,7 @@ Add your Nation's information.
 - **October 31**:
   - [B2S brings Pussy Lounge back to Rotterdam Ahoy for its 25th anniversary. The announced line-up includes Pat B, Dr. Rude and Ruthless; the production partner's recap confirms the Rotterdam date. The event covered multiple harder styles.](https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete) [Production recap.](https://www.backbone-international.com/portfolio/pussy-lounge-2026/) <!-- jun-event:291 -->
 - **November 7 (programme)**:
-  - [The promoter's Doop programme for DJ WÜRM's Shanghai date includes Jumpstyle among several advertised club styles. The listing documents the bill and its genre descriptions.](https://ra.co/events/2577977) <!-- jun-event:331 -->
+  - [The promoter lists Jumpstyle among the advertised styles for DJ WÜRM's November 7 date at Doop in Shanghai.](https://ra.co/events/2577977) <!-- jun-event:331 -->
 - **November 8–18 (judging window)**:
   - [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- jun-event:292 -->
 - **November 18**:

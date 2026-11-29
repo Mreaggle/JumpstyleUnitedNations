@@ -31,6 +31,7 @@ Priority is event date from the source title or description, then an explicit da
 - Add an archived URL for fragile or deleted pages.
 - Preserve source language and original names.
 - Summarize; do not copy entire articles, forum posts or descriptions.
+- Attribute genre labels and assessments of historical significance to named sources. Use documented details such as dates, credits and results when a source supports a factual description only.
 - Do not use search snippets as final evidence when the underlying page can be checked.
 - Do not use private chats as citations.
 
