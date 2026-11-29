@@ -1161,10 +1161,15 @@
 #### 2012
 
 - **April**: The [2025 community review](global-review.md) additionally records Lukier, Sosho, Phantom, Mr. Covin, J*Air, Belir, Shkap, Kamilkadze, Wiewior and Cost in the international generation and notes that Sidejump was fading as a separate Russian category. <!-- global-event:184 -->
+- **July 20**: [The Hard Evol Beatbreakerz league concludes after six months. JumpStylers.ru lists Forest (Solo), SheVa and Motor (DuoJump), Fokin3DoX (RealSideJump), IriSka (women's division), and Sky and Shkap (Feat).](https://jumpstylers.ru/jumpstyle-league-winners.html) [Women's final.](https://www.youtube.com/watch?v=EcS-jJ6L0Cs) [Feat final.](https://www.youtube.com/watch?v=PrRxJ3HSWi0) <!-- global-event:187 -->
 
 #### 2013
 
 - **January 17**: [The fourth Ukrainian Jumpstyle Meeting aftermovie brings together Ukrainian and Russian jumpers; because no separate event date survives, the publication date is used.](https://www.youtube.com/watch?v=2ATYQUM--js) <!-- global-event:191 -->
+
+#### 2015
+
+- **October 28–29 (results posts)**: [The Russian JumpStyle League 2015 judging thread records CAP winning Premier 3–2 against Shkap.](https://jumpstylers.ru/forum/premier-rjl-2015/44343-final.html) [The Medium judging thread names DENDI the winner against Lucky.](https://jumpstylers.ru/forum/medium-rjl-2015/44344-final.html) [Premier final footage.](https://www.youtube.com/watch?v=y-6ZzcSzABM) [Medium final footage.](https://www.youtube.com/watch?v=V0kQppR522s) <!-- global-event:313 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era
 

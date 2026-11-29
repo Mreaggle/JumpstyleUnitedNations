@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "JumpstyleTimeline/Global/global-timeline.md",
-  "sourceSha256": "fad3db0e62e39809f216f55e5f375903e9d868dbaf5ace824f8c1228104d79e0",
-  "expectedEventCount": 298,
+  "sourceSha256": "63c86e8925c5fc2b4e36d53b9833a13cf82257a15588c2be82c37c6ff8773f86",
+  "expectedEventCount": 313,
   "introCountries": [
     "BE",
     "NL"
@@ -297,7 +297,8 @@
       "LT"
     ],
     "187": [
-      "RU"
+      "RU",
+      "UA"
     ],
     "188": [
       "MX"
@@ -644,6 +645,52 @@
     ],
     "298": [
       "US"
+    ],
+    "299": [
+      "RU"
+    ],
+    "300": [
+      "RU"
+    ],
+    "301": [
+      "RU"
+    ],
+    "302": [
+      "RU"
+    ],
+    "303": [
+      "RU"
+    ],
+    "304": [
+      "RU"
+    ],
+    "305": [
+      "RU"
+    ],
+    "306": [
+      "RU"
+    ],
+    "307": [
+      "RU"
+    ],
+    "308": [
+      "RU"
+    ],
+    "309": [
+      "RU"
+    ],
+    "310": [
+      "RU"
+    ],
+    "311": [
+      "PL"
+    ],
+    "312": [
+      "PL"
+    ],
+    "313": [
+      "RU",
+      "UA"
     ],
     "001": [
       "JM"

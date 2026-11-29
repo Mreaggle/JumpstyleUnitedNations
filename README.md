@@ -117,6 +117,9 @@ and [latest research notes](docs/RESEARCH_STATUS.md).
 `npm run research:videos` refreshes the public player index using YouTube's
 oEmbed endpoint. The published archive keeps source links alongside any player.
 
+The [competition archive](JumpstyleArchive/JumpstyleCompetitionsDatabase/README.md)
+indexes recovered league results and archived brackets.
+
 ## License
 
 See [LICENSE](LICENSE). Individual linked media remains owned by its respective creators and platforms.

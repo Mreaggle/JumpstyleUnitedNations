@@ -32,7 +32,7 @@
 
 #### 2009
 
-- **March**: [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/) <!-- global-event:127 -->
+- **March**: [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/) [Film of the sixth Berlin meeting.](https://www.youtube.com/watch?v=SsikuMUUsw0) <!-- global-event:127 -->
 - **March 7**: [Jumpsession Bremen Vol. 6 takes place at the Bremer Dom, followed by the X-Flowsion Part IV afterparty; the official aftermovie was published on March 20.](https://www.youtube.com/watch?v=WDaI-8tSG60) <!-- global-event:128 -->
 - **May**: [The most famous virtual meeting of all time is held in Berlin.](https://www.youtube.com/watch?v=iWRolPgp9JY) <!-- global-event:131 -->
 - **September 13**: [Bielefeld sets the Guinness World Record for the largest Jumpstyle dance: 1,067 participants continue for thirteen minutes in an event organized by Christopher Kalkbrenner.](https://guinnessworldrecords.de/world-records/largest-jumpen-jumpstyle-dance) <!-- global-event:141 -->

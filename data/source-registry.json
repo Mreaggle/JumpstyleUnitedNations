@@ -168,7 +168,9 @@
       "language": "ru",
       "countries": ["RU", "PL", "GLOBAL"],
       "status": "supported",
-      "url": "https://jumpstylers.ru/jumpstyle-league-winners.html"
+      "url": "https://jumpstylers.ru/jumpstyle-league-winners.html",
+      "accessDate": "2026-11-29",
+      "recordIds": ["136", "173", "187", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310"]
     },
     {
       "id": "jumpstylers-site-map",
@@ -1401,6 +1403,97 @@
         "298"
       ],
       "eventDate": "2026-11-18",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "jumpstylepolska-league-board-june-2009",
+      "type": "archived-forum-index",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20090602014856/http://www.jumpstylepolska.pl:80/viewforum.php?f=33",
+      "archiveDate": "2009-06-02",
+      "recordIds": [
+        "311"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "jumpstylepolska-duo-board-june-2009",
+      "type": "archived-forum-index",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20090602015400/http://www.jumpstylepolska.pl:80/viewforum.php?f=49",
+      "archiveDate": "2009-06-02",
+      "recordIds": [
+        "311"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "jumpstylepolska-meetings-board-june-2009",
+      "type": "archived-forum-index",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20090602015246/http://www.jumpstylepolska.pl:80/viewforum.php?f=19",
+      "archiveDate": "2009-06-02",
+      "recordIds": [
+        "312"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "krakow-seventh-national-meeting-multijump",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=odfmHe2-_Mo",
+      "uploadDate": "2012-10-28",
+      "recordIds": [
+        "182"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "rjl-2015-premier-result",
+      "type": "organizer-results-thread",
+      "language": "ru",
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "status": "verified",
+      "url": "https://jumpstylers.ru/forum/premier-rjl-2015/44343-final.html",
+      "publicationDate": "2015-10-29",
+      "recordIds": [
+        "313"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "rjl-2015-medium-result",
+      "type": "organizer-results-thread",
+      "language": "ru",
+      "countries": [
+        "RU"
+      ],
+      "status": "verified",
+      "url": "https://jumpstylers.ru/forum/medium-rjl-2015/44344-final.html",
+      "publicationDate": "2015-10-28",
+      "recordIds": [
+        "313"
+      ],
       "accessDate": "2026-11-29"
     }
   ]

@@ -338,10 +338,12 @@ Add your Nation's information.
   - [The Polish Jumpstyle league is also in full swing and they work in the same way on the JumpstylePolska.pl forum. DannieL and Iceman are great legends and in March we have the biggest national meeting registered in Poland.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
   - [A preserved April 2009 snapshot of JumpstylePolska.pl shows dedicated forum sections for `Zloty` (meetings) and `Liga Jumpstyle Polska`, confirming the community infrastructure behind Poland's events and leagues.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
   - [A JumpForce UK meeting in Cardiff is preserved by a video published on February 11; because the event date is not stated, the upload date is used.](https://youtu.be/F_jQO7fKimA)
+- **March 1 (league end)**:
+  - [JumpStylers.ru's first all-Russian league, listed from October 1, 2008 to March 1, 2009, awards HardFreeStyle to Lonelyhawk, FreeStyle to k4^Jumpen, SideJump to Samurai and RealHardJump to Yarche.](https://jumpstylers.ru/jumpstyle-league-winners.html) [FreeStyle final.](https://www.youtube.com/watch?v=Intj8PORYag) [SideJump final.](https://www.youtube.com/watch?v=igoxerV3D3M) [JUN competition index.](https://github.com/Mreaggle/JumpstyleUnitedNations/tree/main/JumpstyleArchive/JumpstyleCompetitionsDatabase) <!-- jun-event:299 -->
 - **March**:
   - A video collection is made with several countries.
   - [A surviving film records the large Polish national gathering remembered by the community review as receiving RMF MAXXX support.](https://www.youtube.com/watch?v=3SUriHS1L5Y)
-  - [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/)
+  - [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/) [Film of the sixth Berlin meeting.](https://www.youtube.com/watch?v=SsikuMUUsw0)
 - **March 7**:
   - [Jumpsession Bremen Vol. 6 takes place at the Bremer Dom, followed by the X-Flowsion Part IV afterparty; the official aftermovie was published on March 20.](https://www.youtube.com/watch?v=WDaI-8tSG60)
 - **March 14–October 3**:
@@ -360,6 +362,11 @@ Add your Nation's information.
   - [Hardjump.lt documents the Šilutė HardStyle meet at the city's Culture and Entertainment Centre from 15:30, organized by GiWeR and JumP3r.](https://web.archive.org/web/20090531100638/http://www.hardjump.lt/index.php?option=com_content&view=article&id=264%3Asilutes-hardstyle-meet&catid=48%3Aparty-zone&Itemid=97&lang=)
 - **June**:
   - [Atomic Destination Team founded in 2009 (ADT) participates in Poland's Got Talent program.](https://www.youtube.com/watch?v=B4FP-ACzWks)
+- **June 2 (archive captures)**:
+  - [The JumpstylePolska league board lists four archived editions, with edition IV designated Duo, and separate areas for registration, matches and league discussion.](https://web.archive.org/web/20090602014856/http://www.jumpstylepolska.pl:80/viewforum.php?f=33) [The fourth-edition board preserves the bracket, including Cebul and dRac appearing against Sato and Messi in the round of 16 and against Tabuz and Chruściel in the quarterfinals.](https://web.archive.org/web/20090602015400/http://www.jumpstylepolska.pl:80/viewforum.php?f=49) <!-- jun-event:311 -->
+  - [JumpstylePolska's meeting board lists June announcements for Zawadka on June 13, Wrocław on a revised June 20 date and a national gathering in Przemyśl on June 26–27. These surviving announcements document planning across cities.](https://web.archive.org/web/20090602015246/http://www.jumpstylepolska.pl:80/viewforum.php?f=19) <!-- jun-event:312 -->
+- **July 14 (league end)**:
+  - [The Main JumpStyle League and its parallel New Generation competition run from April 1 to July 14. The main winners are LonelyHawk (FreeStyle), ch4mpl8 (SideJump), and 1px and OopS (DuoJump). LookAtMeOnly (HardFreeStyle) and djingle (SideJump) win the New Generation divisions.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Main league DuoJump final.](https://www.youtube.com/watch?v=j-436tDWeWg) [New Generation SideJump final.](https://www.youtube.com/watch?v=Kc84Feom3nA) <!-- jun-event:300 -->
 - **July**:
   - Poland created its own aesthetic and tricks and called it The Ownstyle.
   - [The Summer Jumpstyle League begins on July 15 at Jumpstylers.ru, with separate Freestyle and Sidejump divisions won by k4^Jumpen and Jagr, respectively.](https://jumpstylers.ru/jumpstyle-league-winners.html)
@@ -391,12 +398,16 @@ Add your Nation's information.
   - [The Ukrainian Jumpstyle League reaches its Freestyle semifinals in January, documenting a national competitive structure linked to jumpstyle.com.ua.](https://youtu.be/smzlm1_koIQ)
 - **January 14**:
   - [JumpLycan publishes `Hard Jump Is Lifestyle`, a seven-minute Hardjump compilation credited to The Big Jumpaz (TBJ).](https://www.youtube.com/watch?v=J3vQS_kBNeQ) [A contemporary German scene post identifies the duo as two jumpers from Mittweida](https://sven-l.blogspot.com/2009/09/show-weekend.html); no filming date survives, so the YouTube upload date is used.
+- **January 27 (league end)**:
+  - [The New Generation edition that began September 1, 2009 lists Slim as HardFreeStyle champion and MiracleJumper as SideJump champion.](https://jumpstylers.ru/jumpstyle-league-winners.html) [SideJump final.](https://www.youtube.com/watch?v=bWPkzDufuYQ) <!-- jun-event:301 -->
 - **January–May**:
   - [An archived Jumpstyle Germany calendar documents nine regional meetings across Burghausen, Osnabrück, Bochum, Cologne, Erfurt, Bielefeld, Essen, Wilhelmshaven and Cottbus, showing the density of Germany's organized meeting network in early 2010.](https://web.archive.org/web/20100129093807/http://jumpstyle-germany.eu/index.php?option=com_eventing&task=view&id=375)
 - **February**:
   - Standout years for jumpers like Scot, Badsz (now Russian Village Boys), S1dej and Jagr
 - **March**:
   - Development phase of the JSB League managed by Orkut.
+- **March 6 (league end)**:
+  - [The International JumpStyle League that began August 22, 2009 names Noise the FreeStyle champion and Energy and Noise the DuoJump champions. The archive explicitly leaves SideJump without a champion.](https://jumpstylers.ru/jumpstyle-league-winners.html) [FreeStyle final.](https://www.youtube.com/watch?v=V4HKrC3tMhA) <!-- jun-event:302 -->
 - **March 16**:
   - [Dance Generation USA publishes `Binda Jump Style Promo`, documenting Connecticut jumper Binda in the United States; no separate recording date survives, so the YouTube upload date is used.](https://youtu.be/YLgdoXLyab8)
 - **April**:
@@ -409,6 +420,8 @@ Add your Nation's information.
   - [Dance Generation USA publishes Binda's solo film `Illusion!`, preserving another early record of the Connecticut jumper and the American Hardjump scene; the upload date is used because no filming date is stated.](https://youtu.be/wGpCu410u2A)
 - **October 10**:
   - [The official aftermovie for the Moscow Style Battles Jumpstyle meeting is published; its description thanks the people who attended, but no separate event date survives, so the upload date is used.](https://www.youtube.com/watch?v=MMFTRx0Zyxo)
+- **October 22 (league end)**:
+  - [At the Russian JumpStyle Championship held February 25 to October 22, Noise wins HardFreeStyle, Badsz wins SideJump, and Scot and Pentalgin win DuoJump. The parallel New Generation edition lists PazZitiFF (FreeStyle) and Vit (SideJump) as winners.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Badsz vs Miracle.](https://www.youtube.com/watch?v=d4fwtrYRoKQ) [New Generation FreeStyle final.](https://www.youtube.com/watch?v=WNtRDEBNFyg) <!-- jun-event:303 -->
 - **October 23**:
   - [Jumpers from Kyiv and Donetsk meet in Donetsk, creating a documented intercity Ukrainian gathering.](https://youtu.be/CSQ9-UjSQG4)
 - **December 8**:
@@ -433,9 +446,15 @@ Add your Nation's information.
   - [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- jun-event:282 -->
 - **March**:
   - [Russian jumpers unite at a famous dance studio to record the video that would be one of the most famous over Jumpstyle in YouTube. They're dancing to Noisecontrollers - Confucius.](https://www.youtube.com/watch?v=xQIGg9rXsb0)
+- **April 14 (league end)**:
+  - [The Russian JumpStyle League that began October 5, 2010 names O'Neill the HardFreeStyle champion and GreG the SideJump champion.](https://jumpstylers.ru/jumpstyle-league-winners.html) [SideJump final.](https://www.youtube.com/watch?v=R8cVa2u4REk) <!-- jun-event:304 -->
 - **April**:
   - [RafaJumpen published the 2011 meeting in Ibirapuera. All-Ass organized the 2012 meeting in Ibirapuera. Highlights include Jumpers like Xafiix, Viitinho, Tibirius, Andrejumper, Castelar/R3birth, Cursebird, Lu4nzit0, RafaJumpen, Kaykee, Rafa3l, Matrix, Neo'trox, Juninho, ELNT, Ville and Dang3r.](https://www.youtube.com/watch?v=B4FP-ACzWks)
   - [Paris hosts its first documented Jumpstyle reunion on April 23, preserved by the event catalogue at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/33785-i-reunion-de-jumpstyle-paris-le-23-04-2011-htt.html)
+- **May 1 (league end)**:
+  - [The 2010/11 World JumpStyle League, which opened November 6, awards the solo title to Noise and DuoJump to Noise and Energy.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Solo final.](https://www.youtube.com/watch?v=chKindSMHKs) [DuoJump final.](https://www.youtube.com/watch?v=yWPhTUn9aPg) <!-- jun-event:305 -->
+- **September 14 (league end)**:
+  - [Three JumpStylers.ru summer leagues run from June 1 to September 14. Cost wins SideJump and Joey wins HardFreeStyle in New Generation. Ateas wins the Russian solo title, Focus and Hoste win Russian DuoJump, and Jagr wins the international solo title.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Cost's SideJump final.](https://www.youtube.com/watch?v=29Os7K-jzkA) [International solo final.](https://www.youtube.com/watch?v=HbZJMLvLmMo) <!-- jun-event:306 -->
 - **September 25**:
   - [The Women's World Jumpstyle League begins, running until March 24, 2012 and ending with Alinka as champion, a rare preserved record of a dedicated women's international division.](https://jumpstylers.ru/jumpstyle-league-winners.html)
 - **October 15**:
@@ -456,15 +475,23 @@ Add your Nation's information.
 - **February**:
   - All-Ass organized the 2012 meeting at Ibirapuera. Add more information about events and JSB.
   - [The third Italian Jumpstyle Meeting is held in Brescia on February 19, bringing together participants from the country's growing scene.](https://youtu.be/OJJ_zOeYV5s)
-- **March**:
-  - [A large multijump in Krakow records the continuing strength of Poland's meeting culture and collective performance.](https://youtu.be/SsikuMUUsw0)
+- **April 1 (league end)**:
+  - [The Russian JumpStyle League 2011/12 lists Quatre as HardFreeStyle champion and Stasoballaz as RealHardJump champion. Its SideJump division has no champion recorded by the organizer.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Final footage.](https://www.youtube.com/watch?v=weszAvdI6H0) <!-- jun-event:307 -->
 - **April**:
   - A new internationally visible generation expands the map beyond Europe, including [Dany in Italy](https://youtu.be/RVzg5YvG6k0?si=M6SME41IskQXaMBB), [Walle in Mexico](https://youtu.be/yiLAYlTyR4g?si=SkabFusK1aK4gG9X), [Lauth in Chile](https://youtu.be/1_Z3f4ZFfxQ?si=4LoSb9p35vwbYG1E) and [Cosmic in Indonesia](https://youtu.be/dR5fJsl9dXw?si=5pJfj-LB-1AoaAD8).
   - The [2025 community review](global-review.md) additionally records Lukier, Sosho, Phantom, Mr. Covin, J*Air, Belir, Shkap, Kamilkadze, Wiewior and Cost in the international generation and notes that Sidejump was fading as a separate Russian category.
   - [Dion Teurlings' film preserves Patrick Jumpen and Dion at the Poznań meeting.](https://youtu.be/4OLRJ27VU4g)
   - Public archives preserve Yabujin dancing before his later music career through [two Shuffle recordings](https://www.youtube.com/watch?v=TVBpISwCHlw) ([second recording](https://www.youtube.com/watch?v=HDCxKakMW0Y)) and a [Jumpstyle archive](https://www.youtube.com/watch?v=1MNDsM9RzQM).
+- **April 15 (league end)**:
+  - [The 2011/12 World JumpStyle League awards the solo title to Joey and DuoJump to Quatre and Stumz.](https://jumpstylers.ru/jumpstyle-league-winners.html) [DuoJump final.](https://www.youtube.com/watch?v=OSIeoaq_6m0) <!-- jun-event:308 -->
 - **July 20**:
-  - [The HEB league concludes after six months with solo, duo, Hardjump, women's and team divisions, illustrating how Russian-hosted online competitions had diversified their formats.](https://jumpstylers.ru/jumpstyle-league-winners.html)
+  - [The Hard Evol Beatbreakerz league concludes after six months. JumpStylers.ru lists Forest (Solo), SheVa and Motor (DuoJump), Fokin3DoX (RealSideJump), IriSka (women's division), and Sky and Shkap (Feat).](https://jumpstylers.ru/jumpstyle-league-winners.html) [Women's final.](https://www.youtube.com/watch?v=EcS-jJ6L0Cs) [Feat final.](https://www.youtube.com/watch?v=PrRxJ3HSWi0)
+- **August 27 (league end)**:
+  - [The Russian Summer JumpStyle League runs from May 1 to August 27 and names BioUniT the HardFreeStyle champion, T.o.x.i.c the SideJump champion, and JW and SheVa the Random Feat winners.](https://jumpstylers.ru/jumpstyle-league-winners.html) [HardFreeStyle final.](https://www.youtube.com/watch?v=wJPJQa6rucY) [Random Feat final.](https://www.youtube.com/watch?v=h6rw2JqPMRg) <!-- jun-event:309 -->
+- **October 1 (league end)**:
+  - [JumpStylers.ru records Vanito as solo champion of the World Summer JumpStyle League, which ran from June 1 to October 1.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- jun-event:310 -->
+- **October 28 (upload)**:
+  - [WianekJumper's video shows a large multijump at the seventh national Jumpstyle meeting in Kraków. October 28 is the 2012 upload date; the film's metadata does not give a separate meeting date.](https://www.youtube.com/watch?v=odfmHe2-_Mo) <!-- jun-event:182 -->
 - **November 13**:
   - [A Jumpstyle reunion is documented at Teatro Metropolitano in Tampico, Mexico, featuring Ownstyle and Hardjump; because no separate event date is stated, the upload date is used.](https://youtu.be/TNXwiscLY98)
 - **December 8**:
@@ -521,6 +548,8 @@ Add your Nation's information.
   - [An Argentina Jumpstyle Meeting takes place at Puerto Madero in Buenos Aires; because no separate event date is stated, the upload date is used.](https://youtu.be/YhvNyxMt9Ng)
 - **Early September**:
   - [The first local Jumpstyle gathering in Tuczępy, Poland, closes the youth project “Skacząc w dorosłość”. Its participant report names visiting dancers from Piekary Śląskie, Katowice, Bielsko-Biała, Kraków and Pabianice; the Piekary youth centre confirms Total Monkey Squad attended.](https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf) [Youth centre record.](https://mdk2.piekary.pl/page/96/) <!-- jun-event:283 -->
+- **October 28–29 (results posts)**:
+  - [The Russian JumpStyle League 2015 judging thread records CAP winning Premier 3–2 against Shkap.](https://jumpstylers.ru/forum/premier-rjl-2015/44343-final.html) [The Medium judging thread names DENDI the winner against Lucky.](https://jumpstylers.ru/forum/medium-rjl-2015/44344-final.html) [Premier final footage.](https://www.youtube.com/watch?v=y-6ZzcSzABM) [Medium final footage.](https://www.youtube.com/watch?v=V0kQppR522s) <!-- jun-event:313 -->
 - **During 2015**:
   - [Jumpstylers.ru preserves a dedicated Russian Jumpstyle League 2015 index as well as the fourth Russian championship, showing that the competitive archive remained active well beyond its first wave.](https://jumpstylers.ru/site-map.html)
   - The [2025 community review](global-review.md) records Kuba and Jacopo in Italy taking over organization of the World Jumpstyle League.

@@ -2,6 +2,29 @@
 
 Last reviewed: 2026-11-29
 
+## Round 1 – JumpstylePolska.pl and JumpStylers.ru
+
+Before this pass, the timeline named k4^Jumpen and Jagr as Summer League
+division winners in 2009 and Alinka as Women's World League winner. It also
+mentioned Cost's New Generation win and several first-league participants.
+The HEB entry gave divisions without naming their winners. Round 1 records
+the results of all 19 editions on the organizer's 2008–2012 index, including
+two divisions with no champion, and recovers the 2015 Premier and Medium
+decisions from the judges' original posts. [Competition results](../JumpstyleArchive/JumpstyleCompetitionsDatabase/README.md)
+
+The June JumpstylePolska forum captures preserve league rules and results
+thread titles, fourth-edition pairings, and dated meeting announcements. The
+original bodies of the first- and second-edition results posts were unavailable
+in the checked captures. A final video or bracket title establishes the pairing
+until a score, summary or winner's statement can corroborate its outcome.
+
+Record **182** now cites the film of the seventh national Kraków meeting.
+October 28, 2012 is its upload date. The video gives no separate event date.
+The previously misattributed video is linked from **127**, the sixth Berlin
+meeting. Record **187** now uses the categories on the results page, including
+RealSideJump and Feat, and names the winners. Round 1 brings the archive from
+298 to 313 records and preserves the existing IDs.
+
 ## Documentary planner pilot, November 29, 2026
 
 The [documentary planner](COUNTRY_RESEARCH.md#documentary-investigation) adds
@@ -18,11 +41,8 @@ that a year-only link count would miss. The Global Timeline went from 293 to
 | Poland, local continuity, 2016 | Polish searches for workshops and cultural centres, then the Tuczępy municipal press archive | The [October bulletin, page 21](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) documents the July 30 gathering, its workshops and tournament as a follow-up to the 2015 youth project. Record 297. |
 | United States, November 2026 releases | Bandcamp search for November releases, then the label's credits and description | [United Jump Front](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) dates JANKYSLAPPY's debut EP to November 18 and places it in the collective's Newstyle and Newscore repertoire. Record 298. |
 
-Review flag for existing record 182. Its [cited upload](https://www.youtube.com/watch?v=SsikuMUUsw0)
-is titled “6. Jumpstyle Meeting in Berlin” and was uploaded in April 2009.
-It cannot substantiate the March 2012 Kraków claim. Locate the original Polish
-source before resolving that entry. This review covers the five pilot scopes
-and this citation conflict.
+The pilot flagged the citation on record 182. Round 1 later resolved the
+attribution with the Kraków upload described above.
 
 ## November 2026 research pass
 

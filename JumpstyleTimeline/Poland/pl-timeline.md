@@ -1171,6 +1171,8 @@
 - **February**: [A preserved April 2009 snapshot of JumpstylePolska.pl shows dedicated forum sections for `Zloty` (meetings) and `Liga Jumpstyle Polska`, confirming the community infrastructure behind Poland's events and leagues.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/) <!-- global-event:123 -->
 - **March**: [A surviving film records the large Polish national gathering remembered by the community review as receiving RMF MAXXX support.](https://www.youtube.com/watch?v=3SUriHS1L5Y) <!-- global-event:126 -->
 - **June**: [Atomic Destination Team founded in 2009 (ADT) participates in Poland's Got Talent program.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:134 -->
+- **June 2 (archive captures)**: [The JumpstylePolska league board lists four archived editions, with edition IV designated Duo, and separate areas for registration, matches and league discussion.](https://web.archive.org/web/20090602014856/http://www.jumpstylepolska.pl:80/viewforum.php?f=33) [The fourth-edition board preserves the bracket, including Cebul and dRac appearing against Sato and Messi in the round of 16 and against Tabuz and Chruściel in the quarterfinals.](https://web.archive.org/web/20090602015400/http://www.jumpstylepolska.pl:80/viewforum.php?f=49) <!-- global-event:311 -->
+- **June 2 (archive captures)**: [JumpstylePolska's meeting board lists June announcements for Zawadka on June 13, Wrocław on a revised June 20 date and a national gathering in Przemyśl on June 26–27. These surviving announcements document planning across cities.](https://web.archive.org/web/20090602015246/http://www.jumpstylepolska.pl:80/viewforum.php?f=19) <!-- global-event:312 -->
 - **July**: Poland created its own aesthetic and tricks and called it The Ownstyle. <!-- global-event:135 -->
 - **July**: [The Summer Jumpstyle League begins on July 15 at Jumpstylers.ru, with separate Freestyle and Sidejump divisions won by k4^Jumpen and Jagr, respectively.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- global-event:136 -->
 - **September**: [Jumpers like DannieL and Samurai are already well-recognized for their own styles.](https://www.youtube.com/watch?v=XHk4fOR9Bts) <!-- global-event:140 -->
@@ -1192,9 +1194,9 @@
 #### 2012
 
 - **January**: [Patrick Jumpen admires Polish Jump and travels to Poznan with Dion Teurlings for a national meeting.](https://youtu.be/4OLRJ27VU4g) <!-- global-event:179 -->
-- **March**: [A large multijump in Krakow records the continuing strength of Poland's meeting culture and collective performance.](https://youtu.be/SsikuMUUsw0) <!-- global-event:182 -->
 - **April**: The [2025 community review](global-review.md) additionally records Lukier, Sosho, Phantom, Mr. Covin, J*Air, Belir, Shkap, Kamilkadze, Wiewior and Cost in the international generation and notes that Sidejump was fading as a separate Russian category. <!-- global-event:184 -->
 - **April**: [Dion Teurlings' film preserves Patrick Jumpen and Dion at the Poznań meeting.](https://youtu.be/4OLRJ27VU4g) <!-- global-event:185 -->
+- **October 28 (upload)**: [WianekJumper's video shows a large multijump at the seventh national Jumpstyle meeting in Kraków. October 28 is the 2012 upload date; the film's metadata does not give a separate meeting date.](https://www.youtube.com/watch?v=odfmHe2-_Mo) <!-- global-event:182 -->
 
 #### 2013
 

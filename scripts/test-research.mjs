@@ -1,8 +1,17 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { parseGlobalTimeline } from "./lib/timeline.mjs";
 
 const cli = fileURLToPath(new URL("./research.mjs", import.meta.url));
+
+const movedRecord = parseGlobalTimeline(`## Global
+#### 2012
+  - First legacy entry
+  - Third legacy entry
+  - Second entry moved to a later date <!-- jun-event:002 -->`);
+assert.deepEqual(movedRecord.events.map(({ id }) => id), ["001", "003", "002"]);
+
 function plan(...args) {
   return JSON.parse(execFileSync(process.execPath, [cli, "plan", ...args, "--json"], { encoding: "utf8" }));
 }

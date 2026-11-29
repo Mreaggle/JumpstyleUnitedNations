@@ -203,7 +203,7 @@
 #### 2012 🇵🇱 🇧🇷 🇮🇹 🇲🇽 🇨🇱 🇮🇩 🇫🇷 🇺🇦 🇷🇺 🌎
 > Patrick Jumpen & Dion attend Poznan meeting. All-Ass organizes Ibirapuera meeting (BR). Krakow meeting features potentially largest multijump. Sidejump fades as distinct category in Russia. Yabujin active as shuffler/jumper (LT).
 ---
--   **~2012**: Key figures: Dany (IT), Walle (MX), Lukier (PL), Lauth (CL), Cosmic (ID), Sosho (PL), Phantom (PL), Mr. Covin (FR), J*Air (UA), Belir (UA), Shkap (UA), Kamilkadze (PL), Wiewior (PL), Cost (RU). [Krakow Multijump Video](https://youtu.be/SsikuMUUsw0). [All-Ass Ibirapuera Meeting Video](https://www.youtube.com/watch?v=B4FP-ACzWks). [Poznan Meeting Video (Dion)](https://youtu.be/4OLRJ27VU4g). [Yabujin Shuffling 1](https://www.youtube.com/watch?v=TVBpISwCHlw), [Yabujin Shuffling 2](https://www.youtube.com/watch?v=HDCxKakMW0Y), [Yabujin Jumping Archive](https://www.youtube.com/watch?v=1MNDsM9RzQM).
+-   **~2012**: Key figures: Dany (IT), Walle (MX), Lukier (PL), Lauth (CL), Cosmic (ID), Sosho (PL), Phantom (PL), Mr. Covin (FR), J*Air (UA), Belir (UA), Shkap (UA), Kamilkadze (PL), Wiewior (PL), Cost (RU). [Kraków MultiJump Video](https://www.youtube.com/watch?v=odfmHe2-_Mo). [All-Ass Ibirapuera Meeting Video](https://www.youtube.com/watch?v=B4FP-ACzWks). [Poznan Meeting Video (Dion)](https://youtu.be/4OLRJ27VU4g). [Yabujin Shuffling 1](https://www.youtube.com/watch?v=TVBpISwCHlw), [Yabujin Shuffling 2](https://www.youtube.com/watch?v=HDCxKakMW0Y), [Yabujin Jumping Archive](https://www.youtube.com/watch?v=1MNDsM9RzQM).
 
 ---
 

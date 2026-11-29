@@ -1,4 +1,7 @@
 export function parseGlobalTimeline(markdown, { includeSectionEras = true } = {}) {
+  const markerPattern = /\s+<!-- jun-event:(\d{3,}) -->\s*$/;
+  const lines = markdown.split(/\r?\n/);
+  const explicitIds = new Set(lines.filter((line) => /^ {2}- +/.test(line)).map((line) => line.match(markerPattern)?.[1]).filter(Boolean));
   const eras = [];
   const events = [];
   const preamble = [];
@@ -10,7 +13,7 @@ export function parseGlobalTimeline(markdown, { includeSectionEras = true } = {}
   let legacyId = 0;
   let beforeGlobal = true;
 
-  for (const line of markdown.split(/\r?\n/)) {
+  for (const line of lines) {
     if (line.startsWith("## Global")) {
       beforeGlobal = false;
       continue;
@@ -54,8 +57,13 @@ export function parseGlobalTimeline(markdown, { includeSectionEras = true } = {}
 
     const record = line.match(/^ {2}- +(.+)$/);
     if (record) {
-      const marker = record[1].match(/\s+<!-- jun-event:(\d{3,}) -->\s*$/);
-      const id = marker?.[1] ?? String(++legacyId).padStart(3, "0");
+      const marker = record[1].match(markerPattern);
+      let id = marker?.[1];
+      if (!id) {
+        do {
+          id = String(++legacyId).padStart(3, "0");
+        } while (explicitIds.has(id));
+      }
       const text = marker ? record[1].slice(0, marker.index) : record[1];
       const event = { id, era: era.title, year: year.year, end: year.end, month, markdown: text };
       year.events.push(event);
