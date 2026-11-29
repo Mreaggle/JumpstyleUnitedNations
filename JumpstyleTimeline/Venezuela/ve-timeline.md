@@ -1141,6 +1141,30 @@
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Venezuela._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2009
+
+- **During 2009**: [The Hard&Jump Venezuela Hall of Fame records a national champion for the 2009 Liga Nacional de Jumpstyle Venezuela (1LNJV). The archived index identifies the league and result category.](https://web.archive.org/web/20120901005656/http://hardjumpvzla.ucoz.com:80/publ) <!-- global-event:340 -->
+
+#### 2010
+
+- **April 10 (upload)**: [A participant uploads a duo performance titled JumpStyle Venezuela – Duo Jump. The upload gives no city or filming date.](https://www.youtube.com/watch?v=dW2bXDZDgYk) <!-- global-event:341 -->
+
+#### 2011
+
+- **August 29 (league promotion upload)**: [HardJump Venezuela publishes a video promoting a national league for Venezuelan jumpers. The archived forum labels the third national league as a 2011–2012 edition and lists a final-round results topic.](https://www.youtube.com/watch?v=SMIJmJlv5hg) [Archived organizing forum.](https://web.archive.org/web/20120901001716/http://hardjumpvzla.ucoz.com:80/forum) <!-- global-event:346 -->
+
+#### 2012
+
+- **July 14 (league announcement)**: [Hard&Jump Venezuela announces its fourth national Jumpstyle league. The notice gives September 1–22 as the registration period and lists new rounds by level and Feat and Duo divisions.](https://web.archive.org/web/20120825040012/http://hardjumpvzla.ucoz.com:80/news/rss) <!-- global-event:353 -->
+- **August 6 (organizer report)**: [Hard&Jump Venezuela publishes a report on its sixth meeting, in Carabobo. August 6 is the report date.](https://web.archive.org/web/20120825042937/http://hardjumpvzla.ucoz.com:80/news/2012-08) <!-- global-event:355 -->
+- **During 2012 (organizer calendar)**: [Hard&Jump Venezuela's archived calendar lists the fifth meeting in Caracas as completed. The calendar was captured on September 1 and gives no event day.](https://web.archive.org/web/20120901001717/http://hardjumpvzla.ucoz.com:80/index/eventos_proximos_de_hjv_2011_2012/0-4) <!-- global-event:389 -->
+
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2025
+
+- **May 29 (upload)**: [Honterz publishes a HardJump performance titled Jumpstyle 2025 / HardJump Venezuela. The uploader identifies Venezuela in the title.](https://www.youtube.com/watch?v=gVZUr3LpQEQ) <!-- global-event:380 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

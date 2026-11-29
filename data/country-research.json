@@ -95,7 +95,7 @@
       "code": "AW",
       "name": "Aruba",
       "timeline": "JumpstyleTimeline/Aruba/aw-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -144,7 +144,7 @@
       "code": "BB",
       "name": "Barbados",
       "timeline": "JumpstyleTimeline/Barbados/bb-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -382,7 +382,7 @@
       "code": "CR",
       "name": "Costa Rica",
       "timeline": "JumpstyleTimeline/Costa Rica/cr-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -459,7 +459,7 @@
       "code": "EC",
       "name": "Ecuador",
       "timeline": "JumpstyleTimeline/Ecuador/ec-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -648,7 +648,7 @@
       "code": "GT",
       "name": "Guatemala",
       "timeline": "JumpstyleTimeline/Guatemala/gt-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -704,7 +704,7 @@
       "code": "HN",
       "name": "Honduras",
       "timeline": "JumpstyleTimeline/Honduras/hn-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1131,7 +1131,7 @@
       "code": "NI",
       "name": "Nicaragua",
       "timeline": "JumpstyleTimeline/Nicaragua/ni-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1215,7 +1215,7 @@
       "code": "PA",
       "name": "Panama",
       "timeline": "JumpstyleTimeline/Panama/pa-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1236,7 +1236,7 @@
       "code": "PE",
       "name": "Peru",
       "timeline": "JumpstyleTimeline/Peru/pe-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1502,7 +1502,7 @@
       "code": "SR",
       "name": "Suriname",
       "timeline": "JumpstyleTimeline/Suriname/sr-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1593,7 +1593,7 @@
       "code": "TT",
       "name": "Trinidad and Tobago",
       "timeline": "JumpstyleTimeline/Trinidad and Tobago/tt-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1677,7 +1677,7 @@
       "code": "UY",
       "name": "Uruguay",
       "timeline": "JumpstyleTimeline/Uruguay/uy-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1698,7 +1698,7 @@
       "code": "VE",
       "name": "Venezuela",
       "timeline": "JumpstyleTimeline/Venezuela/ve-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": true
     },
     {

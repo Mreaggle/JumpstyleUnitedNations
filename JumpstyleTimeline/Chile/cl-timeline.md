@@ -1153,7 +1153,21 @@
 
 - **January**: [Chile's "First Summer Meet Up" is preserved by a video published on January 8; because no separate event date is stated, the upload date is used.](https://youtu.be/3MT35IfrKGs) <!-- global-event:190 -->
 
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2019
+
+- **January 16 (upload)**: [Mat1 posts his report on the national Hard Dance tournament organized by Jumpstyle Chile in Santiago. He names Neon as the organizer, Torny as the winner and Frannkz as runner-up.](https://www.youtube.com/watch?v=vFlRzJS6C_Q) <!-- global-event:370 -->
+
+#### 2020
+
+- **October 24 (league notice)**: [Jumpstyle Chile announces an extension to October 24 for submissions to its 2020 Cuadrangular and explains how late submissions affect team scores.](https://www.youtube.com/watch?v=FZ4_iXrOzII) <!-- global-event:373 -->
+
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2022
+
+- **December 11 (upload)**: [A participant publishes a film of the international Jumpstyle meet in Santiago de Chile. The title identifies the gathering as a 2022 event.](https://www.youtube.com/watch?v=POdaBQ5LlCw) <!-- global-event:375 -->
 
 #### 2023
 
@@ -1162,5 +1176,11 @@
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
+
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **September 30 (upload)**: [Piwie publishes footage of the 2026 Jumpstyle Chile meet at Baquedano. The description mentions both Chilean and international jumpers.](https://www.youtube.com/watch?v=gP6i6Yf3nBo) <!-- global-event:387 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

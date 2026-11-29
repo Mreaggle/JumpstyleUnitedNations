@@ -646,11 +646,27 @@
 
 - **October 15**: [Dance Generation USA publishes `BLaCK Presents. Freestyle Feelings`, documenting New York jumper Black's return in a freestyle performance; the upload date is used because no filming date is stated.](https://youtu.be/XGlJS-m60m4) <!-- global-event:174 -->
 
+#### 2012
+
+- **July 16 (upload)**: [Hops posts footage of what he calls the third Los Angeles Jumpstyle meet at Santa Monica Beach and reports roughly 24 participants.](https://www.youtube.com/watch?v=SBMVZrtzK8E) <!-- global-event:354 -->
+
 #### 2013
 
 - **December**: [The 6th Annual Los Angeles Jump Meeting brings together the Southern California scene; its 2013 event title, video and participating crews were preserved by Jumpstyle Brasil in January 2014.](https://web.archive.org/web/20140214012333/http://jumpstyle.com.br/2014/02/6th-annual-los-angeles-jump-meeting-2013/) <!-- global-event:197 -->
 
+#### 2014
+
+- **July 21 (upload)**: [Travsz publishes footage of the second annual Los Angeles Jumpstyle Competition at Venice Beach. The description credits Travsz, Fusion and Kev as judges and Hops as the DJ.](https://www.youtube.com/watch?v=Y5mSShCcwMY) <!-- global-event:357 -->
+
+#### 2015
+
+- **September 1 (upload)**: [Travsz publishes footage of the 2015 Los Angeles Jumpstyle Competition. The organizer describes the venue as a studio in downtown Los Angeles.](https://www.youtube.com/watch?v=xA0x0D6O1sU) <!-- global-event:360 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2016
+
+- **December 29**: [A participant video dates the Los Angeles Jumpstyle Meeting to December 29 and lists solo performers alongside Our Stylez Team and Los Angeles Hard Jumperz.](https://www.youtube.com/watch?v=VbsAiyFbskM) <!-- global-event:363 -->
 
 #### 2019
 
@@ -671,9 +687,12 @@
 #### 2025
 
 - **January**: The [2025 community review](global-review.md) records Grinzler publishing a United States tribute, Filip offering an online course and Snak'e sharing aerial footage during the month's renewed international activity. <!-- global-event:261 -->
+- **April 19 (programme)**: [The Muakk promoter bills New York Jumpstyle DJ Jessxo at Video Club in Bogotá alongside Freebot of Monterrey and other artists.](https://ra.co/events/2138748) <!-- global-event:379 -->
+- **September 6 (programme)**: [The Chicago JUMPCORE organizer advertises Jumpstyle, Gabber and Hardcore for the September 6 event at Ingrown.](https://ra.co/events/2239009) <!-- global-event:382 -->
 
 #### 2026
 
+- **March 11 (release)**: [United Jump Front releases SAINTCLAIR's four-track BODYWORK EP. The label identifies SAINTCLAIR as Barbados-raised and New York-based and describes the record as Hard House, Hard Club and Clubtek with Latin club influences. Jumpstyle appears among the release tags.](https://unitedjumpfront.bandcamp.com/album/bodywork) <!-- global-event:384 -->
 - **October 30**: [Natte Visstick releases the five-track EP “Jumpstyle Revolution” on 4 THE PEOPLE. Its track “Energy” with RomancePlanet connects the new release to artists associated with the online revival.](https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800) [Artist's release links.](https://linktr.ee/nattevisstick) <!-- global-event:290 -->
 - **November 18**: [United Jump Front releases San Diego producer JANKYSLAPPY's debut EP `Para Los Lokos`, with a remix by Arizona producer BREHCAT. The New York and New Jersey collective identifies itself with Jumpstyle, Hardstyle and Hard House. The EP documents the Newstyle and Newscore side of that scene.](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) <!-- global-event:298 -->
 

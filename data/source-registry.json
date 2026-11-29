@@ -1800,6 +1800,858 @@
       ],
       "uploadDate": "2019-12-07",
       "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-334",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=guVHTv38jrM",
+      "recordIds": [
+        "334"
+      ],
+      "eventDate": "2008-07-05",
+      "uploadDate": "2008-07-08",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-335",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=m4QiSVwFKEM",
+      "recordIds": [
+        "335"
+      ],
+      "uploadDate": "2008-08-28",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-co-336",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=SrAJAstpO3k",
+      "recordIds": [
+        "336"
+      ],
+      "uploadDate": "2009-05-29",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-337",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=UzKx-7_ufpg",
+      "recordIds": [
+        "337"
+      ],
+      "uploadDate": "2009-08-23",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ec-338",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "EC"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hiV_i4rxMjU",
+      "recordIds": [
+        "338"
+      ],
+      "uploadDate": "2009-08-28",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-pe-339",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "PE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vaIje1TDkIU",
+      "recordIds": [
+        "339"
+      ],
+      "uploadDate": "2009-09-01",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-340",
+      "type": "archived-organizer-results",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20120901005656/http://hardjumpvzla.ucoz.com:80/publ",
+      "recordIds": [
+        "340"
+      ],
+      "eventDate": "2009",
+      "archiveDate": "2012-09-01",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-341",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=dW2bXDZDgYk",
+      "recordIds": [
+        "341"
+      ],
+      "uploadDate": "2010-04-10",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-hn-342",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "HN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vdYv55r0A74",
+      "recordIds": [
+        "342"
+      ],
+      "uploadDate": "2010-08-23",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-gt-343",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "GT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=punW2OVJu7w",
+      "recordIds": [
+        "343"
+      ],
+      "uploadDate": "2010-11-18",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-sr-344",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "SR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=9gTjXN5_HK0",
+      "recordIds": [
+        "344"
+      ],
+      "uploadDate": "2011-07-23",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ni-345",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "NI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PqCQYNWgYTk",
+      "recordIds": [
+        "345"
+      ],
+      "uploadDate": "2011-08-17",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-346",
+      "type": "original-organizer-video",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=SMIJmJlv5hg",
+      "recordIds": [
+        "346"
+      ],
+      "uploadDate": "2011-08-29",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-co-347",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=RVykgyaZ6FQ",
+      "recordIds": [
+        "347"
+      ],
+      "eventDate": "2011-09-10",
+      "uploadDate": "2011-10-04",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cr-348",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "CR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=OZOxIZR4krc",
+      "recordIds": [
+        "348"
+      ],
+      "uploadDate": "2011-10-17",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-mx-349",
+      "type": "original-organizer-video",
+      "language": "es",
+      "countries": [
+        "MX"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=za0rp9UNl0o",
+      "recordIds": [
+        "349"
+      ],
+      "uploadDate": "2011-12-07",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cr-350",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=5ANK2u6lcy0",
+      "recordIds": [
+        "350"
+      ],
+      "uploadDate": "2012-01-23",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-gt-351",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "GT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=piJDkw3dePI",
+      "recordIds": [
+        "351"
+      ],
+      "uploadDate": "2012-03-13",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cr-352",
+      "type": "original-tutorial",
+      "language": "es",
+      "countries": [
+        "CR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=OdgFSMrXolg",
+      "recordIds": [
+        "352"
+      ],
+      "uploadDate": "2012-06-14",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-353",
+      "type": "archived-organizer-announcement",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20120825040012/http://hardjumpvzla.ucoz.com:80/news/rss",
+      "recordIds": [
+        "353"
+      ],
+      "archiveDate": "2012-08-25",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-us-354",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=SBMVZrtzK8E",
+      "recordIds": [
+        "354"
+      ],
+      "uploadDate": "2012-07-16",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-355",
+      "type": "archived-organizer-report",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20120825042937/http://hardjumpvzla.ucoz.com:80/news/2012-08",
+      "recordIds": [
+        "355"
+      ],
+      "archiveDate": "2012-08-25",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-mx-356",
+      "type": "original-organizer-video",
+      "language": "es",
+      "countries": [
+        "MX"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=6NYHD-FKHX0",
+      "recordIds": [
+        "356"
+      ],
+      "eventDate": "2014-04-05",
+      "uploadDate": "2014-04-24",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-us-357",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Y5mSShCcwMY",
+      "recordIds": [
+        "357"
+      ],
+      "uploadDate": "2014-07-21",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-gt-358",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "GT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=GBDgwEe0qPY",
+      "recordIds": [
+        "358"
+      ],
+      "uploadDate": "2014-09-15",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-mx-359",
+      "type": "original-organizer-video",
+      "language": "es",
+      "countries": [
+        "MX"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=DNc-61tZx2c",
+      "recordIds": [
+        "359"
+      ],
+      "eventDate": "2015-04-04",
+      "uploadDate": "2015-04-24",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-us-360",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=xA0x0D6O1sU",
+      "recordIds": [
+        "360"
+      ],
+      "uploadDate": "2015-09-01",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ni-361",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "NI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=md0ciS_MXbA",
+      "recordIds": [
+        "361"
+      ],
+      "uploadDate": "2015-12-09",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-pe-362",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "PE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=VuOPApPcX6s",
+      "recordIds": [
+        "362"
+      ],
+      "uploadDate": "2016-08-19",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-us-363",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=VbsAiyFbskM",
+      "recordIds": [
+        "363"
+      ],
+      "eventDate": "2016-12-29",
+      "uploadDate": "2016-12-30",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-364",
+      "type": "original-organizer-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PVBPboYrygQ",
+      "recordIds": [
+        "364"
+      ],
+      "eventDate": "2017-08-12",
+      "uploadDate": "2017-08-17",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-aw-365",
+      "type": "first-person-interview",
+      "language": "en",
+      "countries": [
+        "AW",
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://hardstylemag.com/maarten-vorwerk-jeckyll-hyde-jumps-not-dead/",
+      "recordIds": [
+        "365"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-pe-366",
+      "type": "original-organizer-video",
+      "language": "en",
+      "countries": [
+        "PE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=iVZkkOysXX0",
+      "recordIds": [
+        "366"
+      ],
+      "uploadDate": "2017-12-04",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ni-367",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "NI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=psGTewWxCns",
+      "recordIds": [
+        "367"
+      ],
+      "uploadDate": "2017-12-11",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-uy-368",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "UY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=BBhma820n14",
+      "recordIds": [
+        "368"
+      ],
+      "uploadDate": "2017-12-26",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ni-369",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "NI",
+        "MX"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ETIYoovxRkY",
+      "recordIds": [
+        "369"
+      ],
+      "uploadDate": "2018-12-09",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cl-370",
+      "type": "original-event-report",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vFlRzJS6C_Q",
+      "recordIds": [
+        "370"
+      ],
+      "uploadDate": "2019-01-16",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ec-371",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "EC"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=2bc62MJw9L4",
+      "recordIds": [
+        "371"
+      ],
+      "uploadDate": "2019-07-05",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ni-372",
+      "type": "original-community-compilation",
+      "language": "en",
+      "countries": [
+        "NI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lsr8T3ePbmM",
+      "recordIds": [
+        "372"
+      ],
+      "uploadDate": "2020-06-13",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cl-373",
+      "type": "original-organizer-announcement",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FZ4_iXrOzII",
+      "recordIds": [
+        "373"
+      ],
+      "uploadDate": "2020-10-24",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-gt-374",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "GT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=YAvFOY4CgYs",
+      "recordIds": [
+        "374"
+      ],
+      "uploadDate": "2021-08-05",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cl-375",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=POdaBQ5LlCw",
+      "recordIds": [
+        "375"
+      ],
+      "uploadDate": "2022-12-11",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ar-376",
+      "type": "original-competition-video",
+      "language": "en",
+      "countries": [
+        "AR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=OVs_PcDXZAw",
+      "recordIds": [
+        "376"
+      ],
+      "uploadDate": "2024-09-15",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-377",
+      "type": "venue-programme",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://theatromunicipal.org.br/eventos/danca-requiem-sp/",
+      "recordIds": [
+        "377"
+      ],
+      "eventDate": "2025-03-14/2025-03-23",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ca-378",
+      "type": "label-release",
+      "language": "en",
+      "countries": [
+        "CA"
+      ],
+      "status": "verified",
+      "url": "https://melleefresh.bandcamp.com/album/nasty-boys",
+      "recordIds": [
+        "378"
+      ],
+      "eventDate": "2025-03-21",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-co-379",
+      "type": "promoter-listing",
+      "language": "es",
+      "countries": [
+        "CO",
+        "US"
+      ],
+      "status": "verified",
+      "url": "https://ra.co/events/2138748",
+      "recordIds": [
+        "379"
+      ],
+      "eventDate": "2025-04-19",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-380",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=gVZUr3LpQEQ",
+      "recordIds": [
+        "380"
+      ],
+      "uploadDate": "2025-05-29",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-br-381",
+      "type": "venue-programme",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://theatromunicipal.org.br/eventos/danca-festival-de-danca-de-joinville-noite-de-gala/",
+      "recordIds": [
+        "381"
+      ],
+      "eventDate": "2025-07-27",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-us-382",
+      "type": "promoter-listing",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "verified",
+      "url": "https://ra.co/events/2239009",
+      "recordIds": [
+        "382"
+      ],
+      "eventDate": "2025-09-06",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-co-383",
+      "type": "venue-programme",
+      "language": "pt",
+      "countries": [
+        "CO",
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-turne-colombia/",
+      "recordIds": [
+        "383"
+      ],
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-bb-384",
+      "type": "label-release",
+      "language": "en",
+      "countries": [
+        "BB",
+        "US"
+      ],
+      "status": "verified",
+      "url": "https://unitedjumpfront.bandcamp.com/album/bodywork",
+      "recordIds": [
+        "384"
+      ],
+      "eventDate": "2026-03-11",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-mx-385",
+      "type": "venue-programme",
+      "language": "pt",
+      "countries": [
+        "MX",
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-de-sao-paulo-turne-mexico/",
+      "recordIds": [
+        "385"
+      ],
+      "eventDate": "2026-05-07/2026-05-12",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-pa-386",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "PA"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=EfV9ae85RTg",
+      "recordIds": [
+        "386"
+      ],
+      "uploadDate": "2026-06-20",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-cl-387",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=gP6i6Yf3nBo",
+      "recordIds": [
+        "387"
+      ],
+      "uploadDate": "2026-09-30",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-tt-388",
+      "type": "promoter-listing",
+      "language": "en",
+      "countries": [
+        "TT"
+      ],
+      "status": "verified",
+      "url": "https://trinbagoevents.com/event/myths-and-legends-hallo-rave-halloween-party/",
+      "recordIds": [
+        "388"
+      ],
+      "eventDate": "2026-10-31",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "americas-ve-389",
+      "type": "archived-organizer-calendar",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://web.archive.org/web/20120901001717/http://hardjumpvzla.ucoz.com:80/index/eventos_proximos_de_hjv_2011_2012/0-4",
+      "recordIds": [
+        "389"
+      ],
+      "eventDate": "2012",
+      "archiveDate": "2012-09-01",
+      "accessDate": "2026-11-29"
     }
   ]
 }

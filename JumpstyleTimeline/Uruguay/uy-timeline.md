@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Uruguay._
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2017
+
+- **December 26 (upload)**: [Sr Gillespie posts a Jumpstyle video whose title names Montevideo and says 2018. YouTube dates the upload to December 26, 2017. The filming date remains unspecified.](https://www.youtube.com/watch?v=BBhma820n14) <!-- global-event:368 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

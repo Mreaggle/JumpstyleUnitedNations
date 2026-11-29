@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Honduras._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2010
+
+- **August 23 (upload)**: [A dancer identifies Honduras in the title and description of his first Jumpstyle video.](https://www.youtube.com/watch?v=vdYv55r0A74) <!-- global-event:342 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

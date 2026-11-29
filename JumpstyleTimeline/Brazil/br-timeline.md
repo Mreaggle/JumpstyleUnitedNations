@@ -1153,6 +1153,8 @@
 #### 2008
 
 - **January**: Anaobr, Tibirius, Viitiinho, Natin, Iolando and Grilox are names that emerge between this year and the next. Teams like Xtreme - Phodonikus and Drop Jumperz emerge. <!-- global-event:091 -->
+- **July 5**: [A participant records the third Jumpstyle and Hardstyle meeting in Brasília. He dates it to July 5, places it in the parking area of the Nossa Senhora de Fátima church and reports 22 attendees.](https://www.youtube.com/watch?v=guVHTv38jrM) <!-- global-event:334 -->
+- **August 28 (upload)**: [A participant publishes footage of the fifth Jumpstyle and Melbourne Shuffle meeting in Brasília. The description says experienced dancers taught the basic steps to beginners.](https://www.youtube.com/watch?v=m4QiSVwFKEM) <!-- global-event:335 -->
 - **November 2 (upload)**: [A copy of Olympikus's Brazilian commercial featuring Jumpstyle is published online. The upload documents the 2008 advertising campaign; the national meeting remembered by the Brazilian community is separately recorded in 2009.](https://www.youtube.com/watch?v=tXq1O-RtMqs) <!-- global-event:280 -->
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
@@ -1161,6 +1163,7 @@
 
 - **April**: [The shoe brand Olympikus invests in a sneaker model aimed at Jumpstyle, organizing the largest national Jumpstyle meeting in Brazil through Orkut together with the Jumpstyle Brasil community.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:129 -->
 - **April 20 (publication)**: [Folha de Londrina reports on Brazilian Jumpstyle dancers exchanging material through YouTube, Orkut and MSN. It records RafaJumpen's High Jumpers as an 18-member crew and explains the “feat” format for combining independently filmed performances.](https://www.folhadelondrina.com.br/cadernos-especiais/balancou-gravou-postou-680084.html) <!-- global-event:281 -->
+- **August 23 (upload)**: [A Blim Jumpens video identifies the HardJump semifinal between Micha and Giacomelli in the first Liga JumpStyle Brasil and lists Micha as the winner.](https://www.youtube.com/watch?v=UzKx-7_ufpg) <!-- global-event:337 -->
 
 #### 2010
 
@@ -1194,6 +1197,7 @@
 
 - **January**: The old guard returns with Mreaggle in the administration of Jumpstyle Brasil and Dourado and joins Jumpstyle again, participating in international leagues. <!-- global-event:215 -->
 - **February**: The Fireborn Squad (FBS) is created - a team that aims to bring together the best jumpers in Brazil from each generation and region. The name Fireborn refers to the jumpstyle flame that makes everyone dance again regardless of how much time passes (Fire+reborn). The initial members are Mreaggle, Dourado, ELNT, Castelar, Cursebird, Dang3r, Matrix and LuFe. Several meetings were recorded during this period in Ibirapuera Park and Pateo do Collegio, mostly. These jumpers are the ones who defend Brazil in international leagues and maintain the Brazilian Jumpstyle Community (may God bless it). The JumpBattles system is implemented in Brazil. <!-- global-event:216 -->
+- **August 12**: [The organizer's film dates Jumpstyle Brasil's first national meeting in São Paulo to August 12.](https://www.youtube.com/watch?v=PVBPboYrygQ) <!-- global-event:364 -->
 
 #### 2019
 
@@ -1229,6 +1233,13 @@
 
 #### 2025
 
+- **March 14–23 (programme)**: [Theatro Municipal de São Paulo programs the Balé da Cidade production Réquiem SP for six March performances. The programme identifies Jumpstyle, ballet and urban dances in Alejandro Ahmed's choreography.](https://theatromunicipal.org.br/eventos/danca-requiem-sp/) <!-- global-event:377 -->
+- **July 27**: [The Balé da Cidade de São Paulo presents Réquiem SP at the 42nd Joinville Dance Festival's gala. The company's programme and Ballet de Monterrey's account both identify Jumpstyle in the choreography.](https://theatromunicipal.org.br/eventos/danca-festival-de-danca-de-joinville-noite-de-gala/) [Festival participant's report.](https://balletdemonterrey.com/ballet-de-monterrey-en-el-festival-de-danza-de-joinville-2025/) <!-- global-event:381 -->
+- **November 17 and 22 (programme)**: [The Balé da Cidade de São Paulo's Colombia tour lists Réquiem SP at Teatro Jorge Isaacs in Cali on November 17 and Teatro Colón in Bogotá on November 22. The company's São Paulo programme identifies Jumpstyle in the choreography.](https://theatromunicipal.org.br/eventos/bale-da-cidade-turne-colombia/) [Programme describing the choreography.](https://theatromunicipal.org.br/eventos/danca-requiem-sp/) <!-- global-event:383 -->
 - **October 18**: [São Paulo's Codex Cybercore explicitly brings local Jumpstyle participants together with breakcore, uptempo and hard-dance audiences in an underground club event.](https://shotgun.live/pt-br/events/codex-cybercore) <!-- global-event:267 -->
+
+#### 2026
+
+- **May 7–12 (programme)**: [The Balé da Cidade de São Paulo lists Réquiem SP for May 7–8 at the UNAM Cultural Center in Mexico City and May 12 at Teatro Juárez in Guanajuato. The producing institution identifies Jumpstyle in the work's choreography.](https://theatromunicipal.org.br/eventos/bale-da-cidade-de-sao-paulo-turne-mexico/) [Production announcement.](https://www.sustenidos.org.br/bale-da-cidade-de-sao-paulo-embarca-para-o-mexico-com-a-coreografia-requiem-sp-em-maio-de-2026/) <!-- global-event:385 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

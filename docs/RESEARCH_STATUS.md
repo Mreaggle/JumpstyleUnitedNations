@@ -2,6 +2,14 @@
 
 Last reviewed: 2026-11-29
 
+## Americas documentary research pass
+
+The [Americas research log](AMERICAS_RESEARCH.md) records the review of all 56
+regional entries in the country catalogue. This pass adds 56 records and brings
+the Global Timeline to 389. Thirteen entries received their first attributed
+records. The log describes the recovered Hard&Jump Venezuela archives and the
+material still needed for the leagues' results and meeting dates.
+
 ## Round 2 – Countries and territories awaiting evidence
 
 The [Round 2 research log](COUNTRY_RESEARCH_ROUND_2.md) records searches of all

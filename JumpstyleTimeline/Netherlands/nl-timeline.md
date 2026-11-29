@@ -1278,6 +1278,10 @@
 
 - **During 2016**: The [2025 community review](global-review.md) records Jelle's visibility through the Jumpers Versus Project in the Netherlands and Smaill's Ukrainian `golden year` videos, some of which were later deleted. <!-- global-event:214 -->
 
+#### 2017
+
+- **September 21 (interview)**: [In an interview from Aruba, Jeckyll & Hyde producer Maarten Vorwerk discusses the Dutch act's Jumpstyle catalogue and the project's return following Hypnose's remix of Freefall.](https://hardstylemag.com/maarten-vorwerk-jeckyll-hyde-jumps-not-dead/) <!-- global-event:365 -->
+
 #### 2018
 
 - **July 14**: ["To Da Bone" reaches Amsterdam's Julidans festival during an international tour that also takes the European Jumpstyle cast to Portugal, Canada and other stages.](https://www.institutfrancais.com/fr/magazine/spectacle-vivant-musique/da-bone-lahorde) <!-- global-event:222 -->

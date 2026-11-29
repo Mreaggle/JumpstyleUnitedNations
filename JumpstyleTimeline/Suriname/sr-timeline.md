@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Suriname._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2011
+
+- **July 23 (upload)**: [The dancer's upload Jumpstyle newbie Suriname identifies the country in the title. The description identifies the performance as beginner practice.](https://www.youtube.com/watch?v=9gTjXN5_HK0) <!-- global-event:344 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

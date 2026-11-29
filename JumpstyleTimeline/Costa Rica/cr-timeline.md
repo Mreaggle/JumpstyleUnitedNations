@@ -11,6 +11,15 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Costa Rica._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2011
+
+- **October 17 (upload)**: [A Costa Rican crew publishes a video introducing itself as a group for Shuffle and Jumpstyle.](https://www.youtube.com/watch?v=OZOxIZR4krc) <!-- global-event:348 -->
+
+#### 2012
+
+- **January 23 (upload)**: [Costa Rica's BaZh Crew publishes a video featuring Melbourne Shuffle, Jumpstyle and Tecktonik.](https://www.youtube.com/watch?v=5ANK2u6lcy0) <!-- global-event:350 -->
+- **June 14 (publication)**: [Kendall Montenegro publishes the first part of a Jumpstyle tutorial labelled Costa Rica.](https://www.youtube.com/watch?v=OdgFSMrXolg) <!-- global-event:352 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

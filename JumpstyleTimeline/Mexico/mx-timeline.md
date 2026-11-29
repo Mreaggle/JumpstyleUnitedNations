@@ -1146,6 +1146,7 @@
 #### 2011
 
 - **February 26 (publication)**: [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- global-event:282 -->
+- **December 7 (upload)**: [AttackSkills Morelia posts footage of its second Jumpstyle and Shuffle meeting in Morelia, Michoacán.](https://www.youtube.com/watch?v=za0rp9UNl0o) <!-- global-event:349 -->
 
 #### 2012
 
@@ -1157,11 +1158,23 @@
 
 - **May 13**: [Meet Up 3 in Tampico stages official Jumpstyle and Shuffle tournaments; because no separate event date is stated, the upload date is used.](https://youtu.be/nDV1pn-ti-o) <!-- global-event:194 -->
 
+#### 2014
+
+- **April 5**: [Dalter Jumper publishes the official video of the third Mexico Jumpstyle meeting, credited to SJA and SHS. The title dates the event to April 5.](https://www.youtube.com/watch?v=6NYHD-FKHX0) <!-- global-event:356 -->
+
+#### 2015
+
+- **April 4**: [Dalter Jumper publishes the official video of the fourth Jumpstyle meeting in Mexico City, credited to SJA and AS and dated April 4.](https://www.youtube.com/watch?v=DNc-61tZx2c) <!-- global-event:359 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2016
 
 - **August 7**: [The second Jump Meeting in Toluca, Mexico, is preserved by its organizers; because no separate event date is stated, the upload date is used.](https://youtu.be/y3PsWBdDMCs) <!-- global-event:212 -->
+
+#### 2018
+
+- **December 9 (upload)**: [Zereft publishes footage of a DRL Jumpstyle match against Lixter. The title identifies Zereft with Mexico and Lixter with Nicaragua.](https://www.youtube.com/watch?v=ETIYoovxRkY) <!-- global-event:369 -->
 
 #### 2019
 
@@ -1171,6 +1184,7 @@
 
 #### 2026
 
+- **May 7–12 (programme)**: [The Balé da Cidade de São Paulo lists Réquiem SP for May 7–8 at the UNAM Cultural Center in Mexico City and May 12 at Teatro Juárez in Guanajuato. The producing institution identifies Jumpstyle in the work's choreography.](https://theatromunicipal.org.br/eventos/bale-da-cidade-de-sao-paulo-turne-mexico/) [Production announcement.](https://www.sustenidos.org.br/bale-da-cidade-de-sao-paulo-embarca-para-o-mexico-com-a-coreografia-requiem-sp-em-maio-de-2026/) <!-- global-event:385 -->
 - **November 8–18 (judging window)**: [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- global-event:292 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

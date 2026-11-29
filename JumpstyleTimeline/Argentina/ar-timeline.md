@@ -1159,5 +1159,6 @@
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
+- **September 15 (uploads)**: [Argentina's White Wings posts its World Jumpstyle League Team Edition quarterfinal entry against Jumpstyle House. Both teams publish match videos on September 15.](https://www.youtube.com/watch?v=OVs_PcDXZAw) [Jumpstyle House submission.](https://www.youtube.com/watch?v=4CbjkaopOGI) <!-- global-event:376 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

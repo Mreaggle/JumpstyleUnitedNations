@@ -1,0 +1,59 @@
+# Americas documentary research pass
+
+This pass checked all 56 countries and territories listed for the Americas in the JUN catalogue. Seven already had sourced records and 49 were in the research queue. Two native YouTube searches per entry paired Jumpstyle with the country or local name and HardJump with a city, crew or alternate name. The focused follow-ups used local terms such as `junta`, `reunión`, `liga nacional`, `hard dance`, `treino` and `rencontre`. Public archive captures, event programmes, label catalogues and original uploader descriptions supplied dates and locations. The published chronology ends in November 2026.
+
+The pass adds 56 records to the Global Timeline, which grew from 333 to 389. Thirteen national or territorial archives gained their first attributed records. Each of the seven previously documented countries gained sources.
+
+| Subregion | Entries checked | Previously documented | First attributed records | Still in queue |
+| --- | ---: | ---: | ---: | ---: |
+| South America | 14 | 4 | 5 | 5 |
+| Central America | 7 | 0 | 5 | 2 |
+| Caribbean | 28 | 0 | 3 | 25 |
+| North America | 7 | 3 | 0 | 4 |
+
+## Records by country or territory
+
+A match, tour or release can belong to more than one archive. The Aruba record is an interview with a Dutch producer living there. The Barbados record concerns an artist raised there who released the EP through a New York label. In Trinidad and Tobago, the published programme establishes how the event was advertised. Local DJ sets and attendance would need separate documentation.
+
+| Country or territory | Records | Evidence |
+| --- | --- | --- |
+| Argentina (AR) | [376](https://jumpstyle.com.br/JUN/#jun-record-376) | White Wings' team quarterfinal in the 2024 World Jumpstyle League. The team's cofounder identifies it as Argentinian in his [public profile](https://www.superprof.com.ar/bailarin-con-anos-experiencia-jumpstyle-ensena-baile-para-todos-los-niveles.html). |
+| Aruba (AW) | [365](https://jumpstyle.com.br/JUN/#jun-record-365) | Jeckyll & Hyde producer Maarten Vorwerk's 2017 interview from Aruba about the Dutch project. |
+| Barbados (BB) | [384](https://jumpstyle.com.br/JUN/#jun-record-384) | A United Jump Front EP by Barbados-raised, New York-based SAINTCLAIR. |
+| Brazil (BR) | [334](https://jumpstyle.com.br/JUN/#jun-record-334), [335](https://jumpstyle.com.br/JUN/#jun-record-335), [337](https://jumpstyle.com.br/JUN/#jun-record-337), [364](https://jumpstyle.com.br/JUN/#jun-record-364), [377](https://jumpstyle.com.br/JUN/#jun-record-377), [381](https://jumpstyle.com.br/JUN/#jun-record-381), [383](https://jumpstyle.com.br/JUN/#jun-record-383), [385](https://jumpstyle.com.br/JUN/#jun-record-385) | Brasília meetings, a national league semifinal, the 2017 São Paulo meeting and the Réquiem SP stage programmes. |
+| Canada (CA) | [378](https://jumpstyle.com.br/JUN/#jun-record-378) | A Toronto release by Melleefresh and dj genderfluid with Jumpstyle in the catalogue tags. |
+| Chile (CL) | [370](https://jumpstyle.com.br/JUN/#jun-record-370), [373](https://jumpstyle.com.br/JUN/#jun-record-373), [375](https://jumpstyle.com.br/JUN/#jun-record-375), [387](https://jumpstyle.com.br/JUN/#jun-record-387) | Santiago's national tournament, the 2020 Cuadrangular, the 2022 international meeting and the 2026 Baquedano footage. |
+| Colombia (CO) | [336](https://jumpstyle.com.br/JUN/#jun-record-336), [347](https://jumpstyle.com.br/JUN/#jun-record-347), [379](https://jumpstyle.com.br/JUN/#jun-record-379), [383](https://jumpstyle.com.br/JUN/#jun-record-383) | Pereira group footage, a dated Bogotá meeting, a Muakk club programme and Réquiem SP tour listings. |
+| Costa Rica (CR) | [348](https://jumpstyle.com.br/JUN/#jun-record-348), [350](https://jumpstyle.com.br/JUN/#jun-record-350), [352](https://jumpstyle.com.br/JUN/#jun-record-352) | Early crew films and Kendall Montenegro's Jumpstyle tutorial. |
+| Ecuador (EC) | [338](https://jumpstyle.com.br/JUN/#jun-record-338), [371](https://jumpstyle.com.br/JUN/#jun-record-371) | A video filmed at Friends Gym in Guayaquil and a 2019 upload titled for Ecuador. |
+| Guatemala (GT) | [343](https://jumpstyle.com.br/JUN/#jun-record-343), [351](https://jumpstyle.com.br/JUN/#jun-record-351), [358](https://jumpstyle.com.br/JUN/#jun-record-358), [374](https://jumpstyle.com.br/JUN/#jun-record-374) | The Jumpers of Guatemala, a mixed-style battle, the Nuevo San Carlos meeting and a 2021 group video. |
+| Honduras (HN) | [342](https://jumpstyle.com.br/JUN/#jun-record-342) | A dancer's first Jumpstyle video, identified as Honduras in its title and description. |
+| Mexico (MX) | [349](https://jumpstyle.com.br/JUN/#jun-record-349), [356](https://jumpstyle.com.br/JUN/#jun-record-356), [359](https://jumpstyle.com.br/JUN/#jun-record-359), [369](https://jumpstyle.com.br/JUN/#jun-record-369), [385](https://jumpstyle.com.br/JUN/#jun-record-385) | Meetings in Morelia and Mexico City, the Zereft–Lixter match and the Réquiem SP tour. |
+| Nicaragua (NI) | [345](https://jumpstyle.com.br/JUN/#jun-record-345), [361](https://jumpstyle.com.br/JUN/#jun-record-361), [367](https://jumpstyle.com.br/JUN/#jun-record-367), [369](https://jumpstyle.com.br/JUN/#jun-record-369), [372](https://jumpstyle.com.br/JUN/#jun-record-372) | Managua recordings, National Hard Dance Nicaragua practice, a match with Mexico and Lixter's compilation segment. |
+| Panama (PA) | [386](https://jumpstyle.com.br/JUN/#jun-record-386) | INDIANU's Jumpstyle upload identifies Panama in its title. |
+| Peru (PE) | [339](https://jumpstyle.com.br/JUN/#jun-record-339), [362](https://jumpstyle.com.br/JUN/#jun-record-362), [366](https://jumpstyle.com.br/JUN/#jun-record-366) | Santa Anita footage, Freestyle Forever and Jumpstyle Peru Community's first recorded presentation. |
+| Suriname (SR) | [344](https://jumpstyle.com.br/JUN/#jun-record-344) | A dancer's beginner footage titled for Suriname. |
+| Trinidad and Tobago (TT) | [388](https://jumpstyle.com.br/JUN/#jun-record-388) | Caribbean Alternatives lists Jumpstyle in the programme for its October 2026 Hallo-Rave. |
+| United States (US) | [354](https://jumpstyle.com.br/JUN/#jun-record-354), [357](https://jumpstyle.com.br/JUN/#jun-record-357), [360](https://jumpstyle.com.br/JUN/#jun-record-360), [363](https://jumpstyle.com.br/JUN/#jun-record-363), [379](https://jumpstyle.com.br/JUN/#jun-record-379), [382](https://jumpstyle.com.br/JUN/#jun-record-382), [384](https://jumpstyle.com.br/JUN/#jun-record-384) | Southern California meetings and contests, a Chicago club programme and New York label or artist credits. |
+| Uruguay (UY) | [368](https://jumpstyle.com.br/JUN/#jun-record-368) | The original video title identifies Montevideo. The upload date is December 26, 2017. |
+| Venezuela (VE) | [340](https://jumpstyle.com.br/JUN/#jun-record-340), [341](https://jumpstyle.com.br/JUN/#jun-record-341), [346](https://jumpstyle.com.br/JUN/#jun-record-346), [353](https://jumpstyle.com.br/JUN/#jun-record-353), [355](https://jumpstyle.com.br/JUN/#jun-record-355), [380](https://jumpstyle.com.br/JUN/#jun-record-380), [389](https://jumpstyle.com.br/JUN/#jun-record-389) | The Hard&Jump Venezuela league and meeting archives, plus original duo and HardJump footage. |
+
+## Hard&Jump Venezuela
+
+The recovered Hall of Fame index identifies the 2009 national Jumpstyle league and its first champion entry. A second entry refers to 2LNJV and the invited division of 3LNJV. The September 2012 forum capture marks the third league complete and lists a final-round results topic. The checked captures do not preserve the winner profiles or the body of that results thread. [Hall of Fame](https://web.archive.org/web/20120901005656/http://hardjumpvzla.ucoz.com:80/publ) · [Forum index](https://web.archive.org/web/20120901001716/http://hardjumpvzla.ucoz.com:80/forum)
+
+The July 14 RSS item preserves the fourth league announcement and its September registration window. The organizer calendar marks the fifth meeting in Caracas and sixth in Carabobo complete and lists a planned seventh meeting in Aragua. The August 6 Carabobo report retains its headline and publication day. The actual day of the meeting remains open. [Archived RSS](https://web.archive.org/web/20120825040012/http://hardjumpvzla.ucoz.com:80/news/rss) · [Organizer calendar](https://web.archive.org/web/20120901001717/http://hardjumpvzla.ucoz.com:80/index/eventos_proximos_de_hjv_2011_2012/0-4) · [August news archive](https://web.archive.org/web/20120825042937/http://hardjumpvzla.ucoz.com:80/news/2012-08)
+
+## Leads kept for a later pass
+
+- Two videos returned by the Dominican Republic search name Santo Domingo, and the uploader identifies the location as Santo Domingo de la Calzada, Spain. [Uploader description](https://www.youtube.com/watch?v=QJwoWqya7yg)
+- The rules for Punta en Danza in Uruguay list Jumpstyle under club dance for a February 2027 competition. The 2017 Montevideo upload is the dated record used in this pass. [Organizer rules](https://www.laciad.info/Local/febrero/puntadeleste-bases.html)
+- The Universidad Rafael Landívar teaching page in Guatemala names Jumpstyle under modern dance. The page supplies general teaching context. The national archive uses the earlier filmed meeting and participant sources for dated entries. [University teaching page](https://landivarencasa.url.edu.gt/deportes/)
+- A participant report on the April 2026 Techno Veneko event in Caracas mentions Jumpstyle when describing the author’s listening habits. The report establishes the rave and its harder techno programme. [Contemporary report](https://www.criptonoticias.com/comunidad/entretenimiento/caracas-se-baila-techno-pagos-usdt/)
+
+## Entries retained in the research queue
+
+- **South America (5)** — BO, FK, GF, GY, PY
+- **Central America (2)** — BZ, SV
+- **Caribbean (25)** — AG, AI, BL, BQ, BS, CU, CW, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
+- **North America (4)** — BM, GL, PM, UM
