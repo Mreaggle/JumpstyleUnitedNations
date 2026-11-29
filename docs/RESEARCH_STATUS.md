@@ -6,7 +6,7 @@ Last reviewed: 2026-11-29
 
 The [Round 2 research log](COUNTRY_RESEARCH_ROUND_2.md) records searches of all
 225 countries and territories that were in the queue after Round 1. The pass
-found 18 dated records for 13 entries and brought the timeline to 331 records.
+found 19 dated records for 14 entries and brought the timeline to 332 records.
 The log lists the places still in the queue and leads that need corroboration,
 including the Belarus attribution for Anor.
 

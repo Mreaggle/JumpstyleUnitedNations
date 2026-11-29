@@ -397,6 +397,8 @@ Add your Nation's information.
 - **During 2009**:
   - The [2025 community review](global-review.md) records Snak'e joining Hardzone, Jumperz Evolution merging with Hard Zone, Dutch-style influence reaching German and Spanish dancers through JumperKelvin, and a period of intense Russian-Ukrainian experimentation.
   - The same review preserves the planned Furious Squad/Wawa Jumpers collaboration and the Tapsik versus DannieL battle at a Kraków meeting as community testimony requiring further event-level documentation.
+- **December 6 (upload)**:
+  - [A participant video identifies Tommy and Shane as an Irish Jumpstyle duo. The title identifies Ireland, and the description names both dancers. December 6 is the publication date. The filming date and town remain open.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- jun-event:332 -->
 
 ---
 
