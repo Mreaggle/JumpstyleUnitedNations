@@ -103,14 +103,16 @@ differs. After a timeline update reaches `main`, dispatch
 
 ## Research tools
 
-Use `npm run research -- coverage --from 1991 --to 2026` to find thin
-years and distinguish cited records from entries awaiting a public link.
-`npm run research -- plan --from 1991 --to 2026` generates multilingual search
-queries by era. `npm run research -- search 'encontro Brasil' --country BR`
-searches the timeline and source registry with the same language matching as
-the public museum. Use `search --url <URL>` to check for an existing source,
-including a video shared through a shortened YouTube link. See the
-[November research notes](docs/RESEARCH_STATUS.md) for the last pass.
+Use `npm run research -- coverage --from 1991 --to 2026` to compare
+record counts, citations and source hosts. The documentary planner builds
+queries for external search, with local-language variants, places, archives
+and music or dance topics. For example, run
+`npm run research -- plan --country BE --from 1998 --to 2004 --type release --seed 'Da Boy Tommy'`.
+`npm run research -- search 'encontro Brasil' --country BR` searches the
+existing timeline and source registry. Use `search --url <URL>` to check for a
+previously cited source, including a shortened YouTube link. Read the
+[investigation workflow](docs/COUNTRY_RESEARCH.md#documentary-investigation)
+and [latest research notes](docs/RESEARCH_STATUS.md).
 
 `npm run research:videos` refreshes the public player index using YouTube's
 oEmbed endpoint. The published archive keeps source links alongside any player.

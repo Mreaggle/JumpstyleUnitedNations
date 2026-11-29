@@ -1209,6 +1209,7 @@
 #### 2016
 
 - **July (reported July 11–12)**: [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- global-event:284 -->
+- **July 30**: [The second local Jumpstyle gathering in Tuczępy, Poland, follows the 2015 youth project. The municipal bulletin documents workshops, demonstrations and a competition, with the local cultural centre and the Polish Hard Dance Team community involved.](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) <!-- global-event:297 -->
 - **August 27**: [Gliwice hosts a nationwide Polish Jumpstyle meeting organized by JumpIsLife, with workshops, a tournament and teams travelling from cities including Łódź, Pabianice, Poznań, Kraków and Olsztyn.](https://gliwice.eu/wydarzenia/kulturalne/2016-08-27/i-ogolnopolski-zlot-jumpstyle-w-gliwicach) <!-- global-event:213 -->
 
 #### 2019

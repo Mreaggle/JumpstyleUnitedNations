@@ -1147,6 +1147,7 @@
 
 - **April**: A new internationally visible generation expands the map beyond Europe, including [Dany in Italy](https://youtu.be/RVzg5YvG6k0?si=M6SME41IskQXaMBB), [Walle in Mexico](https://youtu.be/yiLAYlTyR4g?si=SkabFusK1aK4gG9X), [Lauth in Chile](https://youtu.be/1_Z3f4ZFfxQ?si=4LoSb9p35vwbYG1E) and [Cosmic in Indonesia](https://youtu.be/dR5fJsl9dXw?si=5pJfj-LB-1AoaAD8). <!-- global-event:183 -->
 - **April**: The [2025 community review](global-review.md) additionally records Lukier, Sosho, Phantom, Mr. Covin, J*Air, Belir, Shkap, Kamilkadze, Wiewior and Cost in the international generation and notes that Sidejump was fading as a separate Russian category. <!-- global-event:184 -->
+- **December 8**: [A participant video documents a national Hard Dance meeting in Santiago and names both Jumpstyle Chile and Hardstyle Shuffle Chile. The description dates the gathering to December 8; the video was uploaded on December 9.](https://www.youtube.com/watch?v=IO2OnqMgV4o) [A July community forum thread identifies both groups as places where dancers shared videos and meeting information.](https://www.portalnet.cl/temas/jumpstyle-chile-deporte-alternativo.938288/) <!-- global-event:296 -->
 
 #### 2013
 

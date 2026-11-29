@@ -6,6 +6,25 @@ The museum records an event date from the video title or description when one is
 
 Every timeline claim should retain a public URL and one of these evidence labels: primary record, contemporary press, official chart, archived community page, or community video. The private JUN chat is a discovery index only.
 
+## Documentary investigation
+
+1. **Scope a gap.** Compare years and countries with `research coverage` and the market summaries in `research plan`. Look at missing topics within covered years as well. One video host can preserve many original accounts, and several hosts can republish the same account. Host counts measure distribution, while reliability and independence come from checking the material.
+2. **Vary the search.** Run the planner by country, era and topic. Start with local terms, then try a city or scene, a catalogue or archive, and alternate style names. In older periods, search for the names used at the time and follow labels, catalogue numbers, flyers, school newspapers and broadcaster listings. In online eras, follow dated playlist entries, uploader channels, community forums, brackets and alternate spellings. A locally documented release, class or meeting can extend coverage even when the year already contains links.
+3. **Follow identifiers across sources.** A record number, club name, venue, crew alias or video ID is often more durable than a genre tag. Check potential duplicates with `research search --url <URL>` and with words from the date, place and organizer. Compare a removed page with available public captures or mirrors. A reupload, a translated article and a copy of its original press release share the same underlying evidence.
+4. **Check what the evidence establishes.** Open the original page or a public archived copy. Track event, publication, upload and archive dates separately. A flyer can establish an announcement. Footage, results or a contemporary report can establish what took place. When sources disagree, record the specific conflict as a lead and keep uncertain claims out of new timeline entries. Apply the [editorial policy](EDITORIAL_POLICY.md) before publishing.
+5. **Close the pass.** Record the market, period, search terms, source links checked and the outcome in [Research Status](RESEARCH_STATUS.md). Register usable sources, preserve existing record IDs and regenerate the national timelines for promoted events. Retain useful local terms and confirmed source targets in [the vocabulary](../data/research-vocabulary.json) for the next pass.
+
+```bash
+npm run research -- coverage --country BE --from 1998 --to 2004
+npm run research -- plan --country BE --from 1998 --to 2004 --type release --seed 'Da Boy Tommy'
+npm run research -- plan --country DE --from 2008 --to 2008 --type teaching
+npm run research -- plan --country CL --from 2010 --to 2013 --focus dance --seed 'Jumpstyle Chile' --json
+```
+
+`--focus` accepts `music` or `dance`. `--type` narrows the plan to `release`, `club`, `meeting`, `competition`, `teaching` or `media`. Repeat `--seed` for public aliases, titles and scene names. `--limit` caps queries per era and `--json` preserves the query, language, market, topic and strategy for each task. Countries outside the curated profiles still get a country-specific plan in English. Where the archive mentions a known local anchor during the selected period, the planner can include it as a search term.
+
+The planner prepares searches for public engines and catalogues. Execute the queries there and review results under the source policy. Years in a query refer to the subject being investigated. A historical recording may have been uploaded decades later.
+
 ## National history coverage
 
 | Country | Current verified anchor | Research vocabulary and next archive target |

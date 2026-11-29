@@ -675,5 +675,6 @@
 #### 2026
 
 - **October 30**: [Natte Visstick releases the five-track EP “Jumpstyle Revolution” on 4 THE PEOPLE. Its track “Energy” with RomancePlanet connects the new release to artists associated with the online revival.](https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800) [Artist's release links.](https://linktr.ee/nattevisstick) <!-- global-event:290 -->
+- **November 18**: [United Jump Front releases San Diego producer JANKYSLAPPY's debut EP `Para Los Lokos`, with a remix by Arizona producer BREHCAT. The New York and New Jersey collective identifies itself with Jumpstyle, Hardstyle and Hard House. The EP documents the Newstyle and Newscore side of that scene.](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) <!-- global-event:298 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -26,6 +26,7 @@
 - **May**: [On May 17, Scooter's `Jumping All Over the World` reaches number one on the United Kingdom's Official Albums Chart. It spends seven weeks in the top ten and 21 weeks in the top 100, marking Jumpstyle's clearest album-chart crossover outside continental Europe.](https://www.officialcharts.com/albums/scooter-jumping-all-over-the-world/) <!-- global-event:099 -->
 - **June**: Techniques are well-established and keep evolving every second, Germany, Poland and Russia start to develop their own techniques. People are now dancing to Hardstyle as Jumpstyle is slower than their needs to evolve in speed technique. <!-- global-event:100 -->
 - **July**: [Jumpsession Bremen Vol. 4 gathers 287 jumpers on July 5, while contemporary German coverage also records a Rotterdam meeting with more than 700 participants.](https://www.jetzt.de/redaktionsblog/was-bloede-leute-gut-finden-jumpstyle-eine-tanzbewegung-aus-belgien-448306) <!-- global-event:104 -->
+- **August**: [The German physical education journal `sportpädagogik` covers Jumpstyle in its August double issue `Bewegungskünste`. The publisher's teaching resources point to tutorials produced by dancers, including a group from Münster, documenting how community material reached educators.](https://www.friedrich-verlag.de/shop/bewegungskuenste-54178) <!-- global-event:295 -->
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 

@@ -1201,6 +1201,10 @@
 - **During the early 2000s**: [The Tecktonik Killer club nights begin at the Metropolis near Paris, programming Belgian Jump and Dutch Hardstyle; contemporary accounts place the first nights in 2000, while the formal Tecktonik Events project is documented in 2002.](https://www.letemps.ch/societe/tecktonik-continent-adolescent) <!-- global-event:036 -->
 - **During the early 2000s**: [The 2025 community review places the earliest Tekstyle experiments in this cross-border Belgian-French period. Public documentation is stronger for the club nights than for a single creation date, so Tekstyle's later visibility in 2005 is retained below.](https://www.letemps.ch/societe/tecktonik-continent-adolescent) <!-- global-event:037 -->
 
+#### 2001
+
+- **March 3**: [Da Boy Tommy feat. The Jumpers enters Belgium's Ultratop singles chart with “Da Real Jumpstyle” at No. 29. Da Rick's “Lucifer” appears in the same chart at No. 32.](https://www.ultratop.be/nl/ultratop50/2001/20010303) [Both tracks also appear on Da Boy Tommy's 2001 CD mix `Jump 2001, Part I` (Antler-Subway AS 5930).](https://musicbrainz.org/release/b349014a-11e7-41ba-8c9a-90774dc8f661) <!-- global-event:294 -->
+
 #### 2002
 
 - **January**: [Jumpstyle undergoes a period of growth in Belgium and Northern France, with new upbeat sounds. The genre became a counter-movement to Hardstyle gaining traction in the Netherlands, getting more melodic.](https://www.youtube.com/watch?v=Sk_xD1_OlSg) <!-- global-event:039 -->

@@ -50,6 +50,13 @@ Checked YouTube video IDs and their public titles and channel names. The museum
 uses this file for click-to-load players. Run `npm run research:videos` to
 refresh it before promoting new videos into the exhibition.
 
+## `research-vocabulary.json`
+
+The documentary planner reads era priorities, music and dance topics, local
+search terms, city spellings, known scene anchors and source domains. Add
+public names and local terms here so they can be reused across investigations.
+See the [documentary investigation workflow](../docs/COUNTRY_RESEARCH.md#documentary-investigation).
+
 ## Privacy boundary
 
 Never create a registry for raw private messages. A private lead may result in a public source record only after the public URL and non-private metadata have been independently checked.

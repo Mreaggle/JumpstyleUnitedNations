@@ -1,6 +1,28 @@
 # Research Status
 
-Last reviewed: 2026-11-26
+Last reviewed: 2026-11-29
+
+## Documentary planner pilot, November 29, 2026
+
+The [documentary planner](COUNTRY_RESEARCH.md#documentary-investigation) adds
+country-specific terms, a choice of investigation topics and ways to vary a
+search by city, archive, scene or style. The pilot checked five questions
+that a year-only link count would miss. The Global Timeline went from 293 to
+298 records and retained all existing IDs.
+
+| Scope | Search path | Evidence promoted |
+| --- | --- | --- |
+| Belgium, music, 2001 | Dutch searches for compilations and Da Boy Tommy, then title and catalogue-number pivots | [Ultratop's March 3 chart](https://www.ultratop.be/nl/ultratop50/2001/20010303) carries “Da Real Jumpstyle” and “Lucifer”. The [CD catalogue](https://musicbrainz.org/release/b349014a-11e7-41ba-8c9a-90774dc8f661) identifies both tracks on the 2001 mix, with year precision for the CD. Record 294. |
+| Germany, teaching, 2008 | `jumpstyle Sportunterricht Deutschland 2008`, then the publisher's issue and resource list | [Friedrich Verlag](https://www.friedrich-verlag.de/shop/bewegungskuenste-54178) documents Jumpstyle and tutorials in the August physical education issue. Record 295. |
+| Chile, local dance community, 2012 | A Spanish forum search for Jumpstyle Chile, then a video search for the two named groups and `junta` | The [July forum thread](https://www.portalnet.cl/temas/jumpstyle-chile-deporte-alternativo.938288/) names both communities. [Participant footage](https://www.youtube.com/watch?v=IO2OnqMgV4o) puts their Santiago meeting on December 8. The upload is dated December 9. Record 296. |
+| Poland, local continuity, 2016 | Polish searches for workshops and cultural centres, then the Tuczępy municipal press archive | The [October bulletin, page 21](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) documents the July 30 gathering, its workshops and tournament as a follow-up to the 2015 youth project. Record 297. |
+| United States, November 2026 releases | Bandcamp search for November releases, then the label's credits and description | [United Jump Front](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) dates JANKYSLAPPY's debut EP to November 18 and places it in the collective's Newstyle and Newscore repertoire. Record 298. |
+
+Review flag for existing record 182. Its [cited upload](https://www.youtube.com/watch?v=SsikuMUUsw0)
+is titled “6. Jumpstyle Meeting in Berlin” and was uploaded in April 2009.
+It cannot substantiate the March 2012 Kraków claim. Locate the original Polish
+source before resolving that entry. This review covers the five pilot scopes
+and this citation conflict.
 
 ## November 2026 research pass
 

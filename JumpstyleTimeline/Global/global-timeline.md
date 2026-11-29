@@ -147,6 +147,8 @@ Add your Nation's information.
 #### 2001 🇳🇱 : 
 - **January**:
   - [Hardstyle is developed by DJs like Zany and The Prophet and quickly turns into the sickest electronic music genre in Europe.](https://www.beatport.com/track/t/11033534)
+- **March 3**:
+  - [Da Boy Tommy feat. The Jumpers enters Belgium's Ultratop singles chart with “Da Real Jumpstyle” at No. 29. Da Rick's “Lucifer” appears in the same chart at No. 32.](https://www.ultratop.be/nl/ultratop50/2001/20010303) [Both tracks also appear on Da Boy Tommy's 2001 CD mix `Jump 2001, Part I` (Antler-Subway AS 5930).](https://musicbrainz.org/release/b349014a-11e7-41ba-8c9a-90774dc8f661) <!-- jun-event:294 -->
 
 ---
 
@@ -303,6 +305,7 @@ Add your Nation's information.
 - **August**:
   - Training methods and judging criteria appear: Power, Onbeat, Variety and Technique.
   - [An international Jump Meeting takes place in Moscow on August 17, bringing together Russian jumpers including Samurai, Hardstyle_king and ANRJumper.](https://jumpstylers.ru/forum/23-Event-Movies/36-international-jump-meeting.html)
+  - [The German physical education journal `sportpädagogik` covers Jumpstyle in its August double issue `Bewegungskünste`. The publisher's teaching resources point to tutorials produced by dancers, including a group from Münster, documenting how community material reached educators.](https://www.friedrich-verlag.de/shop/bewegungskuenste-54178) <!-- jun-event:295 -->
 - **September**:
   - Internet Leagues begin.
 - **October**:
@@ -464,6 +467,8 @@ Add your Nation's information.
   - [The HEB league concludes after six months with solo, duo, Hardjump, women's and team divisions, illustrating how Russian-hosted online competitions had diversified their formats.](https://jumpstylers.ru/jumpstyle-league-winners.html)
 - **November 13**:
   - [A Jumpstyle reunion is documented at Teatro Metropolitano in Tampico, Mexico, featuring Ownstyle and Hardjump; because no separate event date is stated, the upload date is used.](https://youtu.be/TNXwiscLY98)
+- **December 8**:
+  - [A participant video documents a national Hard Dance meeting in Santiago and names both Jumpstyle Chile and Hardstyle Shuffle Chile. The description dates the gathering to December 8; the video was uploaded on December 9.](https://www.youtube.com/watch?v=IO2OnqMgV4o) [A July community forum thread identifies both groups as places where dancers shared videos and meeting information.](https://www.portalnet.cl/temas/jumpstyle-chile-deporte-alternativo.938288/) <!-- jun-event:296 -->
 
 ---
 
@@ -528,6 +533,8 @@ Add your Nation's information.
   - Mreaggle decides to return and invites Dourado, they start practicing together at school and try to rescue the old guard of Jumpstyle to hold meetings.
 - **July (reported July 11–12)**:
   - [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- jun-event:284 -->
+- **July 30**:
+  - [The second local Jumpstyle gathering in Tuczępy, Poland, follows the 2015 youth project. The municipal bulletin documents workshops, demonstrations and a competition, with the local cultural centre and the Polish Hard Dance Team community involved.](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) <!-- jun-event:297 -->
 - **August 7**:
   - [The second Jump Meeting in Toluca, Mexico, is preserved by its organizers; because no separate event date is stated, the upload date is used.](https://youtu.be/y3PsWBdDMCs)
 - **August 27**:
@@ -709,5 +716,7 @@ Add your Nation's information.
   - [B2S brings Pussy Lounge back to Rotterdam Ahoy for its 25th anniversary. The announced line-up includes Pat B, Dr. Rude and Ruthless; the production partner's recap confirms the Rotterdam date. The event covered multiple harder styles.](https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete) [Production recap.](https://www.backbone-international.com/portfolio/pussy-lounge-2026/) <!-- jun-event:291 -->
 - **November 8–18 (judging window)**:
   - [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- jun-event:292 -->
+- **November 18**:
+  - [United Jump Front releases San Diego producer JANKYSLAPPY's debut EP `Para Los Lokos`, with a remix by Arizona producer BREHCAT. The New York and New Jersey collective identifies itself with Jumpstyle, Hardstyle and Hard House. The EP documents the Newstyle and Newscore side of that scene.](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) <!-- jun-event:298 -->
 
 ---

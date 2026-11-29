@@ -9,7 +9,7 @@
     "research": "node scripts/research.mjs",
     "research:videos": "node scripts/research-videos.mjs",
     "check:countries": "node scripts/scaffold-country-timelines.mjs --check",
-    "check": "node scripts/scaffold-country-timelines.mjs --check && node scripts/check.mjs && node scripts/sync-national-timelines.mjs --check",
+    "check": "node scripts/scaffold-country-timelines.mjs --check && node scripts/check.mjs && node scripts/test-research.mjs && node scripts/sync-national-timelines.mjs --check",
     "sync:national": "node scripts/sync-national-timelines.mjs"
   },
   "license": "MIT",

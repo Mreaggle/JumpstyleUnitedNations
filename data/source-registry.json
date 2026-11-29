@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-11-29",
   "sources": [
     {
       "id": "jumper-records",
@@ -1295,6 +1295,113 @@
         "198"
       ],
       "accessDate": "2026-11-26"
+    },
+    {
+      "id": "ultratop-jumpstyle-march-2001",
+      "type": "official-chart",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.ultratop.be/nl/ultratop50/2001/20010303",
+      "recordIds": [
+        "294"
+      ],
+      "publicationDate": "2001-03-03",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "jump-2001-part-one-catalogue",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://musicbrainz.org/release/b349014a-11e7-41ba-8c9a-90774dc8f661",
+      "recordIds": [
+        "294"
+      ],
+      "eventDate": "2001",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "sportpaedagogik-jumpstyle-2008",
+      "type": "publisher-catalogue",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "verified",
+      "url": "https://www.friedrich-verlag.de/shop/bewegungskuenste-54178",
+      "recordIds": [
+        "295"
+      ],
+      "publicationDate": "2008-08",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "santiago-hard-dance-meeting-2012",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=IO2OnqMgV4o",
+      "recordIds": [
+        "296"
+      ],
+      "eventDate": "2012-12-08",
+      "uploadDate": "2012-12-09",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "portalnet-jumpstyle-chile-2012",
+      "type": "contemporary-forum",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.portalnet.cl/temas/jumpstyle-chile-deporte-alternativo.938288/",
+      "recordIds": [
+        "296"
+      ],
+      "publicationDate": "2012-07",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "tuczepy-second-local-meeting",
+      "type": "municipal-bulletin",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21",
+      "recordIds": [
+        "297"
+      ],
+      "eventDate": "2016-07-30",
+      "publicationDate": "2016-10",
+      "accessDate": "2026-11-29"
+    },
+    {
+      "id": "united-jump-front-para-los-lokos",
+      "type": "official-label",
+      "language": "en",
+      "countries": [
+        "US"
+      ],
+      "status": "verified",
+      "url": "https://unitedjumpfront.bandcamp.com/album/para-los-lokos",
+      "recordIds": [
+        "298"
+      ],
+      "eventDate": "2026-11-18",
+      "accessDate": "2026-11-29"
     }
   ]
 }

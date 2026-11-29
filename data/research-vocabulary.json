@@ -1,0 +1,69 @@
+{
+  "eras": [
+    {"from": 1950, "to": 1990, "name": "Related club and footwork context", "countries": ["BE", "NL", "US", "GB", "DE", "AU", "JM"], "types": ["club", "release", "media"]},
+    {"from": 1991, "to": 2004, "name": "Club music and early Jump", "countries": ["BE", "NL", "FR", "DE"], "types": ["release", "club", "media", "teaching", "meeting", "competition"]},
+    {"from": 2005, "to": 2007, "name": "Broadcast, clubs, schools and early online dance", "countries": ["NL", "BE", "FR", "DE", "ES", "LT", "BR"], "types": ["media", "teaching", "release", "club", "meeting", "competition"]},
+    {"from": 2008, "to": 2015, "name": "National scenes, meetings and online leagues", "countries": ["PL", "RU", "BR", "MX", "UA", "CL", "ID", "JP", "US", "ES", "IT", "CZ", "HU", "MY", "CO", "AR"], "types": ["meeting", "competition", "club", "release", "teaching", "media"]},
+    {"from": 2016, "to": 2019, "name": "Local continuities and stage adaptations", "countries": ["FR", "PL", "DE", "BR", "ES", "IT", "CO", "AR", "UA", "CH", "JP"], "types": ["teaching", "meeting", "release", "competition", "club", "media"]},
+    {"from": 2020, "to": 2099, "name": "Revival, releases and transnational leagues", "countries": ["BR", "PL", "DE", "MX", "LT", "JP", "US", "UA", "CL", "BE", "NL", "GB", "ID", "PE"], "types": ["release", "competition", "meeting", "club", "teaching", "media"]}
+  ],
+  "types": {
+    "release": {"focus": "music", "sites": ["muziekweb.nl", "musicbrainz.org", "discogs.com", "bandcamp.com"]},
+    "club": {"focus": "music", "sites": ["partyflock.nl", "archive.org"]},
+    "meeting": {"focus": "dance", "sites": ["youtube.com", "dailymotion.com", "vimeo.com"]},
+    "competition": {"focus": "dance", "sites": ["youtube.com", "archive.org"]},
+    "teaching": {"focus": "dance", "sites": ["youtube.com", "archive.org"]},
+    "media": {"focus": "dance", "sites": ["dailymotion.com", "vimeo.com", "archive.org"]}
+  },
+  "languages": {
+    "en": {"release": ["record label", "catalogue number", "12-inch", "compilation", "radio chart", "digital EP"], "club": ["club flyer", "resident DJ", "set recording", "festival lineup"], "meeting": ["meet-up", "mass jump", "crew practice"], "competition": ["championship", "league bracket", "tournament results", "women's division"], "teaching": ["dance workshop", "school lesson", "basic step", "instructional DVD"], "media": ["television report", "newspaper archive", "community forum", "dance performance"]},
+    "nl": {"release": ["compilatie", "platenlabel", "vinyl", "catalogusnummer", "hitlijst"], "club": ["discotheek", "affiche", "resident dj", "live set"], "meeting": ["meeting", "bijeenkomst", "multijump"], "competition": ["kampioenschap", "wedstrijd", "uitslagen"], "teaching": ["dansles", "schoolplein", "instructie dvd"], "media": ["televisie", "jeugdjournaal", "krantenarchief"]},
+    "fr": {"release": ["compilation", "label", "disque vinyle", "référence catalogue"], "club": ["discothèque", "flyer", "soirée", "DJ résident"], "meeting": ["rassemblement", "rencontre", "session"], "competition": ["championnat", "battle", "résultats"], "teaching": ["atelier de danse", "stage", "cours"], "media": ["reportage", "journal local", "programme culturel"]},
+    "de": {"release": ["Plattenlabel", "Katalognummer", "Veröffentlichung"], "club": ["Diskothek", "Veranstaltungsplakat", "DJ-Set"], "meeting": ["Treffen", "Jumpsession", "Gruppentanz"], "competition": ["Meisterschaft", "Ergebnisliste", "Turnier"], "teaching": ["Sportunterricht", "Tanzkurs", "Unterrichtsmaterial"], "media": ["Fernsehbericht", "Lokalzeitung", "Medienarchiv"]},
+    "pl": {"release": ["wytwórnia", "wydanie", "składanka"], "club": ["klub", "plakat", "impreza"], "meeting": ["zlot", "zloty", "spotkanie", "ogólnopolski"], "competition": ["liga", "wyniki", "mistrzostwa"], "teaching": ["warsztaty", "nauka tańca", "kroki"], "media": ["reportaż", "nagranie", "archiwum"]},
+    "ru": {"release": ["лейбл", "релиз", "сборник"], "club": ["клуб", "афиша", "сет"], "meeting": ["встреча", "мультиджамп", "сходка"], "competition": ["лига", "чемпионат", "результаты"], "teaching": ["урок", "обучение", "мастер-класс"], "media": ["репортаж", "архив форума", "выступление"]},
+    "uk": {"release": ["лейбл", "реліз", "збірка"], "club": ["клуб", "афіша", "вечірка"], "meeting": ["зустріч", "джампстайл зустріч", "зліт"], "competition": ["ліга", "чемпіонат", "результати"], "teaching": ["урок", "навчання", "майстер-клас"], "media": ["репортаж", "місцеві новини", "виступ"]},
+    "pt": {"release": ["gravadora", "lançamento", "coletânea", "catálogo"], "club": ["boate", "casa noturna", "cartaz", "line-up"], "meeting": ["encontro", "encontro nacional", "treino"], "competition": ["campeonato", "batalha", "chaveamento", "resultado"], "teaching": ["aula de dança", "oficina", "passo básico"], "media": ["reportagem", "hemeroteca", "fórum", "apresentação"]},
+    "es": {"release": ["sello discográfico", "lanzamiento", "recopilatorio"], "club": ["discoteca", "cartel", "sesión DJ"], "meeting": ["encuentro", "quedada", "junta", "reunión"], "competition": ["campeonato", "torneo", "resultados", "batalla"], "teaching": ["taller", "clase de baile", "pasos básicos"], "media": ["reportaje", "hemeroteca", "foro", "exhibición"]},
+    "it": {"release": ["etichetta", "pubblicazione", "raccolta"], "club": ["discoteca", "locandina", "serata"], "meeting": ["raduno", "incontro", "ritrovo"], "competition": ["campionato", "gara", "risultati"], "teaching": ["corso di ballo", "lezione", "passi"], "media": ["servizio TV", "giornale locale", "spettacolo"]},
+    "cs": {"release": ["vydavatelství", "vydání", "kompilace"], "club": ["klub", "plakát", "diskotéka"], "meeting": ["sraz", "setkání", "setkani"], "competition": ["liga", "soutěž", "výsledky"], "teaching": ["taneční kurz", "výuka", "kroky"], "media": ["reportáž", "archiv", "vystoupení"]},
+    "hu": {"release": ["kiadó", "megjelenés", "válogatás"], "club": ["diszkó", "plakát", "klub"], "meeting": ["találkozó", "talalkozo", "közösség"], "competition": ["bajnokság", "verseny", "eredmények"], "teaching": ["táncóra", "oktatás", "alaplépések"], "media": ["riport", "archívum", "fellépés"]},
+    "lt": {"release": ["leidykla", "leidinys", "rinkinys"], "club": ["naktinis klubas", "plakatas", "renginys"], "meeting": ["susitikimas", "bendruomenė", "šokėjai"], "competition": ["čempionatas", "varžybos", "rezultatai"], "teaching": ["šokių pamoka", "dirbtuvės", "žingsniai"], "media": ["reportažas", "archyvas", "pasirodymas"]},
+    "id": {"release": ["label rekaman", "rilis", "kompilasi"], "club": ["klub malam", "poster", "festival"], "meeting": ["komunitas", "kopdar", "pertemuan"], "competition": ["kompetisi", "kejuaraan", "hasil"], "teaching": ["kelas tari", "latihan", "tutorial"], "media": ["liputan", "arsip", "pertunjukan"]},
+    "ms": {"release": ["label rakaman", "keluaran", "kompilasi"], "club": ["kelab malam", "poster", "festival"], "meeting": ["perjumpaan", "komuniti", "pertemuan"], "competition": ["pertandingan", "kejohanan", "keputusan"], "teaching": ["kelas tarian", "bengkel", "langkah asas"], "media": ["laporan", "arkib", "persembahan"]},
+    "ja": {"release": ["レーベル", "リリース", "コンピレーション"], "club": ["クラブ", "フライヤー", "DJイベント"], "meeting": ["交流会", "練習会", "オフ会"], "competition": ["大会", "バトル", "結果"], "teaching": ["ダンス教室", "ワークショップ", "基本ステップ"], "media": ["テレビ", "取材", "公演"]}
+  },
+  "countries": {
+    "BE": {"languages": ["nl", "fr", "en"], "places": ["Antwerpen", "Liège", "Lokeren", "Menen", "Zottegem"], "seeds": {"release": ["Da Boy Tommy", "Da Rick", "Jumper Records", "Antler-Subway", "DJ Furax"], "club": ["Cherry Moon", "Cap'tain", "The Oh!", "Lagoa"]}, "sites": {"release": ["ultratop.be", "jumperrecords.com"], "media": ["vrt.be", "sonuma.be"]}},
+    "NL": {"languages": ["nl", "en"], "places": ["Rotterdam", "Eindhoven", "Rijswijk"], "seeds": {"teaching": ["Patrick Jumpen"], "media": ["TMF", "Jeugdjournaal"]}, "sites": {"release": ["muziekweb.nl", "top40.nl"], "media": ["beeldengeluid.nl", "vpro.nl"]}},
+    "FR": {"languages": ["fr", "en"], "places": ["Lille", "Paris", "Marseille"], "seeds": {"club": ["Cap'tain", "Metropolis"], "media": ["To Da Bone", "Tecktonik"]}, "sites": {"media": ["ina.fr", "ballet-de-marseille.com"], "release": ["bnf.fr"]}},
+    "DE": {"languages": ["de", "en"], "places": ["Berlin", "Münster", "Bremen", "Georgsmarienhütte"], "seeds": {"competition": ["TAF"], "meeting": ["Jumpsession Bremen"], "teaching": ["sportpädagogik"]}, "sites": {"teaching": ["friedrich-verlag.de", "fachportal-paedagogik.de"], "competition": ["taf-germany.de"], "media": ["ardmediathek.de", "wdr.de"]}},
+    "PL": {"languages": ["pl", "en"], "places": ["Kraków", "Krakow", "Poznań", "Poznan", "Łódź", "Lodz", "Gliwice", "Tuczępy", "Tuczepy"], "seeds": {"competition": ["Liga Jumpstyle Polska"], "meeting": ["JumpstylePolska", "Atomic Destination Team", "Polish Hard Dance Team"]}, "sites": {"meeting": ["adtjumpstyle.com", "gliwice.eu", "tuczepy.pl"], "teaching": ["tuczepy.pl"]}},
+    "RU": {"languages": ["ru", "en"], "places": ["Москва", "Санкт-Петербург", "Moscow", "St. Petersburg"], "seeds": {"competition": ["Jumpstylers", "TOPJUMPERZ"], "meeting": ["Sidejump"]}, "sites": {"competition": ["jumpstylers.ru", "vkvideo.ru"], "meeting": ["jumpstylers.ru", "rutube.ru"]}},
+    "UA": {"languages": ["uk", "ru", "en"], "places": ["Київ", "Kyiv", "Kiev", "Донецьк", "Donetsk"], "seeds": {"competition": ["JTP Cup"], "meeting": ["Shkap"]}},
+    "BR": {"languages": ["pt", "en"], "places": ["São Paulo", "Sao Paulo", "Ibirapuera", "Rio de Janeiro", "Curitiba", "Recife"], "seeds": {"meeting": ["Jumpstyle Brasil", "Olympikus"], "media": ["Orkut", "Olympikus"], "release": ["D-Stroyer"]}, "sites": {"media": ["memoria.bn.gov.br", "globo.com"], "meeting": ["jumpstyle.com.br"]}},
+    "MX": {"languages": ["es", "en"], "places": ["Guadalajara", "Toluca", "Tampico", "Ciudad de México", "CDMX"], "seeds": {"meeting": ["Jump Lords", "Walle"]}, "sites": {"media": ["informador.mx"]}},
+    "CL": {"languages": ["es", "en"], "places": ["Santiago", "Valparaíso", "Concepción", "Puerto Montt"], "seeds": {"media": ["Fotolog", "Jumpstyle Chile"], "meeting": ["Lauth", "Mat1"]}, "sites": {"media": ["portalnet.cl", "memoriachilena.gob.cl"]}},
+    "ES": {"languages": ["es", "en"], "places": ["Bilbao", "Bilbo", "Madrid", "Barcelona", "Zaragoza"], "seeds": {"meeting": ["Bilbao Jumpmeeting", "Nitros"], "release": ["makina"]}, "sites": {"media": ["rtve.es", "hemerotecadigital.bne.es"]}},
+    "AR": {"languages": ["es", "en"], "places": ["Buenos Aires", "Puerto Madero", "Córdoba"]},
+    "CO": {"languages": ["es", "en"], "places": ["Bogotá", "Bogota", "Bucaramanga", "Medellín"]},
+    "PE": {"languages": ["es", "en"], "places": ["Lima", "Arequipa", "Trujillo"]},
+    "VE": {"languages": ["es", "en"], "places": ["Caracas", "Valencia", "Maracaibo"]},
+    "IT": {"languages": ["it", "en"], "places": ["Genova", "Genoa", "Brescia", "Milano", "Milan"], "seeds": {"meeting": ["Dany"]}},
+    "CZ": {"languages": ["cs", "en"], "places": ["Praha", "Prague", "Brno"]},
+    "HU": {"languages": ["hu", "en"], "places": ["Budapest", "Debrecen"]},
+    "LT": {"languages": ["lt", "en"], "places": ["Vilnius", "Kaunas", "Klaipėda"], "seeds": {"release": ["Yabujin", "DJ GYROTTA ZAO"], "meeting": ["hardjump.lt"]}},
+    "ID": {"languages": ["id", "en"], "places": ["Jakarta", "Pamulang", "Bandung", "Surabaya"], "seeds": {"meeting": ["Ownstylerz.ID", "Cosmic"]}},
+    "MY": {"languages": ["ms", "en"], "places": ["Kuala Lumpur", "Johor Bahru", "Penang"], "seeds": {"meeting": ["Lepax Boyzz Jumpen"]}},
+    "JP": {"languages": ["ja", "en"], "places": ["大阪", "Osaka", "東京", "Tokyo", "名古屋", "Nagoya"], "seeds": {"meeting": ["SolaR"]}},
+    "US": {"languages": ["en"], "places": ["Los Angeles", "New York", "Southern California"], "seeds": {"meeting": ["Dance Generation USA", "Los Angeles Jump Meeting"], "release": ["United Jump Front"]}, "sites": {"release": ["bandcamp.com"]}},
+    "GB": {"languages": ["en"], "places": ["Cardiff", "London", "Birmingham"], "seeds": {"meeting": ["JumpForce UK"]}, "sites": {"media": ["bbc.co.uk"], "release": ["officialcharts.com"]}},
+    "CH": {"languages": ["de", "fr", "it", "en"], "places": ["Genève", "Lausanne", "Zürich", "Basel"]},
+    "AU": {"languages": ["en"], "places": ["Melbourne", "Sydney", "Brisbane"], "sites": {"media": ["abc.net.au", "trove.nla.gov.au"]}}
+  },
+  "styles": {
+    "music": {"context": ["club music", "new beat", "rave"], "early": ["jump", "Belgian jump", "hard house", "jumpstyle"], "later": ["jumpstyle", "jump style", "jump", "french tek", "tekstyle"]},
+    "dance": {"context": ["footwork", "hakken", "skanking", "Melbourne Shuffle"], "early": ["jumpen", "jumpstyle", "skiën", "stamping"], "later": ["jumpstyle", "jump style", "hardjump", "ownstyle", "sidejump", "tekstyle", "multijump"]},
+    "local": {"nl": ["jumpen", "hardjump", "skiën"], "ru": ["джампстайл", "хардджамп", "сайджамп", "оунстайл"], "uk": ["джампстайл", "хардджамп"], "ja": ["ジャンプスタイル", "ハードジャンプ"]}
+  }
+}
