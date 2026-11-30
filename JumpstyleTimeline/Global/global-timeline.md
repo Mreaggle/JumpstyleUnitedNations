@@ -100,14 +100,14 @@ Add your Nation's information.
   - [The first version of the dance is created, the basis of which consists of dragging the feet back and forth while jumping. The first version of what would later divide in hardjump and tekstyle, called at the time, skieën, due to the movement of the arms synchronized with the legs, reminiscent of skiing.](https://www.youtube.com/watch?v=N9RD2dlP5KQ)
 - **February**:
   - [Jump as a Music genre is formally recognized with the release of tracks under the Jumper Records label in Belgium.](https://www.jumperrecords.com/)
-- **March**:
-  - [Jumpstyle as a dance is created by the name of Skïen (ski move) at Cherry Moon nightclub as an alternative to Gabber Hakken/Hakkuh for Jump tracks.](https://www.youtube.com/watch?v=N9RD2dlP5KQ)
+- **Early dance accounts (retrospective)**:
+  - [The community account connects early Jump footwork to skïen at Cherry Moon in Lokeren.](https://www.youtube.com/watch?v=N9RD2dlP5KQ) [Da Rick, interviewed in 2008, recalls Belgian skiën and Dutch hardcore hakken influencing one another at mid-1990s parties.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=39) His account describes an exchange of movements across scenes. The precise date of the first steps remains open.
 - **April**:
-  - The Oh, Complex and Highstreet were all playing Jump in Belgium between 1997-1999.
-- **May**:
-  - [Jumper Records is a new label founded by Da Boy Tommy and Da Rick under Impart Productions to recognize Jump as a well-established music genre.](https://www.discogs.com/label/5956-Jumper-Records)
+  - The community chronology places The Oh! and Highstreet in the early Belgian Jump club circuit. [The account of the Complex manager places the start of that party series at Areaz Eventhall in 2006.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=87)
+- **During 1997 (label founding)**:
+  - [Da Rick and Da Boy Tommy start Jumper Records with Imp@rt Productions in Belgium.](https://www.discogs.com/label/5956-Jumper-Records) [In a February 5, 2008 interview with Nadia Van Campenhout, Da Rick recalls that the sound between Belgian trance and Dutch hardcore struggled to find a label.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=31) A collaborator on the first record suggested Jumper for the label after stopping behind a Citroën Jumper at a traffic light. The name also fit the bouncing sound. [DJ Bjorno, interviewed in December 2007, recalls calling early records like these boenkplaten.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=32)
 - **During 1997–1999**:
-  - The Oh!, Complex and Highstreet become recurring Belgian venues for Jump, while the 2025 community review records the early Skïen base as the common ancestor of later Hardjump and Tekstyle distinctions.
+  - The [2025 community review](global-review.md) describes the early Skïen base as a precursor to later Hardjump and Tekstyle distinctions.
 - **December**:
   - [Jumper Records' first wave brought together Da Rick's "Attention", Da Boy Tommy's "Little Dicks" and DJ Frank's "Funkin Serious", establishing a dedicated Belgian home for the harder, retro-influenced sound called Jump.](https://www.jumperrecords.com/)
 
@@ -270,6 +270,8 @@ Add your Nation's information.
   - [The Patrick Jumpen account publishes an English-language Jumpstyle tutorial on Dailymotion.](https://www.dailymotion.com/video/x3eibv) [Lower East Side Records republishes the first part in December 2013 and identifies Patrick and Dion as the instructors.](https://www.youtube.com/watch?v=QNNUDS_hgUk) <!-- jun-event:411 -->
 - **November 8**:
   - [Coone releases `The Return (Remixes)` on vinyl in Belgium; the worldwide digital edition follows on November 26.](https://musicbrainz.org/artist/8ec5439a-ff50-4b0f-9e75-fc3e517e75ff/releases)
+- **November 18**:
+  - [IMP holds the third Teenage Jump at Highstreet in Hoogstraten, Belgium.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=76) Van Campenhout observes a contest with about 70 participants. The organizer narrows the field in successive rounds, then the audience chooses the winner from two finalists. [Patrick Jumpen gives a duet demonstration at the event.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=79) <!-- jun-event:414 -->
 - **November 30**:
   - [Scooter releases the album `Jumping All Over the World`, pairing Jumpstyle-oriented music with choreography and giving the style a major international pop vehicle.](https://music.apple.com/us/album/jumping-all-over-the-world/1692324761)
 - **December 7**:
@@ -294,9 +296,15 @@ Add your Nation's information.
 - **February**:
   - The first Russian Jumpstyle meet takes place in St. Petersburg, jumpers like Samurai start to gain notoriety on the internet.
   - [Germany's first national Jumpstyle championship is held in Georgsmarienhütte on February 9 under TAF; contemporary coverage records more than 160 participants across solo, duo and group categories.](https://taf.k5v.de/ceis/webShowCompetitionResultsListTaf.do?mandant=3&selYear=2008)
+- **February 23**:
+  - [Bass Events stages Reverze at Antwerp's Sportpaleis and Lotto Arena.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=80) Van Campenhout reports a sold-out event with about 18,000 people and documents Jumpstyle and Hardstyle within the same programme. [Event programme.](https://partyflock.nl/party/93468:Reverze) [Bass Events aftermovie, uploaded February 24.](https://www.youtube.com/watch?v=BhKHxuBXKlo) <!-- jun-event:415 -->
 - **March**:
   - One of the first meetings in Lodz is recorded, but meetings were also taking place in other cities, in March the 8th meeting took place in Krakow, which would become the capital of Jump in Poland.
   - [A Kraków Jump Meeting takes place on March 20, preserved through multiple participant videos and the event index at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/77-jump-meeting-in-krakw-20-03-2008.html)
+- **March 15**:
+  - [Van Campenhout attends Filthy Musik Night at Areaz Eventhall in Sint-Niklaas, Belgium.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=87) The manager dates the Saturday Complex party series to 2006. The field notes describe Jumpstyle, French Tek and Oldschool in the main room, with Hardtek in a separate room. [Event programme.](https://partyflock.nl/party/112254:Complex-Filthy-Musik-Night) <!-- jun-event:416 -->
+- **March 28 (interview)**:
+  - [Coone discusses “Words from the Gang” with Van Campenhout.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=35) He describes it as an anthem for the Sportpaleis and says its spoken section responded to the commercialization of Jump. [The original mix is credited to Coone and Mr. Eyez.](https://hardstyle.com/en/tracks/63eae291-94d5-43d7-b303-279dc221b20f/words-from-the-gang) <!-- jun-event:420 -->
 - **April**:
   - At this point, Russian jumpers realize that they are creating their own style of dance, forming a model to be followed by all Russians, so the label Sidejump was created to differentiate itself from the others.
 - **May**:
@@ -343,6 +351,8 @@ Add your Nation's information.
 - **December**:
   - [A major Krakow meeting gathers jumpers from across Poland; footage preserves the scale of the Polish scene as Ownstyle and competitive formats take shape.](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB)
   - [The preview for the First Russian Jumpstyle League is uploaded on December 10, documenting that the national online competition was already underway before the end of 2008.](https://www.youtube.com/watch?v=bEzrZSwCEnM)
+- **2007–08 academic year (thesis)**:
+  - [Nadia Van Campenhout completes “De jumpcultuur”, a communication sciences master's thesis at Katholieke Universiteit Leuven.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf) The study combines interviews with DJs, promoters and dancers, field observation at three events and a sample of Belgian press coverage. [It describes Hardjump, synchronized duojump and freestyle as distinct forms of the dance.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=42) [DJ Massiv describes a typical Jump record of the period around 145 BPM.](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=34) <!-- jun-event:417 -->
 - **During 2008**:
   - The [2025 community review](global-review.md) records Jelle beginning to publish videos and names DannieL, Samurai, Rumun, Yarche, Cebul, Gigi, Styl3dd and Brik among the period's visible figures.
   - [Mroziu's spin footage](https://youtu.be/Dn2LdHUlDaw?si=IAMF-ijFN0KK-kT1) and [gym recording](https://m.youtube.com/watch?v=ulQG3gfEmQ4) preserve the multi-spin vocabulary that the community review associates with figure-skating influence on Polish Ownstyle.
@@ -905,6 +915,8 @@ Add your Nation's information.
 #### 2026 🇧🇪 🇩🇪 🇵🇱 🇷🇺 🌎 :
 - **January**:
   - [Da Rick officially revives Jumper Records in Belgium with new releases, events and an active catalogue, reconnecting the label that helped name the sound in 1997 with a new global audience.](https://www.jumperrecords.com/)
+- **January 9 (release)**:
+  - [LNY TNZ releases the eight-track “Jump Never Dies” EP on FVCK GENRES.](https://music.apple.com/us/album/jump-never-dies-ep/1847038088) The credits include Dark-E, Pat B, DJ Greg C, Mark With A K, Ruthless, Dr Rude, Jebroer and Lobotomy Inc. [LNY TNZ describes the project as a return to the classic Jumpstyle sound and publishes “Ride Or Die” with DJ Greg C before the EP.](https://www.youtube.com/watch?v=ukJdWtTaqWU) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- jun-event:418 -->
 - **March 11 (release)**:
   - [United Jump Front releases SAINTCLAIR's four-track BODYWORK EP. The label identifies SAINTCLAIR as Barbados-raised and New York-based and describes the record as Hard House, Hard Club and Clubtek with Latin club influences. Jumpstyle appears among the release tags.](https://unitedjumpfront.bandcamp.com/album/bodywork) <!-- jun-event:384 -->
 - **March 28 (upload)**:
@@ -917,6 +929,8 @@ Add your Nation's information.
   - [TOPJUMPERZ, the Russian project created by Badsz, opens TOPJUMPERZ League 2026 as a distributed online competition for dancers worldwide, with country representation, a qualification window through May 31, 32 playoff places and a €2,000 prize pool.](https://www.youtube.com/watch?v=StgqZdyAu9Q) [Historical YouTube metadata preserves earlier TOPJUMPERZ compilations as works "by badsz" on the Russian Village Boys channel](https://filmot.com/unlistedSearch?category=6&channelID=UCjtBrRg4xUFfWSi5_c9WrYA&country=95&sortField=viewcount&sortOrder=desc); [the group's official biography connects Dima to `@badszhard`](https://russianvillageboys.com/about/), while [a contemporary artist biography identifies Dima and Denis as its founders](https://pl.ra.co/dj/russianvillageboys/biography).
 - **May 7–12 (programme)**:
   - [The Balé da Cidade de São Paulo lists Réquiem SP for May 7–8 at the UNAM Cultural Center in Mexico City and May 12 at Teatro Juárez in Guanajuato. The producing institution identifies Jumpstyle in the work's choreography.](https://theatromunicipal.org.br/eventos/bale-da-cidade-de-sao-paulo-turne-mexico/) [Production announcement.](https://www.sustenidos.org.br/bale-da-cidade-de-sao-paulo-embarca-para-o-mexico-com-a-coreografia-requiem-sp-em-maio-de-2026/) <!-- jun-event:385 -->
+- **May 15 (release)**:
+  - [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- jun-event:419 -->
 - **May 23**:
   - [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/)
 - **May 28 (programme)**:

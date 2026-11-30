@@ -1251,6 +1251,7 @@
 #### 2026
 
 - **April 24**: [“Polska Jumpstyle VIP” revisits the 2023 single with the same credited trio. The artist channel lists April 24 as the release date and its public video was posted April 23.](https://www.youtube.com/watch?v=YctK0i45tDA) <!-- global-event:288 -->
+- **May 15 (release)**: [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- global-event:419 -->
 - **May 23**: [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/) <!-- global-event:272 -->
 - **November 8–18 (judging window)**: [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- global-event:292 -->
 

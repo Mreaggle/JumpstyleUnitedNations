@@ -53,5 +53,6 @@
 #### 2026
 
 - **April 25**: [The TAF German Jumpstyle Championship in Lehrte records roughly 300 starts and crowns 13 national champions; teams travel from several cities and the event closes with a community mass jump.](https://www.lehrtersv.de/tsa-aktuelles/1062-taf-deutsche-meisterschaft-jumpstyle-und-deutschland-cup-shuffle-lehrte-praesentiert-sich-als-top-ausrichter) <!-- global-event:270 -->
+- **May 15 (release)**: [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- global-event:419 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

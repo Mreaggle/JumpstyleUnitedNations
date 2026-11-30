@@ -11,6 +11,21 @@ Last reviewed: 2026-11-30
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
 
+## Belgian fieldwork and 2026 releases
+
+The [2007–08 KU Leuven thesis by Nadia Van Campenhout](https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf)
+adds contemporary evidence to the Belgian timeline. Da Rick's recollections
+of skiën and hakken and of naming Jumper Records are in records 025 and 027.
+Records 414–417 and 420 add the three events observed in person, the thesis
+itself and Coone's March 2008 interview about “Words from the Gang”.
+
+Two HARD CULTR articles supplied leads on the 2026 releases and on musical
+terminology. The [FVCK GENRES catalogue](https://www.beatport.com/release/jump-never-dies-ep/5519466)
+dates LNY TNZ's EP to January 9. The [credits for “Spring”](https://music.apple.com/us/album/spring-single/6766620247)
+give May 15. [The label-supplied audio for “Jumpers In The Place”](https://www.youtube.com/watch?v=lzDKKBwg1HQ)
+gives April 30, and [HU2Dz promotes it as Hardstyle](https://www.youtube.com/watch?v=0jN2VW-kDqE).
+The archive adds the EP and “Spring” as records 418 and 419.
+
 ## European country coverage
 
 The [Europe research log](EUROPE_RESEARCH.md) documents the follow-up on the

@@ -3355,6 +3355,216 @@
       "uploadDate": "2013-12-08",
       "accessDate": "2026-11-30",
       "notes": "Lower East Side Records dates the original second tutorial to early 2008."
+    },
+    {
+      "id": "campenhout-de-jumpcultuur",
+      "type": "academic-primary-research",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf",
+      "recordIds": [
+        "025",
+        "026",
+        "027",
+        "414",
+        "415",
+        "416",
+        "417",
+        "420"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "Katholieke Universiteit Leuven communication sciences master's thesis, academic year 2007–08. Pages 31–32 preserve Da Rick's February 5, 2008 account of the Jumper Records name. Pages 39–40 preserve his account of skiën and hakken. The methods and fieldwork are on pages 12–19 and 76–93."
+    },
+    {
+      "id": "campenhout-teenage-jump",
+      "type": "participant-observation",
+      "language": "nl",
+      "countries": [
+        "BE",
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=76",
+      "recordIds": [
+        "414"
+      ],
+      "eventDate": "2007-11-18",
+      "accessDate": "2026-11-30",
+      "notes": "Pages 76–79 describe the third edition, the contest and Patrick Jumpen's demonstration."
+    },
+    {
+      "id": "campenhout-reverze",
+      "type": "participant-observation",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=80",
+      "recordIds": [
+        "415"
+      ],
+      "eventDate": "2008-02-23",
+      "accessDate": "2026-11-30",
+      "notes": "Pages 80–86 cover the audience, rooms, programme and filming practices."
+    },
+    {
+      "id": "bass-events-reverze-2008-aftermovie",
+      "type": "official-event-video",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=BhKHxuBXKlo",
+      "recordIds": [
+        "415"
+      ],
+      "eventDate": "2008-02-23",
+      "uploadDate": "2008-02-24",
+      "accessDate": "2026-11-30",
+      "notes": "Bass Events identifies this as its aftermovie for the Antwerp Sportpaleis edition."
+    },
+    {
+      "id": "campenhout-filthy-musik-night",
+      "type": "participant-observation",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=87",
+      "recordIds": [
+        "416"
+      ],
+      "eventDate": "2008-03-15",
+      "accessDate": "2026-11-30",
+      "notes": "Pages 87–92 include the manager's account of Complex beginning in 2006 as a weekly event at Areaz Eventhall and observations of the genres played across its rooms."
+    },
+    {
+      "id": "campenhout-coone-words-from-the-gang",
+      "type": "contemporary-interview",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://vi.be/files/research/2008_BA_Nadia_Van_Campenhout.pdf#page=35",
+      "recordIds": [
+        "420"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "Coone's testimony dates his interview to March 28, 2008 and describes the lyrics and purpose of the record."
+    },
+    {
+      "id": "hardcultr-jumpstyle-revival-2026",
+      "type": "retrospective-music-press",
+      "language": "en",
+      "countries": [
+        "BE",
+        "NL",
+        "DE",
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.hardcultr.com/culture/jumpstyle-revival-2026/",
+      "recordIds": [
+        "418",
+        "419"
+      ],
+      "publicationDate": "2026-05-29",
+      "accessDate": "2026-11-30",
+      "notes": "The article led to the original releases. Its claim that the Pat B and High Resistance single and the LNY TNZ EP came out the same week is contradicted by their distributors' release dates."
+    },
+    {
+      "id": "hardcultr-hardstyle-jumpstyle-guide-2026",
+      "type": "genre-guide",
+      "language": "en",
+      "countries": [
+        "BE",
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.hardcultr.com/guides/hardstyle-vs-jumpstyle-explained-2026/",
+      "recordIds": [
+        "417",
+        "418",
+        "419"
+      ],
+      "publicationDate": "2026-05-28",
+      "accessDate": "2026-11-30",
+      "notes": "The guide describes typical tempo, kick and offbeat bass patterns. These production conventions vary by release."
+    },
+    {
+      "id": "fvck-genres-jump-never-dies",
+      "type": "official-distribution",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/jump-never-dies-ep/1847038088",
+      "recordIds": [
+        "418"
+      ],
+      "releaseDate": "2026-01-09",
+      "accessDate": "2026-11-30",
+      "notes": "FVCK GENRES catalog supplied to Apple Music, with eight tracks and all performer credits."
+    },
+    {
+      "id": "lny-tnz-ride-or-die",
+      "type": "artist-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=ukJdWtTaqWU",
+      "recordIds": [
+        "418"
+      ],
+      "uploadDate": "2025-11-13",
+      "accessDate": "2026-11-30",
+      "notes": "The artist's upload describes the project and gives the January 9 EP release date."
+    },
+    {
+      "id": "mr-polska-spring-release",
+      "type": "official-distribution",
+      "language": "en",
+      "countries": [
+        "DE",
+        "NL",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/spring-single/6766620247",
+      "recordIds": [
+        "419"
+      ],
+      "releaseDate": "2026-05-15",
+      "accessDate": "2026-11-30",
+      "notes": "Digital single supplied by Mr. Polska to Apple Music."
+    },
+    {
+      "id": "aggu31-spring-official-video",
+      "type": "artist-video",
+      "language": "de",
+      "countries": [
+        "DE",
+        "NL",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=fSr2P2T7E4g",
+      "recordIds": [
+        "419"
+      ],
+      "uploadDate": "2026-05-14",
+      "accessDate": "2026-11-30",
+      "notes": "Artist's official clip. The description identifies the production as German, Polish and Dutch."
     }
   ]
 }
