@@ -101,7 +101,7 @@ Those people have meaningful impact over their Nation-communities and Global Jum
 - [Groszek](https://youtu.be/m5h_tx9I4og?si=tRaGBXjNKHW1fsMt) 
 - [DudQ](https://youtu.be/3YB3h11hVPM?si=NxnrIfG6FQSTahmB) 
 - [Kamilkadze](https://www.youtube.com/watch?v=6c8GGqc7mW0)
-- [Wiewior 2012](https://www.youtube.com/watch?v=oCya7ecivs4)
+- [Wiewiór](https://www.youtube.com/watch?v=oCya7ecivs4) — winner of the ninth JumpstylePolska league (2014) and [the second CJIL (2012)](https://www.youtube.com/watch?v=vbiG5bzfJ9E).
 - [Lukier](https://youtu.be/g3PYeM9BCng?si=urMIPD5qHUhnj_r_) 
 - [Sosho](https://youtu.be/hOUJ8-q4xUY) 
 - [Phantom](https://youtu.be/oxFx6b94NpY?si=sRgUAEM89fNFl_Og) 

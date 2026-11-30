@@ -1188,6 +1188,7 @@
 #### 2011
 
 - **February**: These were outstanding years for jumpers who would influence an entire generation, Kamill, Effect, Kadze and Xardas. Patrick Jumpen admires Polish Jumping and travels to Poznan with Dion Teurlings for a national meeting. <!-- global-event:168 -->
+- **August 8 (final video upload)**: [KamiLL wins the main solo cup of the seventh JumpstylePolska league. The archived forum lists his final against Effect.](https://web.archive.org/web/20111207030938/http://www.jumpstylepolska.pl/viewforum.php?f=125) [Effect labels his own final submission as a loss.](https://www.youtube.com/watch?v=5D6ufs7FyBk) <!-- global-event:390 -->
 - **During 2011**: The [2025 community review](global-review.md) records Rooler competing in Italy, Wiewior/Kamilkadze leading a Czech league, Cost winning a Russian New Generation division, Shkap organizing in Ukraine, PowerJumper active with 2f2j and Luksy attending his first Kraków meeting. <!-- global-event:177 -->
 - **During 2011**: The review preserves a distinctive clothing record: Russian dancers commonly wore beanies, slip-ons and loose `swag` trousers, while Polish dancers combined Sosho pants with white **Nike Ship** shoes and football boots. <!-- global-event:178 -->
 
@@ -1201,6 +1202,10 @@
 #### 2013
 
 - **During 2013**: The [2025 community review](global-review.md) records HardSexionAddicted dissolving in France and a global clothing trend around Sosho pants and Nike Mercurial football boots; it also records Sosho's influence on the period's emphasis on clean technique. <!-- global-event:199 -->
+
+#### 2014
+
+- **June 20 (final video upload)**: [Wiewiór wins the ninth JumpstylePolska league. His June 20 upload identifies KamiLL as the other finalist.](https://www.youtube.com/watch?v=oCya7ecivs4) [KamiLL's April group-stage video identifies the same edition.](https://www.youtube.com/watch?v=H0ncU3P1zu0) [Competition archive and participant account.](https://github.com/Mreaggle/JumpstyleUnitedNations/tree/main/JumpstyleArchive/JumpstyleCompetitionsDatabase#jumpstylepolskapl) <!-- global-event:391 -->
 
 #### 2015
 

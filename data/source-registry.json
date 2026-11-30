@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-29",
+  "lastReviewed": "2026-11-30",
   "sources": [
     {
       "id": "jumper-records",
@@ -2652,6 +2652,80 @@
       "eventDate": "2012",
       "archiveDate": "2012-09-01",
       "accessDate": "2026-11-29"
+    },
+    {
+      "id": "pl-jumpstylepolska-vii-main-cup",
+      "type": "archived-organizer-forum",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://web.archive.org/web/20111207030938/http://www.jumpstylepolska.pl/viewforum.php?f=125",
+      "recordIds": [
+        "390"
+      ],
+      "archiveDate": "2011-12-07",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "pl-jumpstylepolska-vii-effect-final",
+      "type": "original-competition-video",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=5D6ufs7FyBk",
+      "recordIds": [
+        "390"
+      ],
+      "uploadDate": "2011-08-08",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "pl-jumpstylepolska-ix-wiewior-final",
+      "type": "original-competition-video",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=oCya7ecivs4",
+      "recordIds": [
+        "391"
+      ],
+      "uploadDate": "2014-06-20",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "pl-jumpstylepolska-ix-kamill-group",
+      "type": "original-competition-video",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=H0ncU3P1zu0",
+      "recordIds": [
+        "391"
+      ],
+      "uploadDate": "2014-04-17",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "pl-jumpstylepolska-ix-kamill-account",
+      "type": "public-participant-account",
+      "language": "en",
+      "countries": [
+        "PL"
+      ],
+      "status": "community-lead",
+      "url": "https://github.com/Mreaggle/JumpstyleUnitedNations/issues/9",
+      "recordIds": [
+        "391"
+      ],
+      "accessDate": "2026-11-30"
     }
   ]
 }

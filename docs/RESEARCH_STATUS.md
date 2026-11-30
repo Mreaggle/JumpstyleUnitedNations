@@ -1,6 +1,15 @@
 # Research Status
 
-Last reviewed: 2026-11-29
+Last reviewed: 2026-11-30
+
+## JumpstylePolska finals documented from issue #9
+
+Records 390 and 391 document the seventh-edition main cup in 2011 and the
+ninth edition in 2014. The archived 2011 board lists the final, and Effect's
+video identifies his result as a loss. The 2014 videos establish the edition,
+finalists and winner. KamiLL's account of the missing final submission is
+attributed to him. The 2012 CJIL final against Kamilkadze is a separate result
+in Wiewiór's competition history. [Issue #9](https://github.com/Mreaggle/JumpstyleUnitedNations/issues/9) · [Competition records](../JumpstyleArchive/JumpstyleCompetitionsDatabase/README.md#jumpstylepolskapl)
 
 ## Americas documentary research pass
 

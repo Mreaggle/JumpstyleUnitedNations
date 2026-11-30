@@ -487,6 +487,8 @@ Add your Nation's information.
   - [The 2010/11 World JumpStyle League, which opened November 6, awards the solo title to Noise and DuoJump to Noise and Energy.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Solo final.](https://www.youtube.com/watch?v=chKindSMHKs) [DuoJump final.](https://www.youtube.com/watch?v=yWPhTUn9aPg) <!-- jun-event:305 -->
 - **July 23 (upload)**:
   - [The dancer's upload Jumpstyle newbie Suriname identifies the country in the title. The description identifies the performance as beginner practice.](https://www.youtube.com/watch?v=9gTjXN5_HK0) <!-- jun-event:344 -->
+- **August 8 (final video upload)**:
+  - [KamiLL wins the main solo cup of the seventh JumpstylePolska league. The archived forum lists his final against Effect.](https://web.archive.org/web/20111207030938/http://www.jumpstylepolska.pl/viewforum.php?f=125) [Effect labels his own final submission as a loss.](https://www.youtube.com/watch?v=5D6ufs7FyBk) <!-- jun-event:390 -->
 - **August 17 (upload)**:
   - [A participant publishes Jumpstyle and Shuffle footage and identifies Cuesta del Plomo in Managua, Nicaragua, as the filming location.](https://www.youtube.com/watch?v=PqCQYNWgYTk) <!-- jun-event:345 -->
 - **August 29 (league promotion upload)**:
@@ -595,6 +597,8 @@ Add your Nation's information.
   - [Dalter Jumper publishes the official video of the third Mexico Jumpstyle meeting, credited to SJA and SHS. The title dates the event to April 5.](https://www.youtube.com/watch?v=6NYHD-FKHX0) <!-- jun-event:356 -->
 - **April 19**:
   - [Indonesian jumpers hold a meeting at UNEX Place in Pamulang, with the event film designed around collective participation rather than isolated solos.](https://youtu.be/eODPx5RgK6w)
+- **June 20 (final video upload)**:
+  - [Wiewiór wins the ninth JumpstylePolska league. His June 20 upload identifies KamiLL as the other finalist.](https://www.youtube.com/watch?v=oCya7ecivs4) [KamiLL's April group-stage video identifies the same edition.](https://www.youtube.com/watch?v=H0ncU3P1zu0) [Competition archive and participant account.](https://github.com/Mreaggle/JumpstyleUnitedNations/tree/main/JumpstyleArchive/JumpstyleCompetitionsDatabase#jumpstylepolskapl) <!-- jun-event:391 -->
 - **July 21 (upload)**:
   - [Travsz publishes footage of the second annual Los Angeles Jumpstyle Competition at Venice Beach. The description credits Travsz, Fusion and Kev as judges and Hops as the DJ.](https://www.youtube.com/watch?v=Y5mSShCcwMY) <!-- jun-event:357 -->
 - **August 24 (broadcast)**:
