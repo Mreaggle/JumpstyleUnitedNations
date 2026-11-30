@@ -9,6 +9,7 @@ Last reviewed: 2026-11-30
 - [x] Europe, second follow-up on all 24 entries in the queue. Eight records document four European countries and two supplementary entries for the first time. [Results by country and territory](EUROPE_RESEARCH.md#follow-up-on-the-remaining-24-entries)
 - [x] Europe, third follow-up on all 18 entries in the queue. Five records covering ten releases document Kazakhstan for the first time. [Results and pending entries](EUROPE_RESEARCH.md#follow-up-on-the-remaining-18-entries)
 - [x] Europe, fourth follow-up on all 17 entries in the queue. A dated broadcast is Andorra's first record. [Broadcast and remaining leads](EUROPE_RESEARCH.md#follow-up-on-the-remaining-17-entries)
+- [x] Europe, fifth follow-up on the 16 pending entries. Checked additional radio logs, regional charts and competition entries. The cruise programme locates Coone’s stage in Mariehamn during the port stop. The set’s tracklist is still open. [Sources and results](EUROPE_RESEARCH.md#follow-up-on-the-remaining-16-entries)
 - [ ] Europe, a record in each country. The European scope has 38 of 46 countries documented. Eight countries, seven territories and one supplementary entry await evidence.
 - [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.

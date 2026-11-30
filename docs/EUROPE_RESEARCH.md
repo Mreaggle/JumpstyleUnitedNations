@@ -166,3 +166,22 @@ Online Radio Box’s November 29 station-time playlist for PlixSend Andorre list
 - **Monaco and Montenegro.** Checked contemporary club listings and the performers’ release, set and event catalogues. The sources left the connection between a dated local set and specific Jumpstyle music open.
 - **Albania, Liechtenstein, San Marino, Vatican City and Armenia.** Rechecked release and mix listings, artist names and regional dance, arts and club material. The catalogue and programme hits did not establish dated Jumpstyle activity within these entries.
 - **Åland Islands, Faroe Islands, Gibraltar, Guernsey, Isle of Man, Jersey, and Svalbard and Jan Mayen.** The follow-up searched video and mix metadata by local names, dance variants and associated performers. Local artist catalogues and organisers’ listings remain leads for later verification.
+
+## Follow-up on the remaining 16 entries
+
+### Checklist
+
+- [x] Check the 16 open entries through local school, arts, club and music sources.
+- [x] Expand the radio sample and check available regional charts.
+- [x] Cross-check the published TOPJUMPERZ 2026 participant list.
+- [x] Verify the programme, venue and date for the leads in Åland and Albania.
+- [ ] Find attributable public evidence for the 16 entries still in the queue.
+
+The radio sweep returned 433 daily logs with tracks from 62 stations across 14 entries. Of those stations, 61 had no track log in the earlier sample. The search covered named Jumpstyle tracks, credited mixes and performers. No match was confirmed. Apple’s November 30 Top Songs feeds returned 100 tracks each for Albania, Armenia, Cyprus, Kosovo and Montenegro. The general, Dance, Electronic and Brazilian iTunes Store feeds for Armenia and Cyprus also returned no matches for the titles and artists checked. The official TOPJUMPERZ 2026 bracket shows 89 entrants with 18 country codes and none from the 16 entries in this queue. [Apple Music country charts](https://music.apple.com/cz/new/top-charts/daily-global-top-charts) · [TOPJUMPERZ 2026 bracket](https://topjumperz.com/league/?id=lg-d1)
+
+### Leads narrowed
+
+- **Åland Islands.** The promoter’s May 13–14, 2022 Spring Cruise programme places Coone on the car deck, which opened during the Mariehamn port stop. The promoter describes that booking as Hardstyle. The aftermovie documents the voyage. A recording or tracklist from Coone’s set could identify any Jumpstyle played during the port stop. The separate Mariehamn dance piece “Hardstyle Fish” also remains a lead for its movement and soundtrack. [Spring Cruise programme](https://partyflock.nl/party/423702:Monday-Bar) · [Aftermovie](https://www.youtube.com/watch?v=sK4iVmPfUxA) · [Hardstyle Fish project account](https://imagininggodzilla.fi/ragnar-elnyg/)
+- **Albania.** PLIPKI Records’ event listing dates I Hate Models’ Tirana set to February 20, 2026. An attendee uploaded the closing track, whose title remains unidentified in the sources checked. The municipality of Berat describes a June 2018 sports event in which the Lushnjë group named “Jump Style” accompanied an aerobics performance. The Albanian Gymnastics Federation lists the association in its 2020 assembly report. Neither source identifies the electronic dance style. [Tirana programme](https://ra.co/events/2287166) · [Closing clip](https://www.youtube.com/watch?v=fquCll0ZcsY) · [Berat event report](https://bashkiaberat.gov.al/jeta-sportive-e-nje-qyteti/) · [Gymnastics Federation assembly](https://gjimnastika.al/2020/12/29/asamblea-e-pergjithshme-zgjedhore-e-fshgj/)
+- **San Marino.** Rai preserves Molella and Maxè performing “Fever” in the 2026 San Marino Song Contest. The programme gives a local performance date and a specific song. The artist and programme sources checked supplied no Jumpstyle link to the performance. [RaiPlay performance](https://www.raiplay.it/video/2026/03/Molella-feat-Maxe---Fever---San-Marino-Song-Contest-2026-3978209f-3a23-4f4c-a96b-2a13b69ce026.html)
+- **Armenia.** The Fondation Cartier programme credits Armenia for Saudaá Group’s “Orgue-Paysage” and describes “Keep Calm and Listen to Hardstyle” as a separate programme led by (LA)HORDE. The catalogue does not establish Armenian participation in the Jumpstyle production. [Fondation Cartier programme](https://medias.fondationcartier.com/fondation/documents/press/DP_US_BD.pdf#page=18)
