@@ -1224,6 +1224,7 @@
 #### 2023
 
 - **August**: [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto) <!-- global-event:244 -->
+- **December 9 (premiere)**: [Amala Dianor's DUB premieres in Cannes with Touka Danses CDCN Guyane among its credited co-producers.](https://www.amaladianor.com/creation/dub/) [Maison de la Danse identifies Jumpstyle as one of its choreographic influences.](https://maisondeladanse.com/programmation/saison2024-2025/dub) [The company's teaser, uploaded in 2024.](https://www.youtube.com/watch?v=qcdIjWTSdiw) <!-- global-event:394 -->
 
 #### 2024
 

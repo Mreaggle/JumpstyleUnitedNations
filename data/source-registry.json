@@ -2726,6 +2726,97 @@
         "391"
       ],
       "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-cw-392",
+      "type": "contemporary-first-person-report",
+      "language": "nl",
+      "countries": [
+        "CW"
+      ],
+      "status": "supported",
+      "url": "https://www.casaspider.com/live/luchiano/marnix_4b/#a003703",
+      "recordIds": [
+        "392"
+      ],
+      "eventDate": "2007-01-26",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-cw-393",
+      "type": "public-event-listing",
+      "language": "nl",
+      "countries": [
+        "CW"
+      ],
+      "status": "supported",
+      "url": "https://partyflock.nl/party/277278%3ABermuda-invites-Darkraver",
+      "recordIds": [
+        "393"
+      ],
+      "eventDate": "2014-10-25",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-cw-393-artist",
+      "type": "festival-artist-bio",
+      "language": "en",
+      "countries": [
+        "CW"
+      ],
+      "status": "supported",
+      "url": "https://archive2013-2020.ctm-festival.de/archive/all-artists/a-e/darkraver/",
+      "recordIds": [
+        "393"
+      ],
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-gf-394-production",
+      "type": "official-company-programme",
+      "language": "fr",
+      "countries": [
+        "GF",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.amaladianor.com/creation/dub/",
+      "recordIds": [
+        "394"
+      ],
+      "eventDate": "2023-12-09",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-gf-394-programme",
+      "type": "official-venue-programme",
+      "language": "fr",
+      "countries": [
+        "GF",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://maisondeladanse.com/programmation/saison2024-2025/dub",
+      "recordIds": [
+        "394"
+      ],
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "americas-followup-gf-394-teaser",
+      "type": "official-company-video",
+      "language": "fr",
+      "countries": [
+        "GF",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=qcdIjWTSdiw",
+      "recordIds": [
+        "394"
+      ],
+      "uploadDate": "2024-09-02",
+      "accessDate": "2026-11-30"
     }
   ]
 }

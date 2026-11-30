@@ -2,6 +2,13 @@
 
 Last reviewed: 2026-11-30
 
+## Continental research checklist
+
+- [x] Europe. Initial screening and focused research on the Polish and Russian archives are documented below. Unresolved countries and results remain in the research logs.
+- [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
+- [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
+- [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
+
 ## JumpstylePolska finals documented from issue #9
 
 Records 390 and 391 document the seventh-edition main cup in 2011 and the

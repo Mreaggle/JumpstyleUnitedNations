@@ -57,3 +57,21 @@ The July 14 RSS item preserves the fourth league announcement and its September 
 - **Central America (2)** — BZ, SV
 - **Caribbean (25)** — AG, AI, BL, BQ, BS, CU, CW, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
 - **North America (4)** — BM, GL, PM, UM
+
+## Follow-up on the 36 pending entries, November 30, 2026
+
+The follow-up checked all 36 entries from the queue above. Searches paired `jumpstyle`, `hardjump` and `jumpen` with country names, local place names and event terms. Dutch-language archives, event listings, artist credits, and Caribbean music channels produced the follow-up leads. Three records were added, bringing the Global Timeline from 391 to 394.
+
+| Country or territory | Records | Evidence |
+| --- | --- | --- |
+| Curaçao (CW) | [392](https://jumpstyle.com.br/JUN/#jun-record-392), [393](https://jumpstyle.com.br/JUN/#jun-record-393) | A contemporary account documents a school demonstration in January 2007. The October 2014 listing for Darkraver at Bermuda in Willemstad includes Jump among the listed genres. [School account](https://www.casaspider.com/live/luchiano/marnix_4b/#a003703) · [Willemstad listing](https://partyflock.nl/party/277278%3ABermuda-invites-Darkraver) |
+| French Guiana (GF) | [394](https://jumpstyle.com.br/JUN/#jun-record-394) | Touka Danses CDCN Guyane is credited as a co-producer of *DUB*, which premiered in Cannes. Maison de la Danse identifies Jumpstyle as one of the show's choreographic influences. [Company credits](https://www.amaladianor.com/creation/dub/) · [Show programme](https://maisondeladanse.com/programmation/saison2024-2025/dub) |
+
+The El Salvador search located a 2020 Jumpstyle mix credited to DJ Twister and reposted by Mixes Y Remixes 503sv. The checked public profile and video credits leave the mix's production location open. The local press article describes Jumpstyle as a form of modern dance in a general survey. [Mix](https://www.youtube.com/watch?v=R_1BMPi6K1c) · [Diario El Salvador](https://www.diarioelsalvador.com/dediversion/la-danza-un-lenguaje-universal-expresado-en-movimientos/355301)
+
+Twenty-two of 56 regional entries now have attributed records. Thirty-four remain in the queue.
+
+- **South America (4)** — BO, FK, GY, PY
+- **Central America (2)** — BZ, SV
+- **Caribbean (24)** — AG, AI, BL, BQ, BS, CU, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
+- **North America (4)** — BM, GL, PM, UM

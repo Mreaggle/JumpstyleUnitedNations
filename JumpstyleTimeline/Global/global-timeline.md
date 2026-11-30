@@ -229,6 +229,8 @@ Add your Nation's information.
 #### 2007 🇳🇱 🇧🇪 🇩🇪 🇵🇱 🇧🇷 🇱🇹 🇫🇷 : 
 - **January 1**:
   - [Goldinferno publishes an early United States Jumpstyle video, documenting how the tutorial-and-solo format had already crossed the Atlantic.](https://knowyourmeme.com/memes/jumpstyle)
+- **January 26**:
+  - [A contemporary account records a student giving a Jumpstyle demonstration at the Marnix school in Curaçao after a teacher asked to see the dance.](https://www.casaspider.com/live/luchiano/marnix_4b/#a003703) <!-- jun-event:392 -->
 - **March**:
   - [One of the most famous Duo Jump's videos, is released to promote belgian-jumpstyle.com. It is already possible to see hardjump moves being performed.](https://youtu.be/IUbh_FCo8QU?si=Fs3egYB4yKgmQ5Rb)
   - [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall)
@@ -610,6 +612,8 @@ Add your Nation's information.
   - The [2025 community review](global-review.md) records participants describing the Italian scene as inactive while the WJL results continued to generate international discussion.
 - **September 30**:
   - [Google closes Orkut after ten years. The shutdown removes the live platform that had hosted formative Brazilian Jumpstyle communities and league organization, although Google initially preserved public-community archives.](https://blog.google/intl/pt-br/novidades/iniciativas/adeus-ao-orkut/)
+- **October 25 (programme)**:
+  - [Partyflock lists Darkraver at Bermuda in Willemstad, Curaçao, on October 25, and includes Jump in the event's genre list.](https://partyflock.nl/party/277278%3ABermuda-invites-Darkraver) [CTM's artist biography includes Jumpstyle among the Curaçao-raised DJ's styles.](https://archive2013-2020.ctm-festival.de/archive/all-artists/a-e/darkraver/) <!-- jun-event:393 -->
 - **December 27**:
   - [Ownstylerz.ID organizes an Indonesian Jump Meeting at Gelora Bung Karno, explicitly thanking the participating jumpers and announcing a future edition.](https://youtu.be/-6S1BUMJYps)
 
@@ -785,6 +789,8 @@ Add your Nation's information.
   - [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto)
 - **October 6 (publication)**:
   - [Hong publishes a Chinese-language beginner Jumpstyle tutorial with simplified steps, following his earlier Taiwan HardJump films.](https://www.youtube.com/watch?v=-q2CCH_baf0) <!-- jun-event:328 -->
+- **December 9 (premiere)**:
+  - [Amala Dianor's DUB premieres in Cannes with Touka Danses CDCN Guyane among its credited co-producers.](https://www.amaladianor.com/creation/dub/) [Maison de la Danse identifies Jumpstyle as one of its choreographic influences.](https://maisondeladanse.com/programmation/saison2024-2025/dub) [The company's teaser, uploaded in 2024.](https://www.youtube.com/watch?v=qcdIjWTSdiw) <!-- jun-event:394 -->
 
 ---
 
