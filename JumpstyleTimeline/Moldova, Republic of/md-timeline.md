@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Moldova, Republic of._
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **November 30 (broadcast)**: [The track log for Radio RECORD Moldova’s 00’s channel records Jakarta’s “One Desire” (Mondotek remix) at 11:53 Chișinău time.](https://onlineradiobox.com/md/record00s/playlist/?lang=en&useStationLocation=1) [Radio RECORD’s page for the 00’s channel.](https://radiorecord.md/posturi-radio/00s-record/) [Label-supplied audio of the Mondotek radio edit.](https://www.youtube.com/watch?v=gmCsfukpwbA) <!-- global-event:428 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

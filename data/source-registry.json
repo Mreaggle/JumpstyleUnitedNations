@@ -3565,6 +3565,210 @@
       "uploadDate": "2026-05-14",
       "accessDate": "2026-11-30",
       "notes": "Artist's official clip. The description identifies the production as German, Polish and Dutch."
+    },
+    {
+      "id": "razvigor-jumpstyle-2007",
+      "type": "contemporary-blog",
+      "language": "mk",
+      "countries": [
+        "MK"
+      ],
+      "status": "supported",
+      "url": "https://razvigormk.blogspot.com/2007/10/blog-post_30.html",
+      "recordIds": [
+        "421"
+      ],
+      "publicationDate": "2007-10-30",
+      "accessDate": "2026-11-30",
+      "notes": "The original post introduces the dance in Macedonian. The linked examples illustrate practices abroad."
+    },
+    {
+      "id": "razvigor-author-location",
+      "type": "author-profile",
+      "language": "en",
+      "countries": [
+        "MK"
+      ],
+      "status": "supported",
+      "url": "https://www.blogger.com/profile/11279352337204009526",
+      "recordIds": [
+        "421"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "The public profile lists Skopje and links the blog."
+    },
+    {
+      "id": "bhtuning-jumpstyle-maniacs-2009",
+      "type": "contemporary-forum",
+      "language": "bs",
+      "countries": [
+        "BA"
+      ],
+      "status": "supported",
+      "url": "https://bhtuning.com/threads/vasa-playlista.17490/page-4#post-307298",
+      "recordIds": [
+        "422"
+      ],
+      "publicationDate": "2009-03-13/2009-03-14",
+      "accessDate": "2026-11-30",
+      "notes": "The March 13 post lists the compilation and track titles. Post 307453 names the same release on March 14."
+    },
+    {
+      "id": "kaisariani-as-kratisoun-oi-xoroi",
+      "type": "school-research",
+      "language": "el",
+      "countries": [
+        "GR"
+      ],
+      "status": "verified",
+      "url": "https://2lyk-kaisar.att.sch.gr/wp-content/uploads/2022/08/AsKratisounOiXoroi.pdf#page=6",
+      "recordIds": [
+        "423"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "The cover dates the class project to 2012–13. Page 6 lists Jumpstyle in a section on street dance."
+    },
+    {
+      "id": "tpac-lahorde-jumpers-in-georgia",
+      "type": "institutional-programme-essay",
+      "language": "en",
+      "countries": [
+        "GE"
+      ],
+      "status": "supported",
+      "url": "https://tpac.org.taipei/en/posts/498",
+      "recordIds": [
+        "424"
+      ],
+      "publicationDate": "2025-09-30",
+      "accessDate": "2026-11-30",
+      "notes": "The essay identifies a field visit with local Jumpstyle dancers before the 2019 work Marry Me in Bassiani."
+    },
+    {
+      "id": "novembre-lahorde-tbilisi",
+      "type": "published-first-person-interview",
+      "language": "en",
+      "countries": [
+        "GE"
+      ],
+      "status": "supported",
+      "url": "https://novembre.global/magazine/la-horde-x-ballet-national-de-marseille-seen-by-jerome-aaron-luginbuehl",
+      "recordIds": [
+        "424"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "The collective describes its research in Tbilisi and dancers drawing on Georgian dance videos to study turns."
+    },
+    {
+      "id": "hardx-artist-location",
+      "type": "artist-profile",
+      "language": "en",
+      "countries": [
+        "AZ"
+      ],
+      "status": "supported",
+      "url": "https://open.spotify.com/artist/6goAg9k3zJ2edlE7OtIkTn",
+      "recordIds": [
+        "425",
+        "426"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "The artist identifies Azerbaijan in the profile biography. The AGONY upload links directly to this profile."
+    },
+    {
+      "id": "hardx-dmitry-agony-jumpstyle",
+      "type": "artist-video",
+      "language": "en",
+      "countries": [
+        "AZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=BcrAjBa2cqo",
+      "recordIds": [
+        "425"
+      ],
+      "uploadDate": "2025-02-25",
+      "accessDate": "2026-11-30",
+      "notes": "The artist channel supplies the remix title and co-credit."
+    },
+    {
+      "id": "0to8-real-moonshine-funk-jumpstyle",
+      "type": "official-distribution",
+      "language": "en",
+      "countries": [
+        "AZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/real-moonshine-funk-jumpstyle-remix-ep/1821410212",
+      "recordIds": [
+        "426"
+      ],
+      "releaseDate": "2025-06-20",
+      "accessDate": "2026-11-30",
+      "notes": "The 0to8 catalogue supplies the release date, title and three credits."
+    },
+    {
+      "id": "athina-984-onassis-season-2026",
+      "type": "contemporary-public-broadcast-media",
+      "language": "el",
+      "countries": [
+        "GR"
+      ],
+      "status": "supported",
+      "url": "https://athina984.gr/2026/09/18/stegi-stin-quot-efiveia-quot-oidipodas-techniti-noimosyni-iliada-sto-gipedo-kai-oles-oi-ekplixeis-tis-sezon-2026-2027/",
+      "recordIds": [
+        "427"
+      ],
+      "publicationDate": "2026-09-18",
+      "accessDate": "2026-11-30",
+      "notes": "The 2026 publication covers the Athens season announcement and lists the two planned 2027 performances."
+    },
+    {
+      "id": "onassis-age-of-content-programme",
+      "type": "official-event-programme",
+      "language": "en",
+      "countries": [
+        "GR"
+      ],
+      "status": "verified",
+      "url": "https://www.onassis.org/whats-on/age-of-content-ballet-national-de-marseille-la-horde",
+      "recordIds": [
+        "427"
+      ],
+      "eventDate": "2027-01-23/2027-01-24",
+      "accessDate": "2026-11-30",
+      "notes": "The venue lists the January programme dates and describes Jumpstyle among the work’s influences."
+    },
+    {
+      "id": "record-moldova-00s-channel",
+      "type": "official-radio-channel",
+      "language": "ro",
+      "countries": [
+        "MD"
+      ],
+      "status": "verified",
+      "url": "https://radiorecord.md/posturi-radio/00s-record/",
+      "recordIds": [
+        "428"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "Radio RECORD Moldova identifies the 00’s web channel on its station site."
+    },
+    {
+      "id": "record-moldova-one-desire-2026",
+      "type": "airplay-log",
+      "language": "en",
+      "countries": [
+        "MD"
+      ],
+      "status": "supported",
+      "url": "https://onlineradiobox.com/md/record00s/playlist/?lang=en&useStationLocation=1",
+      "recordIds": [
+        "428"
+      ],
+      "eventDate": "2026-11-30",
+      "accessDate": "2026-11-30",
+      "notes": "The rolling playlist was retrieved at 21:48 UTC on November 30. At station time it recorded JAKARTA - One Desire (Mondotek rmx) at 11:53 EET. The working observation is transcribed in the Europe research log."
     }
   ]
 }

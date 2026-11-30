@@ -266,6 +266,8 @@ Add your Nation's information.
   - [More than 14,000 people attend Herfstpop in Rijswijk, where Patrick Jumpen opens the festival with a jump contest and Jeckyll & Hyde also perform, showing how deeply the Belgian-born trend had entered Dutch youth culture.](https://3voor12.vpro.nl/lokaal/den-haag/artikelen/overzicht/2007/september/verslag-herfstpop-2007.html)
 - **By October 11**:
   - [The earliest surviving hardjump.lt snapshot documents a Lithuanian Jumpstyle community portal with dedicated event, forum and gallery sections, establishing organized national infrastructure by this date.](https://web.archive.org/web/20071011092338/http://hardjump.lt/)
+- **October 30 (publication)**:
+  - [The Macedonian-language blog Razvigor publishes “Џампстајл – нов европски тренд” (Jumpstyle – a new European trend).](https://razvigormk.blogspot.com/2007/10/blog-post_30.html) The author writes from Skopje and links early online examples to introduce the dance. [Author profile.](https://www.blogger.com/profile/11279352337204009526) [Surviving video linked in the post, from the Netherlands.](https://www.youtube.com/watch?v=RWGdcrX3M1M) <!-- jun-event:421 -->
 - **November 6 (upload)**:
   - [The Patrick Jumpen account publishes an English-language Jumpstyle tutorial on Dailymotion.](https://www.dailymotion.com/video/x3eibv) [Lower East Side Records republishes the first part in December 2013 and identifies Patrick and Dion as the instructors.](https://www.youtube.com/watch?v=QNNUDS_hgUk) <!-- jun-event:411 -->
 - **November 8**:
@@ -380,6 +382,8 @@ Add your Nation's information.
   - [The sixth Berlin Jumpstyle meeting gathers roughly 200 young dancers from cities across Germany on March 28, combining a mass jump with a crew competition at the central station and Lustgarten.](https://taz.de/Die-wollen-nur-spielen/%21689502/) [Film of the sixth Berlin meeting.](https://www.youtube.com/watch?v=SsikuMUUsw0)
 - **March 7**:
   - [Jumpsession Bremen Vol. 6 takes place at the Bremer Dom, followed by the X-Flowsion Part IV afterparty; the official aftermovie was published on March 20.](https://www.youtube.com/watch?v=WDaI-8tSG60)
+- **March 13–14 (forum posts)**:
+  - [Members of Bosnia and Herzegovina’s BHTuning forum share and discuss the two-disc “Jumpstyle Maniacs” compilation in its “Vaša playlista” thread.](https://bhtuning.com/threads/vasa-playlista.17490/page-4#post-307298) [A reply names the release on March 14.](https://bhtuning.com/threads/vasa-playlista.17490/page-4#post-307453) [Compilation artwork and track listing.](https://www.senscritique.com/album/jumpstyle_maniacs_volume_01/15620407) <!-- jun-event:422 -->
 - **March 14–October 3**:
   - [Jumpstyle Switzerland's 2009 calendar lists numbered Swiss Jumpstyle and Hardstyle meetings in Zürich on March 14, Aarau on June 13 and Bern on October 3, tracing the series beyond its 2008 opening in Zürich.](https://www.jump-style.ch/jumpstyleswitzerland/Event/Index/2009) <!-- jun-event:293 -->
 - **April**:
@@ -619,6 +623,8 @@ Add your Nation's information.
   - [A Malaysian Jumpstyle Meeting by Lepax Boyzz Jumpen is preserved by a video published on December 17; because no separate event date is stated, the upload date is used.](https://youtu.be/FjW2o8VJDoU)
 - **During 2013**:
   - The [2025 community review](global-review.md) records HardSexionAddicted dissolving in France and a global clothing trend around Sosho pants and Nike Mercurial football boots; it also records Sosho's influence on the period's emphasis on clean technique.
+- **2012–13 school year (project)**:
+  - [Class A2 at the Second General Lyceum of Kaisariani, Greece, lists Jumpstyle among street-dance styles in its school project “Ας Κρατήσουν οι Χοροί”.](https://2lyk-kaisar.att.sch.gr/wp-content/uploads/2022/08/AsKratisounOiXoroi.pdf#page=6) The project’s cover dates it to the 2012–13 school year. <!-- jun-event:423 -->
 
 ---
 
@@ -739,6 +745,8 @@ Add your Nation's information.
 ---
 
 #### 2019 🇧🇷 🌎 : 
+- **By 2019 (field research)**:
+  - [The Taipei Performing Arts Center documents (LA)HORDE’s visit to Georgia, where the collective met local Jumpstyle dancers while researching the work that became “Marry Me in Bassiani” in 2019.](https://tpac.org.taipei/en/posts/498) [In an interview, the collective recalls that Jumpstyle dancers studied turns from Georgian traditional dance videos and describes working in Tbilisi.](https://novembre.global/magazine/la-horde-x-ballet-national-de-marseille-seen-by-jerome-aaron-luginbuehl) <!-- jun-event:424 -->
 - **January**:
   - Another meeting will take place in December at Ibirapuera with the presence of old-school jumpers from all over the country who have not appeared for years, such as Kaykee and Rafa3l.
 - **January 16 (upload)**:
@@ -887,12 +895,16 @@ Add your Nation's information.
   - [Theatro Municipal de São Paulo programs the Balé da Cidade production Réquiem SP for six March performances. The programme identifies Jumpstyle, ballet and urban dances in Alejandro Ahmed's choreography.](https://theatromunicipal.org.br/eventos/danca-requiem-sp/) <!-- jun-event:377 -->
 - **March 21 (release)**:
   - [Toronto artist Melleefresh releases dj genderfluid's Nasty Boys remix. The Bandcamp release describes it as hard dance and includes Jumpstyle among the release tags.](https://melleefresh.bandcamp.com/album/nasty-boys) <!-- jun-event:378 -->
+- **February 25 (upload)**:
+  - [HARDX publishes “AGONY (Jumpstyle Remix)” with dmitry.rx on his artist channel.](https://www.youtube.com/watch?v=BcrAjBa2cqo) [The upload links to the artist profile, where HARDX identifies himself as a producer from Azerbaijan.](https://open.spotify.com/artist/6goAg9k3zJ2edlE7OtIkTn) <!-- jun-event:425 -->
 - **April 4 (programme)**:
   - [Fabrica in Bucharest bills Weust for a Jumpstyle set at Kronozone: Back 2 Da Oldskool, an EnKore night with other hard dance genres on the same programme.](https://fabrica-club.ro/eveniment/kronozone-back-2-da-oldskool-enkore/) <!-- jun-event:403 -->
 - **April 19 (programme)**:
   - [The Muakk promoter bills New York Jumpstyle DJ Jessxo at Video Club in Bogotá alongside Freebot of Monterrey and other artists.](https://ra.co/events/2138748) <!-- jun-event:379 -->
 - **May 29 (upload)**:
   - [Honterz publishes a HardJump performance titled Jumpstyle 2025 / HardJump Venezuela. The uploader identifies Venezuela in the title.](https://www.youtube.com/watch?v=gVZUr3LpQEQ) <!-- jun-event:380 -->
+- **June 20 (release)**:
+  - [0to8 releases “REAL MOONSHINE FUNK (Jumpstyle remix)”, credited to DJ ROBE, TRXSHBXY and Azerbaijani producer HARDX.](https://music.apple.com/us/album/real-moonshine-funk-jumpstyle-remix-ep/1821410212) [The distributor publishes one of the EP’s slowed versions on YouTube.](https://www.youtube.com/watch?v=psJbm1QoWRE) <!-- jun-event:426 -->
 - **July 27**:
   - [The Balé da Cidade de São Paulo presents Réquiem SP at the 42nd Joinville Dance Festival's gala. The company's programme and Ballet de Monterrey's account both identify Jumpstyle in the choreography.](https://theatromunicipal.org.br/eventos/danca-festival-de-danca-de-joinville-noite-de-gala/) [Festival participant's report.](https://balletdemonterrey.com/ballet-de-monterrey-en-el-festival-de-danza-de-joinville-2025/) <!-- jun-event:381 -->
 - **September 6 (programme)**:
@@ -945,6 +957,8 @@ Add your Nation's information.
   - [TOPJUMPERZ publishes an official compilation of ten July 2026 league solos, preserving participants' performances as a separate record from the competition bracket.](https://topjumperz.com/videos/) <!-- jun-event:289 -->
 - **August 13**:
   - [Glitch Festival bills Fenrick and DJ IP and lists Gianpula Village for the main programme in Malta.](https://www.glitchfestival.com/lineup/budg-2/) [SECTION.’s recording of their August 13 back-to-back set](https://www.youtube.com/watch?v=QI05DibIZ1E&t=720s) [contains Polska Jumpstyle identified at 12:00 in the published tracklist.](https://www.mixmachina.com/set/fenrick-b2b-dj-ip-section-x-glitch-festival-2026-QI05DibIZ1E/) The recording was published on November 5. <!-- jun-event:408 -->
+- **September 18 (season announcement)**:
+  - [Athens 9.84 reports that Onassis Stegi has announced two Athens performances of “Age of Content” by (LA)HORDE and the Ballet National de Marseille for January 23–24, 2027.](https://athina984.gr/2026/09/18/stegi-stin-quot-efiveia-quot-oidipodas-techniti-noimosyni-iliada-sto-gipedo-kai-oles-oi-ekplixeis-tis-sezon-2026-2027/) [The venue’s programme names Jumpstyle among the choreographic references.](https://www.onassis.org/whats-on/age-of-content-ballet-national-de-marseille-la-horde) [Production trailer.](https://www.youtube.com/watch?v=iMSEiQQIqo4) <!-- jun-event:427 -->
 - **September 30 (upload)**:
   - [Piwie publishes footage of the 2026 Jumpstyle Chile meet at Baquedano. The description mentions both Chilean and international jumpers.](https://www.youtube.com/watch?v=gP6i6Yf3nBo) <!-- jun-event:387 -->
 - **October 30**:
@@ -961,5 +975,7 @@ Add your Nation's information.
   - [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- jun-event:292 -->
 - **November 18**:
   - [United Jump Front releases San Diego producer JANKYSLAPPY's debut EP `Para Los Lokos`, with a remix by Arizona producer BREHCAT. The New York and New Jersey collective identifies itself with Jumpstyle, Hardstyle and Hard House. The EP documents the Newstyle and Newscore side of that scene.](https://unitedjumpfront.bandcamp.com/album/para-los-lokos) <!-- jun-event:298 -->
+- **November 30 (broadcast)**:
+  - [The track log for Radio RECORD Moldova’s 00’s channel records Jakarta’s “One Desire” (Mondotek remix) at 11:53 Chișinău time.](https://onlineradiobox.com/md/record00s/playlist/?lang=en&useStationLocation=1) [Radio RECORD’s page for the 00’s channel.](https://radiorecord.md/posturi-radio/00s-record/) [Label-supplied audio of the Mondotek radio edit.](https://www.youtube.com/watch?v=gmCsfukpwbA) <!-- jun-event:428 -->
 
 ---

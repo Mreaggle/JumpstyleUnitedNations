@@ -29,7 +29,7 @@ Searches used local spellings and city names alongside `Jumpstyle`, `Jump`, `Har
 
 The Global Timeline increased from 394 to 409 detailed entries. The country assignment for record 069 is an additional change to an existing record.
 
-## Remaining research queue
+## Queue at the end of the first pass
 
 - **European countries (13)** — Albania, Andorra, Bosnia and Herzegovina, Cyprus, Greece, Kosovo, Liechtenstein, Moldova, Monaco, Montenegro, North Macedonia, San Marino and Vatican City.
 - **Territories (7)** — Åland Islands, Faroe Islands, Gibraltar, Guernsey, Isle of Man, Jersey, and Svalbard and Jan Mayen.
@@ -41,3 +41,58 @@ The Global Timeline increased from 394 to 409 detailed entries. The country assi
 - Moldova. A Bendery profile lists Jumpstyle among a user's musical interests. A dated mix, release or programme could establish a specific record. [Music profile](https://promodj.com/busbox/about)
 - Montenegro. JUN lists SheVa as based in Montenegro. His 2011 tutorial description dates the filming to 2010 and identifies the Russian community site as its publisher. Local activity in Montenegro still needs a source. [Volunteer listing](../Volunteers.md#montenegro) · [Tutorial](https://www.youtube.com/watch?v=qS9-_yTgQQA)
 - Georgia. The programmes for *Marry Me in Bassiani* describe Georgian dancers and club culture. A programme or footage specifically documenting Jumpstyle could connect this line of inquiry to the archive. [Production programme](https://maisondeladanse.com/programmation/saison2019-2020/marry-me-bassiani)
+
+## Follow-up on the remaining 24 entries
+
+This pass checked all 13 countries, seven territories and four supplementary entries left in the queue. Queries combined historical and current place names with terms such as `џампстајл`, `джампстайл`, `χορός`, `танец`, `ples` and `vallëzim`. Sources included local blogs, school archives, forums, radio logs, artist profiles, event programmes and label catalogues. The counts include specific publications and broadcasts alongside performances and releases.
+
+### Checklist
+
+- [x] Reconcile the 24 entries with the Global Timeline and country assignments.
+- [x] Search the remaining countries and follow dated leads.
+- [x] Review the territories and supplementary entries.
+- [x] Check dates, local attribution and available media.
+- [x] Add supported records and regenerate the country timelines.
+- [ ] Find public evidence for the entries still listed below.
+
+| Scope | With records before | With records after | In queue |
+| --- | ---: | ---: | ---: |
+| European countries, including Cyprus and Kosovo | 33 / 46 | 37 / 46 | 9 |
+| Territories | 0 / 7 | 0 / 7 | 7 |
+| Supplementary entries | 1 / 5 | 3 / 5 | 2 |
+
+### First records
+
+| Entry | New records | Evidence |
+| --- | ---: | --- |
+| Bosnia and Herzegovina | 1 | BHTuning members list and discuss the *Jumpstyle Maniacs* compilation in March 2009. GoGoX’s Mixcloud profile identifies Tuzla, while a dated original Jumpstyle mix from the profile remains a lead. [Forum posts](https://bhtuning.com/threads/vasa-playlista.17490/page-4#post-307298) · [Record 422](https://jumpstyle.com.br/JUN/#jun-record-422) |
+| Greece | 2 | A Kaisariani class project includes Jumpstyle in its 2012–13 street-dance survey. The September 2026 Onassis Stegi season announcement adds a separate programme record for two Athens performances scheduled in January 2027. The music played at Teletech Athens remains open. [School project](https://2lyk-kaisar.att.sch.gr/wp-content/uploads/2022/08/AsKratisounOiXoroi.pdf#page=6) · [Onassis programme](https://www.onassis.org/whats-on/age-of-content-ballet-national-de-marseille-la-horde) · [Records 423](https://jumpstyle.com.br/JUN/#jun-record-423), [427](https://jumpstyle.com.br/JUN/#jun-record-427) |
+| Moldova | 1 | Radio RECORD Moldova’s 00’s channel track log lists Jakarta’s “One Desire” (Mondotek remix) on November 30, 2026. [Station channel](https://radiorecord.md/posturi-radio/00s-record/) · [Record 428](https://jumpstyle.com.br/JUN/#jun-record-428) |
+| North Macedonia | 1 | Razvigor publishes an introduction to Jumpstyle in Macedonian in October 2007. Its author profile places the writer in Skopje. The linked dance footage illustrates examples abroad. [Original post](https://razvigormk.blogspot.com/2007/10/blog-post_30.html) · [Record 421](https://jumpstyle.com.br/JUN/#jun-record-421) |
+| Azerbaijan | 2 | HARDX identifies Azerbaijan on the artist profile linked from “AGONY (Jumpstyle Remix)”. The 0to8 catalogue separately credits him on the June 2025 “REAL MOONSHINE FUNK (Jumpstyle remix)” EP. Dianasty’s releases remain a lead for firmer geographic attribution. [Artist profile](https://open.spotify.com/artist/6goAg9k3zJ2edlE7OtIkTn) · [Records 425](https://jumpstyle.com.br/JUN/#jun-record-425), [426](https://jumpstyle.com.br/JUN/#jun-record-426) |
+| Georgia | 1 | The Taipei Performing Arts Center describes (LA)HORDE meeting local Jumpstyle dancers before the 2019 work *Marry Me in Bassiani*. The collective’s interview places its research in Tbilisi and describes why Jumpstyle dancers studied turns in Georgian dance videos. The date of the meetings and participants’ names remain open. [Institutional account](https://tpac.org.taipei/en/posts/498) · [Record 424](https://jumpstyle.com.br/JUN/#jun-record-424) |
+
+The rolling Moldova playlist was retrieved on 2026-11-30 at 21:48 UTC. With station time enabled, the relevant row read `11:53 | JAKARTA - One Desire (Mondotek rmx)`. The station time shown on retrieval was 23:48 EET. [Track log](https://onlineradiobox.com/md/record00s/playlist/?lang=en&useStationLocation=1) · [Track listing](https://onlineradiobox.com/track/53330305/)
+
+### Entries still awaiting evidence
+
+| Entry | Search focus and result |
+| --- | --- |
+| Albania | Albanian and English searches for dance and club sources in Tirana and for local releases. Identifiable results concerned unrelated social tags and genre lists. |
+| Andorra | Checked Pas de la Casa club programmes and Ambit recordings. The lead that identifies a live Ambit recording describes UK Hardcore and Freeform. [FAKDEM programme](https://ra.co/events/2330331) · [Ambit search results](https://www.makinamania.net/descargas-busca%3Ddance-pag%3D13) |
+| Cyprus | Checked Ayia Napa, Nicosia and Limassol using Greek and English terms. A contemporary forum mentions hearing an unidentified track in Ayia Napa. The reference to a candidate Jumpstyle track appears in a different post. [Forum thread](https://www.flashback.org/p18366964) |
+| Kosovo | Prishtina and Prizren searches for dance, club nights and music yielded general genre lists and unrelated uses of the name. |
+| Liechtenstein | Checked dance and workshop listings for Vaduz and Schaan, then searches in newer music platforms and the local press archives. [Tanzclub Liechtenstein](https://www.tcl.li/street-dance) |
+| Monaco | Checked Monte-Carlo nightlife and municipal programmes across the commercial era and recent revival. Search results combined unrelated uses of “Scooter” with programmes that gave no Jumpstyle billing. |
+| Montenegro | Searched for local footage, releases and club sets in Budva, Podgorica and Nikšić. SheVa’s existing volunteer listing documents his current base. His older tutorial identifies the Russian publisher. [Volunteer listing](../Volunteers.md#montenegro) |
+| San Marino | Checked Italian-language dance, venue and releases searches, including variants for a Sammarinese artist. Results led back to Italy and general genre databases. |
+| Vatican City | Checked dance and media sources in Italian and English. Results concerned performances in Rome or unrelated tags. |
+| Åland Islands | Checked Mariehamn, Ahvenanmaa and Swedish-language newspaper and radio results. |
+| Faroe Islands | Checked Faroese and Danish dance and club terms, Tórshavn and local catalogue searches. The newspaper and arts-funding results use “Jumpstyle” for material elsewhere. |
+| Gibraltar | Checked local press, dance programmes, DJ sets and regional club records. The Costa del Sol compilation title supplies a lead for Spain. |
+| Guernsey | Searched local press, DJ platforms and dance programmes using Guernsey and St Peter Port. |
+| Isle of Man | Checked Manx radio, local press, Douglas and artist-tour sources. Album title mentions appeared in general fan coverage. |
+| Jersey | Checked St Helier venues, BBC and local programmes. A Jersey-based act found through the catalogues is described as progressive trance. |
+| Svalbard and Jan Mayen | Checked Svalbard, Spitsbergen, Longyearbyen and Jan Mayen alongside festival, release and performance terms. |
+| Armenia | Checked Yerevan and Armenian and Russian terms for dance, programmes and producer credits. |
+| Kazakhstan | Checked Kazakh and Russian place names, dance directories, old uploads and music profiles. A request for lessons in Almaty supplies a lead. A dated lesson, recording or release with attributable local context would establish a record. |
