@@ -3167,6 +3167,80 @@
       "eventDate": "2026-08-13",
       "accessDate": "2026-11-30",
       "notes": "The tracklist identifies Polska Jumpstyle at about 12:00. The stage publisher’s original video locates the performance in Malta."
+    },
+    {
+      "id": "europe-lu-station",
+      "type": "official-broadcaster",
+      "language": "en",
+      "countries": [
+        "LU"
+      ],
+      "status": "supported",
+      "url": "https://generation.dance/en/a-propos-de-generaiton-dance/",
+      "recordIds": [
+        "409"
+      ],
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-lu-freefall-broadcast",
+      "type": "official-broadcast-log",
+      "language": "en",
+      "countries": [
+        "LU"
+      ],
+      "status": "supported",
+      "url": "https://generation.dance/en/tracks/jeckyll-and-hyde-freefall-radio-edit-2007/",
+      "recordIds": [
+        "409"
+      ],
+      "accessDate": "2026-11-30",
+      "eventDate": "2026-10-31"
+    },
+    {
+      "id": "europe-lu-scooter-broadcast",
+      "type": "official-broadcast-log",
+      "language": "en",
+      "countries": [
+        "LU"
+      ],
+      "status": "supported",
+      "url": "https://generation.dance/en/tracks/scooter-jumping-all-over-the-world-2007/",
+      "recordIds": [
+        "409"
+      ],
+      "accessDate": "2026-11-30",
+      "eventDate": "2026-11-24"
+    },
+    {
+      "id": "europe-lu-freefall-video",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "LU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=tfIZKRdXKks",
+      "recordIds": [
+        "409"
+      ],
+      "accessDate": "2026-11-30",
+      "uploadDate": "2009-03-10"
+    },
+    {
+      "id": "europe-lu-scooter-video",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "LU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ZrPaEUjtYvQ",
+      "recordIds": [
+        "409"
+      ],
+      "accessDate": "2026-11-30",
+      "uploadDate": "2009-02-19"
     }
   ]
 }

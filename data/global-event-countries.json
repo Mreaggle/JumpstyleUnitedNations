@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "JumpstyleTimeline/Global/global-timeline.md",
-  "sourceSha256": "5a4c2ec891f9c25de764690ab10692204e8713ce1a799dd0d96546145bf465c6",
-  "expectedEventCount": 408,
+  "sourceSha256": "ba97604c2fc757e2ced18c7d2629512cb9e6c258c7a2f2ff112f09c7d01f851b",
+  "expectedEventCount": 409,
   "introCountries": [
     "BE",
     "NL"
@@ -1304,6 +1304,9 @@
     ],
     "408": [
       "MT"
+    ],
+    "409": [
+      "LU"
     ]
   }
 }

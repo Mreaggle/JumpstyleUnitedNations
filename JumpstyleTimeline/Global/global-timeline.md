@@ -931,6 +931,8 @@ Add your Nation's information.
   - [B2S brings Pussy Lounge back to Rotterdam Ahoy for its 25th anniversary. The announced line-up includes Pat B, Dr. Rude and Ruthless; the production partner's recap confirms the Rotterdam date. The event covered multiple harder styles.](https://www.b2s.nl/en/news/the-line-up-for-pussy-lounge-2026-is-complete) [Production recap.](https://www.backbone-international.com/portfolio/pussy-lounge-2026/) <!-- jun-event:291 -->
 - **October 31 (programme)**:
   - [Caribbean Alternatives lists Jumpstyle among the advertised styles for its Myths & Legends Hallo-Rave in Trinidad and Tobago. The ticket page gives October 31 as the scheduled date.](https://trinbagoevents.com/event/myths-and-legends-hallo-rave-halloween-party/) <!-- jun-event:388 -->
+- **October 31 and November 24 (broadcasts)**:
+  - [Luxembourg-based webradio Generation Dance](https://generation.dance/en/a-propos-de-generaiton-dance/) logs an October 31 broadcast of [Jeckyll & Hyde’s Freefall (Radio Edit)](https://generation.dance/en/tracks/jeckyll-and-hyde-freefall-radio-edit-2007/) and a November 24 broadcast of [Scooter’s Jumping All Over the World](https://generation.dance/en/tracks/scooter-jumping-all-over-the-world-2007/). [Freefall music video.](https://www.youtube.com/watch?v=tfIZKRdXKks) [Scooter music video.](https://www.youtube.com/watch?v=ZrPaEUjtYvQ) <!-- jun-event:409 -->
 - **November 7 (programme)**:
   - [The promoter lists Jumpstyle among the advertised styles for DJ WÜRM's November 7 date at Doop in Shanghai.](https://ra.co/events/2577977) <!-- jun-event:331 -->
 - **November 8–18 (judging window)**:
