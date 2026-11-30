@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Malta._
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **August 13**: [Glitch Festival bills Fenrick and DJ IP and lists Gianpula Village for the main programme in Malta.](https://www.glitchfestival.com/lineup/budg-2/) [SECTION.’s recording of their August 13 back-to-back set](https://www.youtube.com/watch?v=QI05DibIZ1E&t=720s) [contains Polska Jumpstyle identified at 12:00 in the published tracklist.](https://www.mixmachina.com/set/fenrick-b2b-dj-ip-section-x-glitch-festival-2026-QI05DibIZ1E/) The recording was published on November 5. <!-- global-event:408 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

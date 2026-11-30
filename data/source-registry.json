@@ -2817,6 +2817,356 @@
       ],
       "uploadDate": "2024-09-02",
       "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-fi-freefall-chart",
+      "type": "national-chart-archive",
+      "language": "en",
+      "countries": [
+        "FI"
+      ],
+      "status": "supported",
+      "url": "https://acharts.co/finland_singles_top_20/2007/30",
+      "recordIds": [
+        "069"
+      ],
+      "publicationDate": "2007-07-25",
+      "accessDate": "2026-11-30",
+      "notes": "The Finnish Top 20 lists Freefall as a new entry at number nine in this issue. The existing Global Timeline entry gains its Finnish country assignment."
+    },
+    {
+      "id": "europe-fi-pitch-up-chart",
+      "type": "national-chart-archive",
+      "language": "en",
+      "countries": [
+        "FI"
+      ],
+      "status": "supported",
+      "url": "https://finnishcharts.com/song/coone-ghost/pitch-up-297229",
+      "recordIds": [
+        "395"
+      ],
+      "publicationDate": "2007-06-15",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-fi-pitch-up-video",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "FI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vthdwkqFCQs",
+      "recordIds": [
+        "395"
+      ],
+      "uploadDate": "2008-05-23",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-is-hugi-dancers",
+      "type": "contemporary-public-forum",
+      "language": "is",
+      "countries": [
+        "IS"
+      ],
+      "status": "supported",
+      "url": "https://www.hugi.is/dans/korkar/684980/allir-sem-dansa-jumpstyleshuffletecktonikelectronicog-adra-tekkno-dansa/",
+      "recordIds": [
+        "396"
+      ],
+      "publicationDate": "2009-12-26",
+      "accessDate": "2026-11-30",
+      "notes": "Publication date is recorded in the original HTML. The post documents a call to gather."
+    },
+    {
+      "id": "europe-dk-jumpingmathii",
+      "type": "original-community-video",
+      "language": "da",
+      "countries": [
+        "DK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Z7sXGQlc0qk",
+      "recordIds": [
+        "397"
+      ],
+      "uploadDate": "2010-08-18",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-dk-scarr",
+      "type": "original-participant-video",
+      "language": "en",
+      "countries": [
+        "DK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=oL8bBkA9Vxk",
+      "recordIds": [
+        "398"
+      ],
+      "uploadDate": "2010-10-09",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-si-celje-research",
+      "type": "municipal-research-publication",
+      "language": "sl",
+      "countries": [
+        "SI"
+      ],
+      "status": "supported",
+      "url": "https://www.knjiznica-celje.si/raziskovalne/4201104267.pdf#page=17",
+      "recordIds": [
+        "399"
+      ],
+      "publicationDate": "2011",
+      "accessDate": "2026-11-30",
+      "notes": "Section 2.2.5 and figures 16–17 document the authors’ treatment of Jumpstyle and locally credited demonstration photographs."
+    },
+    {
+      "id": "europe-dk-broke-coverage",
+      "type": "contemporary-press",
+      "language": "en",
+      "countries": [
+        "DK"
+      ],
+      "status": "supported",
+      "url": "https://www.thelineofbestfit.com/videos/music-video/watch-broke-feat-mo-let-the-youth-go-mad-119280",
+      "recordIds": [
+        "400"
+      ],
+      "publicationDate": "2013-02-26",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-dk-broke-video",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "DK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=-3LwAU27o4g",
+      "recordIds": [
+        "400"
+      ],
+      "uploadDate": "2013-02-27",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-ro-corporealities-festival",
+      "type": "official-festival-programme",
+      "language": "ro",
+      "countries": [
+        "RO"
+      ],
+      "status": "verified",
+      "url": "https://www.bidff.ro/emotional-bodies-ro",
+      "recordIds": [
+        "401"
+      ],
+      "eventDate": "2019-09-07",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-ro-corporealities-venue",
+      "type": "official-venue-programme",
+      "language": "ro",
+      "countries": [
+        "RO"
+      ],
+      "status": "verified",
+      "url": "https://cndb.ro/events/bucharest-international-dance-film-festival-5-4/",
+      "recordIds": [
+        "401"
+      ],
+      "eventDate": "2019-09-07",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-ro-novacieries-teaser",
+      "type": "official-company-video",
+      "language": "fr",
+      "countries": [
+        "RO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cCDbHFHGUMI",
+      "recordIds": [
+        "401"
+      ],
+      "uploadDate": "2015-10-01",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-ro-enkore-halloween",
+      "type": "official-venue-programme",
+      "language": "en",
+      "countries": [
+        "RO"
+      ],
+      "status": "verified",
+      "url": "https://fabrica-club.ro/eveniment/enkore-gabber-halloween/",
+      "recordIds": [
+        "402"
+      ],
+      "eventDate": "2023-10-27",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-ro-enkore-kronozone",
+      "type": "official-venue-programme",
+      "language": "en",
+      "countries": [
+        "RO"
+      ],
+      "status": "verified",
+      "url": "https://fabrica-club.ro/eveniment/kronozone-back-2-da-oldskool-enkore/",
+      "recordIds": [
+        "403"
+      ],
+      "eventDate": "2025-04-04",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-lv-ev-wjl",
+      "type": "original-competition-video",
+      "language": "en",
+      "countries": [
+        "LV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=v6SJkzxRa8s",
+      "recordIds": [
+        "404"
+      ],
+      "uploadDate": "2025-12-21",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-is-natte-visstick-haifoss",
+      "type": "official-artist-video",
+      "language": "en",
+      "countries": [
+        "IS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ActgFfFkSbM",
+      "recordIds": [
+        "405"
+      ],
+      "uploadDate": "2026-03-28",
+      "accessDate": "2026-11-30",
+      "notes": "The artist lists Háifoss and Iceland and gives the track timestamp as 35:59."
+    },
+    {
+      "id": "europe-tr-natte-visstick-pashex",
+      "type": "promoter-event-listing",
+      "language": "en",
+      "countries": [
+        "TR"
+      ],
+      "status": "supported",
+      "url": "https://ra.co/events/2451910",
+      "recordIds": [
+        "406"
+      ],
+      "eventDate": "2026-05-28",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-tr-natte-visstick-footage",
+      "type": "public-event-video",
+      "language": "en",
+      "countries": [
+        "TR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Ua4-Jlcvxnw",
+      "recordIds": [
+        "406"
+      ],
+      "uploadDate": "2026-06-06",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-hr-dropzone-programme",
+      "type": "official-festival-programme",
+      "language": "en",
+      "countries": [
+        "HR"
+      ],
+      "status": "verified",
+      "url": "https://preprod.dropzonefest.com/lineup/",
+      "recordIds": [
+        "407"
+      ],
+      "eventDate": "2026-07-06",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-hr-dropzone-mish-video",
+      "type": "official-label-video",
+      "language": "en",
+      "countries": [
+        "HR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=a-YLemmTB68",
+      "recordIds": [
+        "407"
+      ],
+      "uploadDate": "2026-10-06",
+      "accessDate": "2026-11-30",
+      "notes": "The label tracklist places Polska Jumpstyle at 37:46."
+    },
+    {
+      "id": "europe-mt-glitch-lineup",
+      "type": "official-festival-programme",
+      "language": "en",
+      "countries": [
+        "MT"
+      ],
+      "status": "supported",
+      "url": "https://www.glitchfestival.com/lineup/budg-2/",
+      "recordIds": [
+        "408"
+      ],
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-mt-glitch-set",
+      "type": "official-stage-video",
+      "language": "en",
+      "countries": [
+        "MT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QI05DibIZ1E",
+      "recordIds": [
+        "408"
+      ],
+      "uploadDate": "2026-11-05",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "europe-mt-glitch-tracklist",
+      "type": "public-dj-tracklist",
+      "language": "en",
+      "countries": [
+        "MT"
+      ],
+      "status": "supported",
+      "url": "https://www.mixmachina.com/set/fenrick-b2b-dj-ip-section-x-glitch-festival-2026-QI05DibIZ1E/",
+      "recordIds": [
+        "408"
+      ],
+      "eventDate": "2026-08-13",
+      "accessDate": "2026-11-30",
+      "notes": "The tracklist identifies Polska Jumpstyle at about 12:00. The stage publisher’s original video locates the performance in Malta."
     }
   ]
 }

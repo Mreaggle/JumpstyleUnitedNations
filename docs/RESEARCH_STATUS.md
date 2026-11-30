@@ -4,10 +4,21 @@ Last reviewed: 2026-11-30
 
 ## Continental research checklist
 
-- [x] Europe. Initial screening and focused research on the Polish and Russian archives are documented below. Unresolved countries and results remain in the research logs.
+- [x] Europe, initial screening and focused research on the Polish and Russian archives. See Round 1 and Round 2 below.
+- [x] Europe, follow-up on the country gaps. The [Europe research log](EUROPE_RESEARCH.md) lists 14 new records and one updated country assignment.
+- [ ] Europe, a record in each country. The European scope now has 32 of 46 entries documented. The log lists the 14 remaining countries, seven territories and four supplementary entries awaiting evidence.
 - [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
+
+## European country coverage
+
+The [Europe research log](EUROPE_RESEARCH.md) documents the follow-up on the
+22 remaining countries, seven territories and five supplementary entries.
+Records 395–408 bring the Global Timeline to 408. Finland also gains the
+country assignment of the existing Freefall record, 069. The new records
+include local dance footage, a competition entry, school research, a film
+programme, club listings and published DJ sets.
 
 ## JumpstylePolska finals documented from issue #9
 

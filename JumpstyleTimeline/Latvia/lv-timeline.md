@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Latvia._
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2025
+
+- **December 21 (upload)**: [Latvian jumper EV posts his World Jumpstyle League 2025 Division 2 final submission against Gvazde.](https://www.youtube.com/watch?v=v6SJkzxRa8s) The video identifies the pairing and round. [EV is listed under Latvia in the JUN contributor archive.](https://github.com/Mreaggle/JumpstyleUnitedNations/blob/main/Volunteers.md#latvia) <!-- global-event:404 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

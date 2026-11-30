@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Croatia._
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **July 6**: [Dropzone’s programme lists the Dirty Workz 20 Years Tour at Papaya on Zrće Beach, Croatia.](https://preprod.dropzonefest.com/lineup/) [In the label’s recording of the set, MISH plays a remix of Polska Jumpstyle at 37:46.](https://www.youtube.com/watch?v=a-YLemmTB68&t=2266s) The label published the recording on October 6. <!-- global-event:407 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

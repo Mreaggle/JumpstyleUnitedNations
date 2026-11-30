@@ -1244,7 +1244,7 @@
 #### 2007
 
 - **March**: [One of the most famous Duo Jump's videos, is released to promote belgian-jumpstyle.com. It is already possible to see hardjump moves being performed.](https://youtu.be/IUbh_FCo8QU?si=Fs3egYB4yKgmQ5Rb) <!-- global-event:068 -->
-- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) <!-- global-event:069 -->
+- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) [Finnish chart entry, July 2007.](https://acharts.co/finland_singles_top_20/2007/30) <!-- global-event:069 -->
 - **June**: [The two-disc "Belgian Jumpstyle Top 100" compilation is released on June 11, preserving a broad commercial canon that includes Coone, Mark With A K, Jeckyll & Hyde, Binum and many other Belgian-scene artists.](https://www.ultratop.be/nl/compilation/11a12/Belgian-Jumpstyle-Top-100) <!-- global-event:076 -->
 - **June**: [Dutch technology press describes teenagers filling YouTube with Jumpstyle videos and traces the craze spreading from Flanders and the southern Netherlands since 2005.](https://www.emerce.nl/nieuws/jumpende-pubers-vullen-youtube) <!-- global-event:077 -->
 - **November 8**: [Coone releases `The Return (Remixes)` on vinyl in Belgium; the worldwide digital edition follows on November 26.](https://musicbrainz.org/artist/8ec5439a-ff50-4b0f-9e75-fc3e517e75ff/releases) <!-- global-event:085 -->

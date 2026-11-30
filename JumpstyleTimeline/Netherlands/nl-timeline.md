@@ -1230,7 +1230,7 @@
 
 #### 2007
 
-- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) <!-- global-event:069 -->
+- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) [Finnish chart entry, July 2007.](https://acharts.co/finland_singles_top_20/2007/30) <!-- global-event:069 -->
 - **March**: [On March 31, VPRO's 3voor12 devotes a radio hour to Jumpstyle and reports that Dutch teenagers Jesse and Rick had begun learning from shared videos in October 2006; roughly ten clips had already accumulated about 600,000 views.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html) <!-- global-event:070 -->
 - **March 14 (broadcast)**: [Dutch current-affairs programme EenVandaag covers Jumpstyle, an early example of national television documenting the jumpen craze as it was unfolding.](https://eenvandaag.avrotros.nl/artikelen/jump-31815) <!-- global-event:277 -->
 - **April**: [On April 25, VPRO reports that clubs in Amsterdam, Rotterdam and The Hague were considering restrictions on Jumpstyle because crowded-floor collisions had become common, evidence of the dance's rapid mainstream saturation.](https://3voor12.vpro.nl/artikelen/jump-adepten-snappen-niks-van-jumpstyle-verbod) <!-- global-event:072 -->

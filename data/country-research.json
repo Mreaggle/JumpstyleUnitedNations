@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-11-30",
   "statuses": [
     "research-in-progress",
     "research-needed",
@@ -396,7 +396,7 @@
       "code": "HR",
       "name": "Croatia",
       "timeline": "JumpstyleTimeline/Croatia/hr-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -431,7 +431,7 @@
       "code": "DK",
       "name": "Denmark",
       "timeline": "JumpstyleTimeline/Denmark/dk-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -536,7 +536,7 @@
       "code": "FI",
       "name": "Finland",
       "timeline": "JumpstyleTimeline/Finland/fi-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -725,7 +725,7 @@
       "code": "IS",
       "name": "Iceland",
       "timeline": "JumpstyleTimeline/Iceland/is-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -879,7 +879,7 @@
       "code": "LV",
       "name": "Latvia",
       "timeline": "JumpstyleTimeline/Latvia/lv-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -977,7 +977,7 @@
       "code": "MT",
       "name": "Malta",
       "timeline": "JumpstyleTimeline/Malta/mt-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1292,7 +1292,7 @@
       "code": "RO",
       "name": "Romania",
       "timeline": "JumpstyleTimeline/Romania/ro-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1439,7 +1439,7 @@
       "code": "SI",
       "name": "Slovenia",
       "timeline": "JumpstyleTimeline/Slovenia/si-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1607,7 +1607,7 @@
       "code": "TR",
       "name": "Türkiye",
       "timeline": "JumpstyleTimeline/Türkiye/tr-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {

@@ -13,7 +13,7 @@
 
 #### 2007
 
-- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) <!-- global-event:069 -->
+- **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) [Finnish chart entry, July 2007.](https://acharts.co/finland_singles_top_20/2007/30) <!-- global-event:069 -->
 - **April**: The Germans create meetings focused on the massive MultiJump, the first meeting takes place in Berlin and around this time the dance officially migrates to digital via YouTube, becoming famous globally. <!-- global-event:071 -->
 - **November 30**: [Scooter releases the album `Jumping All Over the World`, pairing Jumpstyle-oriented music with choreography and giving the style a major international pop vehicle.](https://music.apple.com/us/album/jumping-all-over-the-world/1692324761) <!-- global-event:086 -->
 - **December 8**: [Footage titled “1. Jumpstyle Meeting in Berlin” gives December 8 as the date of the gathering and was uploaded December 9. The numbering is the uploader's title; the clip establishes a dated Berlin meeting.](https://www.youtube.com/watch?v=U7S8venJ6B0) <!-- global-event:279 -->

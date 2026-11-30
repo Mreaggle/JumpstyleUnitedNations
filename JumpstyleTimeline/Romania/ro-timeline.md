@@ -11,6 +11,22 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Romania._
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2019
+
+- **September 7 (screening programme)**: [The Bucharest International Dance Film Festival lists (LA)HORDE’s Novaciéries in the Corporealities programme and describes its use of Jumpstyle.](https://www.bidff.ro/emotional-bodies-ro) [The National Centre for Dance in Bucharest dates the screening to September 7.](https://cndb.ro/events/bucharest-international-dance-film-festival-5-4/) [The company’s 2015 teaser.](https://www.youtube.com/watch?v=cCDbHFHGUMI) <!-- global-event:401 -->
+
+### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2023
+
+- **October 27 (programme)**: [Fabrica in Bucharest lists Jumpstyle and early Hardstyle for the warm-up at EnKore: Gabber Halloween, alongside a programme of Hardcore and Frenchcore.](https://fabrica-club.ro/eveniment/enkore-gabber-halloween/) <!-- global-event:402 -->
+
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2025
+
+- **April 4 (programme)**: [Fabrica in Bucharest bills Weust for a Jumpstyle set at Kronozone: Back 2 Da Oldskool, an EnKore night with other hard dance genres on the same programme.](https://fabrica-club.ro/eveniment/kronozone-back-2-da-oldskool-enkore/) <!-- global-event:403 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

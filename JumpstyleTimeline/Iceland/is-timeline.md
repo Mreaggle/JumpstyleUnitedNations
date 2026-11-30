@@ -11,6 +11,16 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Iceland._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2009
+
+- **December 26 (forum post)**: [A post in the Icelandic Hugi.is dance forum calls for local Jumpstyle, Shuffle and other electronic-dance practitioners to meet and practise together.](https://www.hugi.is/dans/korkar/684980/allir-sem-dansa-jumpstyleshuffletecktonikelectronicog-adra-tekkno-dansa/) The post documents an invitation to organize. <!-- global-event:396 -->
+
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **March 28 (upload)**: [Natte Visstick posts 4 THE PEOPLE Pt. 1, a filmed DJ set at Háifoss in Iceland. His tracklist includes the Asbak & Visstick VIP of Polska Jumpstyle at 35:59.](https://www.youtube.com/watch?v=ActgFfFkSbM&t=2159s) March 28 is the YouTube upload date. <!-- global-event:405 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->
