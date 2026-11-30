@@ -1176,6 +1176,7 @@
 
 #### 2008
 
+- **January 27–31 (event dates)**: [The Patrick Jumpen channel preserves Jumpstyle footage from MIDEM 2008 in Cannes, uploaded on January 31.](https://www.dailymotion.com/video/x481o2) [The event organizer's announcement dates MIDEM to January 27–31.](https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2007/BB-2007-12-08.pdf) <!-- global-event:412 -->
 - **November**: [France's Electro/Tecktonik movement is documented mixing Belgian Jumpstyle and Dutch Hardstyle with minimal electro and Tekhouse, illustrating the cross-border exchange between the French and Benelux club scenes.](https://www.lemonde.fr/vous/article/2008/01/08/les-agites-de-la-tecktonik_997006_3238.html) <!-- global-event:111 -->
 - **November 22**: [France Jumpstyle's event film documents the second European Jump Masters at Sotto's in Zottegem, preserving another organized link between the French and Belgian scenes.](https://www.dailymotion.com/video/x7l1g0) <!-- global-event:113 -->
 

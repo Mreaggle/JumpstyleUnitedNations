@@ -1211,7 +1211,8 @@
       ],
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=QNNUDS_hgUk",
-      "accessDate": "2026-11-26",
+      "recordIds": ["411"],
+      "accessDate": "2026-11-30",
       "uploadDate": "2013-12-08"
     },
     {
@@ -3241,6 +3242,119 @@
       ],
       "accessDate": "2026-11-30",
       "uploadDate": "2009-02-19"
+    },
+    {
+      "id": "patrick-jumpen-google-video-press",
+      "type": "contemporary-press",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.bright.nl/nieuws/1117151/nederlanders-scoren-op-google-video-met-jumpen.html",
+      "recordIds": [
+        "410"
+      ],
+      "publicationDate": "2007-01-17",
+      "accessDate": "2026-11-30"
+    },
+    {
+      "id": "patrick-jumpen-dutch-tutorial-copy",
+      "type": "archival-video-copy",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=qq-rS3o7DDw",
+      "recordIds": [
+        "410"
+      ],
+      "uploadDate": "2009-09-10",
+      "accessDate": "2026-11-30",
+      "notes": "The surviving YouTube copy has the same Dutch title cited by Bright in January 2007. September 2009 is the reupload date."
+    },
+    {
+      "id": "patrick-jumpen-holiday-video",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=X8BQWQTV_xQ",
+      "recordIds": [
+        "078"
+      ],
+      "uploadDate": "2013-12-07",
+      "accessDate": "2026-11-30",
+      "notes": "Lower East Side Records credits the clip to 2007. The chart date is documented separately by Dutch Top 40."
+    },
+    {
+      "id": "patrick-jumpen-english-tutorial-dailymotion",
+      "type": "original-artist-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.dailymotion.com/video/x3eibv",
+      "recordIds": [
+        "411"
+      ],
+      "uploadDate": "2007-11-06",
+      "accessDate": "2026-11-30",
+      "notes": "Dailymotion metadata identifies patrickjumpen as the uploader and gives the original upload date."
+    },
+    {
+      "id": "patrick-jumpen-midem-footage",
+      "type": "original-artist-video",
+      "language": "en",
+      "countries": [
+        "NL",
+        "FR"
+      ],
+      "status": "supported",
+      "url": "https://www.dailymotion.com/video/x481o2",
+      "recordIds": [
+        "412"
+      ],
+      "uploadDate": "2008-01-31",
+      "accessDate": "2026-11-30",
+      "notes": "The uploader identifies the event in the title. The footage has no separately stated filming day."
+    },
+    {
+      "id": "patrick-jumpen-midem-announcement",
+      "type": "official-event-announcement",
+      "language": "en",
+      "countries": [
+        "NL",
+        "FR"
+      ],
+      "status": "supported",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2007/BB-2007-12-08.pdf",
+      "recordIds": [
+        "412"
+      ],
+      "eventDate": "2008-01-27/2008-01-31",
+      "accessDate": "2026-11-30",
+      "notes": "Reed MIDEM advertises the 42nd edition at the Palais des Festivals in Cannes."
+    },
+    {
+      "id": "patrick-jumpen-english-tutorial-part-two",
+      "type": "official-label-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=EDAVZlGmj_8",
+      "recordIds": [
+        "413"
+      ],
+      "uploadDate": "2013-12-08",
+      "accessDate": "2026-11-30",
+      "notes": "Lower East Side Records dates the original second tutorial to early 2008."
     }
   ]
 }

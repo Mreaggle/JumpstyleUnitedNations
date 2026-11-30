@@ -229,6 +229,8 @@ Add your Nation's information.
 #### 2007 🇳🇱 🇧🇪 🇩🇪 🇵🇱 🇧🇷 🇱🇹 🇫🇷 : 
 - **January 1**:
   - [Goldinferno publishes an early United States Jumpstyle video, documenting how the tutorial-and-solo format had already crossed the Atlantic.](https://knowyourmeme.com/memes/jumpstyle)
+- **January 17 (press report)**:
+  - [Bright reports two Dutch Google Video Top Ten entries by Patrick Pereira and Dion Teurlings under the name Patrick Jumpen. Their Dutch Jumpstyle tutorial places second in that snapshot.](https://www.bright.nl/nieuws/1117151/nederlanders-scoren-op-google-video-met-jumpen.html) [Surviving copy of the tutorial, uploaded in 2009.](https://www.youtube.com/watch?v=qq-rS3o7DDw) <!-- jun-event:410 -->
 - **January 26**:
   - [A contemporary account records a student giving a Jumpstyle demonstration at the Marnix school in Curaçao after a teacher asked to see the dance.](https://www.casaspider.com/live/luchiano/marnix_4b/#a003703) <!-- jun-event:392 -->
 - **March**:
@@ -249,7 +251,7 @@ Add your Nation's information.
   - Jumpers like Tibirius, Viitiinho and Grilox are names from that time.
   - [The two-disc "Belgian Jumpstyle Top 100" compilation is released on June 11, preserving a broad commercial canon that includes Coone, Mark With A K, Jeckyll & Hyde, Binum and many other Belgian-scene artists.](https://www.ultratop.be/nl/compilation/11a12/Belgian-Jumpstyle-Top-100)
   - [Dutch technology press describes teenagers filling YouTube with Jumpstyle videos and traces the craze spreading from Flanders and the southern Netherlands since 2005.](https://www.emerce.nl/nieuws/jumpende-pubers-vullen-youtube)
-  - [On June 30, Patrick Jumpen's "Holiday" reaches its number-five peak in the Dutch Top 40. It remains on the chart for eleven weeks; it did not reach number one.](https://www.top40.nl/patrick-jumpen/patrick-jumpen-holiday-7706)
+  - [On June 30, Patrick Jumpen's "Holiday" reaches its number-five peak in the Dutch Top 40. It remains on the chart for eleven weeks; it did not reach number one.](https://www.top40.nl/patrick-jumpen/patrick-jumpen-holiday-7706) [Official music video, republished by Lower East Side Records in 2013.](https://www.youtube.com/watch?v=X8BQWQTV_xQ)
 - **June 15 (Finnish chart)**:
   - [The Finnish singles chart archive lists Coone & Ghost’s Pitch Up at number 11 for one week in June 2007.](https://finnishcharts.com/song/coone-ghost/pitch-up-297229) [Official music video.](https://www.youtube.com/watch?v=vthdwkqFCQs) <!-- jun-event:395 -->
 - **July**:
@@ -264,6 +266,8 @@ Add your Nation's information.
   - [More than 14,000 people attend Herfstpop in Rijswijk, where Patrick Jumpen opens the festival with a jump contest and Jeckyll & Hyde also perform, showing how deeply the Belgian-born trend had entered Dutch youth culture.](https://3voor12.vpro.nl/lokaal/den-haag/artikelen/overzicht/2007/september/verslag-herfstpop-2007.html)
 - **By October 11**:
   - [The earliest surviving hardjump.lt snapshot documents a Lithuanian Jumpstyle community portal with dedicated event, forum and gallery sections, establishing organized national infrastructure by this date.](https://web.archive.org/web/20071011092338/http://hardjump.lt/)
+- **November 6 (upload)**:
+  - [The Patrick Jumpen account publishes an English-language Jumpstyle tutorial on Dailymotion.](https://www.dailymotion.com/video/x3eibv) [Lower East Side Records republishes the first part in December 2013 and identifies Patrick and Dion as the instructors.](https://www.youtube.com/watch?v=QNNUDS_hgUk) <!-- jun-event:411 -->
 - **November 8**:
   - [Coone releases `The Return (Remixes)` on vinyl in Belgium; the worldwide digital edition follows on November 26.](https://musicbrainz.org/artist/8ec5439a-ff50-4b0f-9e75-fc3e517e75ff/releases)
 - **November 30**:
@@ -283,6 +287,10 @@ Add your Nation's information.
 #### 2008 🇧🇷 🇷🇺 🇵🇱 🇦🇹 🇨🇭 🇧🇪 🇫🇷 🌎 : 
 - **January**:
   - Anaobr, Tibirius, Viitiinho, Natin, Iolando and Grilox are names that emerge between this year and the next. Teams like Xtreme - Phodonikus and Drop Jumperz emerge.
+- **January 27–31 (event dates)**:
+  - [The Patrick Jumpen channel preserves Jumpstyle footage from MIDEM 2008 in Cannes, uploaded on January 31.](https://www.dailymotion.com/video/x481o2) [The event organizer's announcement dates MIDEM to January 27–31.](https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2007/BB-2007-12-08.pdf) <!-- jun-event:412 -->
+- **Early 2008 (original tutorial)**:
+  - [Patrick Jumpen's second English Jumpstyle tutorial teaches advanced moves after the first lesson. Lower East Side Records dates the original to early 2008 and republishes the footage on December 8, 2013.](https://www.youtube.com/watch?v=EDAVZlGmj_8) <!-- jun-event:413 -->
 - **February**:
   - The first Russian Jumpstyle meet takes place in St. Petersburg, jumpers like Samurai start to gain notoriety on the internet.
   - [Germany's first national Jumpstyle championship is held in Georgsmarienhütte on February 9 under TAF; contemporary coverage records more than 160 participants across solo, duo and group categories.](https://taf.k5v.de/ceis/webShowCompetitionResultsListTaf.do?mandant=3&selYear=2008)
