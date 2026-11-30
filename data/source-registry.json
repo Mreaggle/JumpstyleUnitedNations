@@ -3948,6 +3948,40 @@
       "releaseDate": "2026-06-05",
       "accessDate": "2026-11-30",
       "notes": "The 0to8 catalogue credits TWXNY, BellyJay, KPHK and Innxcence."
+    },
+    {
+      "id": "plixsend-andorre-channel",
+      "type": "official-radio-channel",
+      "language": "fr",
+      "countries": ["AD"],
+      "status": "verified",
+      "url": "https://plixsend.com/radios/andorre-andorre",
+      "recordIds": ["434"],
+      "accessDate": "2026-11-30",
+      "notes": "PlixSend identifies its dedicated French-language stream for Andorra on its own site."
+    },
+    {
+      "id": "plixsend-andorre-one-desire-2026",
+      "type": "airplay-log",
+      "language": "en",
+      "countries": ["AD"],
+      "status": "supported",
+      "url": "https://onlineradiobox.com/ad/plixsendandorre/playlist/1?lang=en&useStationLocation=1",
+      "recordIds": ["434"],
+      "eventDate": "2026-11-29",
+      "accessDate": "2026-11-30",
+      "notes": "The November 29 station-time view at approximately 22:27 UTC on November 30 showed Jakarta - One desire at 06:31 CET. The row linked to track 53330305. The Europe research log preserves the dated observation."
+    },
+    {
+      "id": "online-radio-box-jakarta-mondotek-one-desire",
+      "type": "airplay-track-catalogue",
+      "language": "en",
+      "countries": ["AD"],
+      "status": "supported",
+      "url": "https://onlineradiobox.com/track/53330305/",
+      "recordIds": ["434"],
+      "accessDate": "2026-11-30",
+      "notes": "The track linked from the PlixSend Andorre log credits Jakarta and Mondotek and lists the 2009 Jumpstyle compilation. The station appeared once in the track's rolling airplay summary on the access date."
     }
   ]
 }

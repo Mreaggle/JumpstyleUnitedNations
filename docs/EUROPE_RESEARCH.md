@@ -139,3 +139,30 @@ TWXNY's official artist channel lists Kazakhstan. Label-supplied catalogue entri
 | Jersey | Checked St Helier venue searches, artist metadata and station playlists. No attributable result surfaced. |
 | Svalbard and Jan Mayen | Checked Longyearbyen, Barentsburg and Jan Mayen in venue, festival and radio searches, including Russian-language queries. No attributable result surfaced. |
 | Armenia | Checked Yerevan, Armenian and Russian dance terms, producer listings and radio playlists. No attributable result surfaced. |
+
+## Follow-up on the remaining 17 entries
+
+### Checklist
+
+- [x] Revisit the 17 pending entries using venue, performer and local-language searches.
+- [x] Search video and mix catalogues using local names and genre variants, and check which stations logged selected recordings.
+- [x] Confirm Andorra’s first record and look for another dated record in the country.
+- [ ] Find attributable public evidence for the 16 entries still in the queue.
+
+| Scope | With records before | With records after | In queue |
+| --- | ---: | ---: | ---: |
+| European countries, including Cyprus and Kosovo | 37 / 46 | 38 / 46 | 8 |
+| Territories | 0 / 7 | 0 / 7 | 7 |
+| Supplementary entries | 4 / 5 | 4 / 5 | 1 |
+
+### Andorra
+
+Online Radio Box’s November 29 station-time playlist for PlixSend Andorre lists `06:31 | Jakarta - One desire`. The row links to track `53330305`, whose title credits Jakarta and Mondotek and whose album field lists the 2009 compilation “The World Of… Jumpstyle”. The playlist was checked on November 30 at approximately 22:27 UTC with the station clock showing 23:27 CET. The daily log rolls forward. The track listing supplied a second way to check the station and recording association on the access date. PlixSend publishes an official channel for Andorra, and that day's log differs from the broadcaster's Montargis and Hauts-de-France logs. No additional record was confirmed in the station’s seven available playlist dates or in the Arinsal and Ambit leads. [Station-time playlist](https://onlineradiobox.com/ad/plixsendandorre/playlist/1?lang=en&useStationLocation=1) · [Track listing](https://onlineradiobox.com/track/53330305/) · [Official Andorra stream](https://plixsend.com/radios/andorre-andorre) · [Record 434](https://jumpstyle.com.br/JUN/#jun-record-434)
+
+### Entries still awaiting evidence
+
+- **Cyprus.** The Castle Club’s footage documents Alex Kidd and the Kiddfectious tours in Ayia Napa from 2010 through 2012. The videos give dates and venue, and their published metadata supplies no track identification. Delirium Chamber’s Cyprus catalogue describes its releases and events as hard techno. [Alex Kidd, August 3, 2011](https://www.youtube.com/watch?v=8R5qDpmuzSE) · [Kiddfectious 2011 tour footage](https://www.youtube.com/watch?v=39AFmHXSO2A) · [Delirium Chamber](https://deliriumchamber.com/)
+- **Kosovo.** The organizer bills Vieze Asbak at 8 Years of Euphoria at AMC Hall on April 17, 2026. A recording or setlist identifying a Jumpstyle track on that date remains open. The PARAPHER recording from Euphoria Open Air documents a separate July event in Ferizaj. [April programme](https://ra.co/events/2370509) · [April tickets](https://gowild.al/event/8-years-of-euphoria) · [July recording](https://soundcloud.com/parapher/euphoriaopenair)
+- **Monaco and Montenegro.** Checked contemporary club listings and the performers’ release, set and event catalogues. The sources left the connection between a dated local set and specific Jumpstyle music open.
+- **Albania, Liechtenstein, San Marino, Vatican City and Armenia.** Rechecked release and mix listings, artist names and regional dance, arts and club material. The catalogue and programme hits did not establish dated Jumpstyle activity within these entries.
+- **Åland Islands, Faroe Islands, Gibraltar, Guernsey, Isle of Man, Jersey, and Svalbard and Jan Mayen.** The follow-up searched video and mix metadata by local names, dance variants and associated performers. Local artist catalogues and organisers’ listings remain leads for later verification.
