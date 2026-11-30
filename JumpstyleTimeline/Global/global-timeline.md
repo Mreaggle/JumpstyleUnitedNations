@@ -917,6 +917,8 @@ Add your Nation's information.
   - [Flashback Festival returns at Kasteel van Bossuit in Avelgem, continuing Belgium's large-scale platform for the anthems and artists of earlier harder-styles eras.](https://flashbackfestival.bassevents.be/info)
 - **October 18**:
   - [São Paulo's Codex Cybercore explicitly brings local Jumpstyle participants together with breakcore, uptempo and hard-dance audiences in an underground club event.](https://shotgun.live/pt-br/events/codex-cybercore)
+- **November 7 (release)**:
+  - [TWXNY, Sxilwix and Innxcence release the “HEAVENLY JUMPSTYLE” EP on 0to8, including the original track and alternate-speed versions.](https://music.apple.com/us/album/heavenly-jumpstyle-ep/1859638749) [TWXNY's official artist channel lists Kazakhstan.](https://www.youtube.com/channel/UCuIcIfy_t4Peg0rk9IFSIIg/about) [Label-supplied audio.](https://www.youtube.com/watch?v=D2TB3I9hRgA) <!-- jun-event:429 -->
 - **November 28**:
   - [The Metropolis reunion at WEX in Marche-en-Famenne dedicates its opening night to Jump, Tek and old-school Hard Dance, reviving the repertoire of a club central to the French-speaking Belgian scene.](https://www.metropolis.be/event/vendredi-jump-tek-hard-dance-old-32/register)
 - **December 21 (upload)**:
@@ -929,10 +931,16 @@ Add your Nation's information.
   - [Da Rick officially revives Jumper Records in Belgium with new releases, events and an active catalogue, reconnecting the label that helped name the sound in 1997 with a new global audience.](https://www.jumperrecords.com/)
 - **January 9 (release)**:
   - [LNY TNZ releases the eight-track “Jump Never Dies” EP on FVCK GENRES.](https://music.apple.com/us/album/jump-never-dies-ep/1847038088) The credits include Dark-E, Pat B, DJ Greg C, Mark With A K, Ruthless, Dr Rude, Jebroer and Lobotomy Inc. [LNY TNZ describes the project as a return to the classic Jumpstyle sound and publishes “Ride Or Die” with DJ Greg C before the EP.](https://www.youtube.com/watch?v=ukJdWtTaqWU) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- jun-event:418 -->
+- **January 16 and 26 (releases)**:
+  - [TWXNY and Innxcence release “NEON SAD JUMPSTYLE” on January 16 through 0to8. Apple Music lists it under Baile Funk.](https://music.apple.com/us/album/neon-sad-jumpstyle-ep/1867625688) [On January 26, they release “OMAE WA MO JUMPSTYLE” with prodArvee through Echo8/0to8.](https://music.apple.com/us/album/omae-wa-mo-jumpstyle-ep/1872519042) <!-- jun-event:430 -->
+- **February 2–16 (releases)**:
+  - TWXNY appears on four releases titled Jumpstyle: [“MIDU ECHOING JUMPSTYLE” with KPHK and Innxcence on February 2](https://music.apple.com/us/album/midu-echoing-jumpstyle-ep/1873446460), [“MONTAGEM HIKARI JUMPSTYLE” with BellyJay and Innxcence on February 6](https://music.apple.com/us/album/montagem-hikari-jumpstyle-ep/1874081223), [“MONTAGEM MIAU JUMPSTYLE” with Lenar and Innxcence on February 12](https://music.apple.com/us/album/montagem-miau-jumpstyle-ep/1880605693), and [“MIDU KAWAI JUMPSTYLE” with KPHK, Kaien Nuen and Innxcence on February 16](https://music.apple.com/us/album/midu-kawai-jumpstyle-ep/1877781470). The first is listed under Hardcore in the Apple Music catalogue. Label-supplied audio: [Midu Echoing](https://www.youtube.com/watch?v=8jPZEcpCAfI), [Montagem Hikari](https://www.youtube.com/watch?v=hwaPdvcF55A), and [Montagem Miau](https://www.youtube.com/watch?v=74dNwejFE3c). <!-- jun-event:431 -->
 - **March 11 (release)**:
   - [United Jump Front releases SAINTCLAIR's four-track BODYWORK EP. The label identifies SAINTCLAIR as Barbados-raised and New York-based and describes the record as Hard House, Hard Club and Clubtek with Latin club influences. Jumpstyle appears among the release tags.](https://unitedjumpfront.bandcamp.com/album/bodywork) <!-- jun-event:384 -->
 - **March 28 (upload)**:
   - [Natte Visstick posts 4 THE PEOPLE Pt. 1, a filmed DJ set at Háifoss in Iceland. His tracklist includes the Asbak & Visstick VIP of Polska Jumpstyle at 35:59.](https://www.youtube.com/watch?v=ActgFfFkSbM&t=2159s) March 28 is the YouTube upload date. <!-- jun-event:405 -->
+- **April 6 (release)**:
+  - [0to8 issues “Heavenly Jumpstyle Rock Version” as a single. Aaron Kos joins TWXNY, Sxilwix and Innxcence in the credits for this version of their November 2025 release.](https://music.apple.com/us/album/heavenly-jumpstyle-rock-version-single/1891108389) [Label-supplied audio.](https://www.youtube.com/watch?v=hXxzD-HlmYw) <!-- jun-event:432 -->
 - **April 24**:
   - [“Polska Jumpstyle VIP” revisits the 2023 single with the same credited trio. The artist channel lists April 24 as the release date and its public video was posted April 23.](https://www.youtube.com/watch?v=YctK0i45tDA) <!-- jun-event:288 -->
 - **April 25**:
@@ -943,6 +951,8 @@ Add your Nation's information.
   - [The Balé da Cidade de São Paulo lists Réquiem SP for May 7–8 at the UNAM Cultural Center in Mexico City and May 12 at Teatro Juárez in Guanajuato. The producing institution identifies Jumpstyle in the work's choreography.](https://theatromunicipal.org.br/eventos/bale-da-cidade-de-sao-paulo-turne-mexico/) [Production announcement.](https://www.sustenidos.org.br/bale-da-cidade-de-sao-paulo-embarca-para-o-mexico-com-a-coreografia-requiem-sp-em-maio-de-2026/) <!-- jun-event:385 -->
 - **May 15 (release)**:
   - [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- jun-event:419 -->
+- **May 15 and June 5 (releases)**:
+  - [TWXNY and Innxcence release “NAME BACK JUMPSTYLE” on May 15 via 0to8. Apple Music lists it under Baile Funk.](https://music.apple.com/us/album/name-back-jumpstyle-ep/6768342405) [On June 5, 0to8 releases “MONTAGEM YUME JUMPSTYLE” with TWXNY, BellyJay, KPHK and Innxcence.](https://music.apple.com/us/album/montagem-yume-jumpstyle-ep/6776657187) [Label-supplied audio of “MONTAGEM YUME JUMPSTYLE”.](https://www.youtube.com/watch?v=r-UuhrCQi9U) <!-- jun-event:433 -->
 - **May 23**:
   - [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/)
 - **May 28 (programme)**:

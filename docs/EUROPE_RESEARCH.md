@@ -96,3 +96,46 @@ The rolling Moldova playlist was retrieved on 2026-11-30 at 21:48 UTC. With stat
 | Svalbard and Jan Mayen | Checked Svalbard, Spitsbergen, Longyearbyen and Jan Mayen alongside festival, release and performance terms. |
 | Armenia | Checked Yerevan and Armenian and Russian terms for dance, programmes and producer credits. |
 | Kazakhstan | Checked Kazakh and Russian place names, dance directories, old uploads and music profiles. A request for lessons in Almaty supplies a lead. A dated lesson, recording or release with attributable local context would establish a record. |
+
+## Follow-up on the remaining 18 entries
+
+This pass revisited the nine European countries, seven territories and two supplementary entries that were still in the queue on November 30, 2026. It used local place names and spellings, venue and artist searches, and release metadata. A radio sample covered 434 daily playlist pages across 62 stations in 17 entries. Searches for artists and tracks including Patrick Jumpen, Jeckyll & Hyde, Mondotek and “Polska Jumpstyle” found no matches in that sample. Åland was searched through local radio and press sources.
+
+### Checklist
+
+- [x] Search the 18 pending entries using local terms, names and catalogues.
+- [x] Verify the place and date of each lead considered for a record.
+- [x] Add Kazakhstan's first records and check the corresponding audio and cover art.
+- [ ] Find attributable public evidence for the 17 entries still in the queue.
+
+| Scope | With records before | With records after | In queue |
+| --- | ---: | ---: | ---: |
+| European countries, including Cyprus and Kosovo | 37 / 46 | 37 / 46 | 9 |
+| Territories | 0 / 7 | 0 / 7 | 7 |
+| Supplementary entries | 3 / 5 | 4 / 5 | 1 |
+
+### Kazakhstan
+
+TWXNY's official artist channel lists Kazakhstan. Label-supplied catalogue entries date ten releases with Jumpstyle in the title from November 2025 to June 2026. The five timeline records group related releases by period and give the rock version of “Heavenly Jumpstyle” its own record because it is a separately credited arrangement. Speed variants are listed under their original release where applicable. [Artist channel](https://www.youtube.com/channel/UCuIcIfy_t4Peg0rk9IFSIIg/about) · [Kazakhstan timeline](../JumpstyleTimeline/Kazakhstan/kz-timeline.md) · [Full record 429](https://jumpstyle.com.br/JUN/#jun-record-429)
+
+### Entries still awaiting evidence
+
+| Entry | Search focus and result |
+| --- | --- |
+| Albania | The Verknipt listing describes hard techno. The event directory carries the original November 29 date and says a new date will be announced. [Organizer](https://www.verknipt.org/verknipt-albania/info/) · [Event listing](https://sceneid.net/albania/events/al-verknipt-2026-11-29) |
+| Andorra | The 2010 Big Snow listing places Kutski in the Arinsal lineup. The programme gives no tracklist for his set. [Promoter archive](https://kissdafunkblog.blogspot.com/) |
+| Cyprus | Kiddfectious ran a residency in Ayia Napa and released a compilation under its name. A dated Jumpstyle tracklist or recording from the residency is still needed. [Residency interview](https://m.harderfaster.net/?action=showfeature&featureid=12267&section=features) · [Compilation](https://www.beatport.com/release/kiddfectious-ayia-napa-2011/674152) |
+| Kosovo | Searches in Albanian and English covered Prishtina and Prizren. Fax H.Q.'s track title “Kosovo” is a catalogue lead with no local attribution in the listing. [Track listing](https://music.apple.com/fr/song/318940851) |
+| Liechtenstein | The label catalogue lists Brooze's “Jumpstyle” and “Liechtenstein” as separate tracks. Its artist biography places the project in Luxembourg and Berlin. [Label biography](https://motormusic.de/artists/brooze/) |
+| Monaco | Searched Monte-Carlo venues, radio playlists and releases. Catalogue matches used Monaco in names without establishing a local Jumpstyle connection. |
+| Montenegro | DJ RAx's current profile lists Budva. His September 2009 Jumpstyle chart gives no location, and his documented March 2010 JumpStyle broadcast is listed under Moscow. [Chart](https://promodj.com/djrax/charts/15580) · [Artist profile](https://promodj.com/djrax) · [Event archive](https://promodj.com/djrax/avisha) |
+| San Marino | Italian-language venue and artist searches were checked alongside the national broadcaster and sampled radio playlists. A dated local Jumpstyle programme or track remains to be found. |
+| Vatican City | Checked broadcaster listings and Italian and English searches that distinguished Vatican City from nearby events in Rome. |
+| Åland Islands | A Monday Bar cruise lists Mariehamn on its itinerary and Coone on its bill. The listing leaves the set location and track selection unspecified. [Cruise listing and footage](https://partyflock.nl/video/281419%3Aaftermovie-Monday-Bar-2022-Spring-Cruise) |
+| Faroe Islands | Checked Faroese and Danish search terms, local press, station playlists and listings in Tórshavn. No attributable result surfaced. |
+| Gibraltar | Checked local radio playlists, dance programmes and club searches for Gibraltar and the surrounding region. No dated result located within Gibraltar surfaced. |
+| Guernsey | Checked station playlists, local listings and DJ catalogue terms for Guernsey and St Peter Port. No attributable result surfaced. |
+| Isle of Man | Checked the titles, descriptions and tags of all 138 Mixcloud episodes in Cuthy's catalogue. The artist identifies the Isle of Man, and the catalogue includes Hardstyle and Rawstyle. No Jumpstyle match surfaced in the metadata searched. [Artist catalogue](https://www.mixcloud.com/Cuthy/) |
+| Jersey | Checked St Helier venue searches, artist metadata and station playlists. No attributable result surfaced. |
+| Svalbard and Jan Mayen | Checked Longyearbyen, Barentsburg and Jan Mayen in venue, festival and radio searches, including Russian-language queries. No attributable result surfaced. |
+| Armenia | Checked Yerevan, Armenian and Russian dance terms, producer listings and radio playlists. No attributable result surfaced. |

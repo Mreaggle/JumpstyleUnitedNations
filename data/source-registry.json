@@ -3769,6 +3769,185 @@
       "eventDate": "2026-11-30",
       "accessDate": "2026-11-30",
       "notes": "The rolling playlist was retrieved at 21:48 UTC on November 30. At station time it recorded JAKARTA - One Desire (Mondotek rmx) at 11:53 EET. The working observation is transcribed in the Europe research log."
+    },
+    {
+      "id": "twxny-official-channel-kazakhstan",
+      "type": "official-artist-profile",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/channel/UCuIcIfy_t4Peg0rk9IFSIIg/about",
+      "recordIds": [
+        "429",
+        "430",
+        "431",
+        "432",
+        "433"
+      ],
+      "accessDate": "2026-11-30",
+      "notes": "The official artist channel lists Kazakhstan in its About metadata. The label-supplied catalogue is published under the same artist name."
+    },
+    {
+      "id": "twxny-heavenly-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/heavenly-jumpstyle-ep/1859638749",
+      "recordIds": [
+        "429"
+      ],
+      "releaseDate": "2025-11-07",
+      "accessDate": "2026-11-30",
+      "notes": "0to8 dates this edition of HEAVENLY JUMPSTYLE to November 7 and credits TWXNY, Sxilwix and Innxcence."
+    },
+    {
+      "id": "twxny-neon-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/neon-sad-jumpstyle-ep/1867625688",
+      "recordIds": [
+        "430"
+      ],
+      "releaseDate": "2026-01-16",
+      "accessDate": "2026-11-30",
+      "notes": "0to8 credits TWXNY and Innxcence. The store lists the EP under Baile Funk."
+    },
+    {
+      "id": "twxny-omae-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/omae-wa-mo-jumpstyle-ep/1872519042",
+      "recordIds": [
+        "430"
+      ],
+      "releaseDate": "2026-01-26",
+      "accessDate": "2026-11-30",
+      "notes": "The Echo8/0to8 catalogue credits TWXNY, Innxcence and prodArvee."
+    },
+    {
+      "id": "twxny-echoing-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/midu-echoing-jumpstyle-ep/1873446460",
+      "recordIds": [
+        "431"
+      ],
+      "releaseDate": "2026-02-02",
+      "accessDate": "2026-11-30",
+      "notes": "Echo8/0to8 lists TWXNY, KPHK and Innxcence. The store lists the EP under Hardcore."
+    },
+    {
+      "id": "twxny-hikari-ep-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/montagem-hikari-jumpstyle-ep/1874081223",
+      "recordIds": [
+        "431"
+      ],
+      "releaseDate": "2026-02-06",
+      "accessDate": "2026-11-30",
+      "notes": "The 0to8 catalogue credits TWXNY, BellyJay and Innxcence."
+    },
+    {
+      "id": "twxny-miau-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/montagem-miau-jumpstyle-ep/1880605693",
+      "recordIds": [
+        "431"
+      ],
+      "releaseDate": "2026-02-12",
+      "accessDate": "2026-11-30",
+      "notes": "The Launch13 catalogue credits Lenar, TWXNY and Innxcence."
+    },
+    {
+      "id": "twxny-midu-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/midu-kawai-jumpstyle-ep/1877781470",
+      "recordIds": [
+        "431"
+      ],
+      "releaseDate": "2026-02-16",
+      "accessDate": "2026-11-30",
+      "notes": "The 0to8 catalogue credits KPHK, TWXNY, Kaien Nuen and Innxcence."
+    },
+    {
+      "id": "twxny-rock-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/heavenly-jumpstyle-rock-version-single/1891108389",
+      "recordIds": [
+        "432"
+      ],
+      "releaseDate": "2026-04-06",
+      "accessDate": "2026-11-30",
+      "notes": "0to8 issues a rock version with Aaron Kos added to the original three credited artists."
+    },
+    {
+      "id": "twxny-name-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/name-back-jumpstyle-ep/6768342405",
+      "recordIds": [
+        "433"
+      ],
+      "releaseDate": "2026-05-15",
+      "accessDate": "2026-11-30",
+      "notes": "0to8 credits TWXNY and Innxcence. The store lists the EP under Baile Funk."
+    },
+    {
+      "id": "twxny-yume-apple-music",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "KZ"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/album/montagem-yume-jumpstyle-ep/6776657187",
+      "recordIds": [
+        "433"
+      ],
+      "releaseDate": "2026-06-05",
+      "accessDate": "2026-11-30",
+      "notes": "The 0to8 catalogue credits TWXNY, BellyJay, KPHK and Innxcence."
     }
   ]
 }
