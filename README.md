@@ -4,7 +4,7 @@
 
 <h1 align="center">Jumpstyle United Nations</h1>
 
-<p align="center"><strong>The world's largest open Jumpstyle museum.</strong></p>
+<p align="center"><strong>The global Jumpstyle archive and online museum.</strong></p>
 
 <p align="center">
   <a href="https://jumpstyle.com.br/JUN/"><img alt="Official museum" src="https://img.shields.io/badge/official_museum-jumpstyle.com.br%2FJUN-25b8f4"></a>
@@ -24,6 +24,8 @@ JUN is a community-maintained archive of Jumpstyle dance, music, people, meeting
 
 | Area | Purpose | Status |
 | --- | --- | --- |
+| [Jumpstyle History](https://jumpstyle.com.br/JUN/history/) | English article with historical sources and editorial notes | Published |
+| [Jumpstyle Archive & Timeline](https://jumpstyle.com.br/JUN/) | Public museum with record links, media and country archives | Active curation |
 | [Global Timeline](JumpstyleTimeline/Global/global-timeline.md) | Chronological, sourced milestones across countries | Active curation |
 | [National Timelines](JumpstyleTimeline/) | Country-specific perspectives, synchronized global records and local research | Mixed maturity |
 | [Key Figures Worldwide](JUNToolkit/KeyFiguresWorldwide/Dance/README.md) | Community index of influential jumpers | Community review |
@@ -74,7 +76,8 @@ Do not commit private chats, contact exports, private group links or personal da
 
 ## Public projects
 
-- Official JUN museum: https://jumpstyle.com.br/JUN/
+- [Official Jumpstyle archive and online museum](https://jumpstyle.com.br/JUN/)
+- [Guide to the public archive for agents](https://jumpstyle.com.br/JUN/llms.txt)
 - Global timeline: [JumpstyleTimeline/Global/global-timeline.md](JumpstyleTimeline/Global/global-timeline.md)
 - Contributors: [Volunteers.md](Volunteers.md)
 - Instagram: https://instagram.com/jumpstyleunitednations

@@ -1,12 +1,18 @@
 # Jumpstyle United Nations
 
 Canonical repository: https://github.com/Mreaggle/JumpstyleUnitedNations
-Official public museum: https://jumpstyle.com.br/JUN/
+Official public archive and online museum: https://jumpstyle.com.br/JUN/
 Primary language: English
 
 ## Purpose
 
 JUN is a community-maintained historical archive of Jumpstyle dance, music, people, meetings, leagues, forums and national scenes.
+
+## Public archive and editorial notes
+
+- [Jumpstyle History](https://jumpstyle.com.br/JUN/history/): English article on the development of the music and dance, with direct sources and notes on the evidence.
+- [Jumpstyle History (Markdown)](https://jumpstyle.com.br/JUN/history.md): Text version with the same editorial notes and citations.
+- [Public archive guide](https://jumpstyle.com.br/JUN/llms.txt): Find the full timeline, stable record permalinks and guidance on dates and coverage.
 
 ## Read before editing
 
