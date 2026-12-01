@@ -40,6 +40,8 @@ See the macro perspective on some eras of the dance:
 ###  👴 Oldschool Era (Pre-2007) 👴
 >Legends say they were dropping jaws before YouTube even existed! 🤫🤯
 
+- 🇧🇪 [**Da Boy Tommy**](https://www.jumperrecords.com/history) — Belgian DJ and producer Tommy Debie helped launch Jumper Records. His singles “Halloween” (1999) and “Candyman” (2000) both reached No. 1 in the [Flemish Ultratop](https://www.ultratop.be/nl/song/57404/Da-Boy-Tommy-Halloween), bringing Jump to the mainstream singles chart.
+
 ### 🔥 Patrick Jumpen Era (2007-2008) 🔥
 > It all started with the legend itself, **Patrick Jumpen project (Patrick Pereira ft. Dion Teurlings)**! 🇳🇱 It brought Jumpstyle to the entire world! 🌎
 
@@ -86,6 +88,10 @@ See the macro perspective on some eras of the dance:
 ##  🏆 Key Figures by Country 🏆
 
 Those people have meaningful impact over their Nation-communities and Global Jumpstyle. They're ordered by time progression.
+
+### 🇧🇪 Belgium 🇧🇪
+
+- [Da Boy Tommy](https://www.jumperrecords.com/history)
 
 ### 🇵🇱 Poland 🇵🇱 
 > Ownstyle Kings! 👑 Known for their technique cleanness! 
