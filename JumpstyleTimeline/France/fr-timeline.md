@@ -1220,7 +1220,15 @@
 - **May 19**: [(LA)HORDE and La Gaîté Lyrique organize the 150 BPM night in Paris with Jumpstyle dancers, Hardstyle and Gabber, extending "To Da Bone" into a community event.](https://collectiflahorde.com/production/age-of-content) <!-- global-event:221 -->
 - **July 14**: ["To Da Bone" reaches Amsterdam's Julidans festival during an international tour that also takes the European Jumpstyle cast to Portugal, Canada and other stages.](https://www.institutfrancais.com/fr/magazine/spectacle-vivant-musique/da-bone-lahorde) <!-- global-event:222 -->
 
+#### 2020
+
+- **September 12 (upload)**: [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) <!-- global-event:444 -->
+
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2022
+
+- **August 6**: [Complexe Cap’tain in La Glanerie, Belgium, hosts Jumpstyle Is My Style.](https://www.cap-tain.com/album/jumpstyle-my-style) [The club’s aftermovie credits Post Neo.](https://www.youtube.com/watch?v=U9U-_wg6vkc) [Organizer Snak’e documents sets for Oldschool Jumpstyle, Hardjump and Ownstyle, followed by battles.](https://www.youtube.com/watch?v=J29T8B9Id0A) [Snak’e, Edx and Covin also appear in the credited cast of (LA)HORDE’s “To Da Bone”.](https://www.dance-muenchen.de/de/produktionen/the-master-s-tools) <!-- global-event:445 -->
 
 #### 2023
 
@@ -1230,6 +1238,7 @@
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
@@ -1240,5 +1249,9 @@
 #### 2025
 
 - **January**: The [2025 community review](global-review.md) records Grinzler publishing a United States tribute, Filip offering an online course and Snak'e sharing aerial footage during the month's renewed international activity. <!-- global-event:261 -->
+
+#### 2026
+
+- **September 19**: [Complexe Cap’tain hosts Let’s Jump in La Glanerie, Belgium.](https://www.cap-tain.com/album/lets-jump) [The club’s aftermovie documents an international Jumpstyle group and a bill featuring Papi Jumper, K-Style, Ronald-V and Loïc D.](https://www.youtube.com/watch?v=niiKPgZOAQE) The community account identifies the performing group as French Jumpstyle, led by Snak’e. <!-- global-event:448 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

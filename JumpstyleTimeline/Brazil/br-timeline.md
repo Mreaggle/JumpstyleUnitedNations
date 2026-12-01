@@ -1146,7 +1146,6 @@
 #### 2007
 
 - **June**: Jumpers like Tibirius, Viitiinho and Grilox are names from that time. <!-- global-event:075 -->
-- **July**: [2fast2Jump publishes the video that has become the team's most famous.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:079 -->
 
 ### Internet/Competitive | Random Terminology Era
 
@@ -1191,18 +1190,27 @@
 
 #### 2016
 
-- **January**: Mreaggle decides to return and invites Dourado, they start practicing together at school and try to rescue the old guard of Jumpstyle to hold meetings. <!-- global-event:211 -->
+- **September**: Mreaggle resumes Jumpstyle with Dourado in September. They practise together at school and begin reconnecting with older dancers to organize meetings. [By October 17, Dourado has uploaded what he describes as their second duo film.](https://www.youtube.com/watch?v=MArwp4kVcSc) <!-- global-event:211 -->
 
 #### 2017
 
 - **January**: The old guard returns with Mreaggle in the administration of Jumpstyle Brasil and Dourado and joins Jumpstyle again, participating in international leagues. <!-- global-event:215 -->
 - **February**: The Fireborn Squad (FBS) is created - a team that aims to bring together the best jumpers in Brazil from each generation and region. The name Fireborn refers to the jumpstyle flame that makes everyone dance again regardless of how much time passes (Fire+reborn). The initial members are Mreaggle, Dourado, ELNT, Castelar, Cursebird, Dang3r, Matrix and LuFe. Several meetings were recorded during this period in Ibirapuera Park and Pateo do Collegio, mostly. These jumpers are the ones who defend Brazil in international leagues and maintain the Brazilian Jumpstyle Community (may God bless it). The JumpBattles system is implemented in Brazil. <!-- global-event:216 -->
+- **February 17**: Mreaggle and Dourado dance at Hardfall Neon in São Paulo, an early appearance by the two Fireborn Squad dancers at D-Stroyer’s event series. [Myotis’s contest mix identifies the Neon edition and its February 17 date.](https://www.mixcloud.com/myotis/hardfall-contest-20-myotis/) [Dourado publishes his short duo film on February 20.](https://www.youtube.com/watch?v=2G479fRckUs) <!-- global-event:438 -->
+- **April 15**: [Mreaggle documents an April 15 Jumpstyle gathering in São Paulo under the title “II Jumpstyle Meeting in São Paulo 2017”.](https://www.youtube.com/watch?v=rsyDN7smoAY) <!-- global-event:439 -->
+- **June 9**: [Hardfall Festival takes place at Estação Marquês in São Paulo, with Wildstylez, Villain, D-Stroyer and Wav3motion among the advertised acts.](https://beatforbeat.com.br/site/hardfall-festival-2017/) [Dourado’s film documents Fireborn Squad dancing at the festival.](https://www.youtube.com/watch?v=_fpPZotcdV8) <!-- global-event:440 -->
 - **August 12**: [The organizer's film dates Jumpstyle Brasil's first national meeting in São Paulo to August 12.](https://www.youtube.com/watch?v=PVBPboYrygQ) <!-- global-event:364 -->
+- **October 6**: [Hardfall Horror Show takes place at Fabrique Club in São Paulo.](https://www.sympla.com.br/evento/lgc/177582) [The advertised line-up includes Audiotricz, Adrenalize, Sickddellz, D-Stroyer and Wav3motion.](https://playbpm.com.br/noticias/18443-2/) [Dourado documents Fireborn Squad dancing at this edition.](https://www.youtube.com/watch?v=mbYB6EHc14I) <!-- global-event:441 -->
+- **December 16**: [Dourado’s film of the December 16 São Paulo Jumpstyle meeting preserves his own edit of the gathering. He credits ELNT with editing the earlier cut.](https://www.youtube.com/watch?v=vrxb8yzemWY) <!-- global-event:442 -->
+
+#### 2018
+
+- **April 14**: [Fireborn Squad dances at Hardfall This Is Madness on April 14, as documented in Dourado’s footage.](https://www.youtube.com/watch?v=lbjpc31lILE) The Jumpstyle Brasil community account names Sickddellz. [A concert listing also places Sickddellz and D-Stroyer in São Paulo that night.](https://www.concertarchives.org/concerts/sickddellz-d-stroyer) <!-- global-event:443 -->
 
 #### 2019
 
-- **January**: Another meeting will take place in December at Ibirapuera with the presence of old-school jumpers from all over the country who have not appeared for years, such as Kaykee and Rafa3l. <!-- global-event:225 -->
 - **February**: A few more videos of Mreaggle and Dourado are released, now including LuFe, the new FBS member. <!-- global-event:226 -->
+- **December 8**: [Dourado documents the first international Jumpstyle meeting in São Paulo, dated December 8 in his film.](https://www.youtube.com/watch?v=e0u42NteZmc) The community chronology records plans to bring older dancers, including Kaykee and Rafa3l, together at Ibirapuera in December. <!-- global-event:225 -->
 - **During 2019**: The [2025 community review](global-review.md) records a more cohesive United States online community taking shape alongside the renewed Brazilian meetings. <!-- global-event:230 -->
 
 #### 2021
@@ -1214,13 +1222,13 @@
 #### 2023
 
 - **January**: Jumpstyle is rekindled in the country thanks to the popularity of the dance on TikTok. Digo_3492 (Digo/Diguin) comments on a video of Mreaggle and Dourado asking them to start dancing again, and through this video Mreaggle would come to understand the popularity attributed to Yabujin. Mreaggle uses previous knowledge of YouTube and digital communication to promote the scene and filter new jumpers, allowing them to join the Brazilian Jumpstyle Community group (Jumpstyle Brasil) where projects, events, meetings, training and tutorials are held remotely for free. <!-- global-event:240 -->
-- **February**: In April, Mreaggle, Dourado, Matrix and Grilox visit Chile for the Hardstyle Mafia festival, and meet Lauth for a meeting in Santiago. Mreaggle reaches the new generation around October to November 2023. The community reunites soon after Mreaggle makes a compilation of old-generation jumpers and the new generation he found on TikTok under the influence of Yabujincore and RomancePlanet. Old-school jumpers join the community. A meeting takes place at Ibirapuera in November 2023, the jumpers are wearing the Topper Dominator boot, where the manufacturer itself encouraged the scene on its Instagram. Digital influencers and dancers such as Elvis Bugalu and Danshaper are part of the new generation of Brazilian jumpers. <!-- global-event:241 -->
+- **During 2023**: [In April, Mreaggle, Dourado, Matrix and Grilox visit Lauth and the Chilean Jumpstyle community in Santiago and attend the Hardstyle Mafia festival.](https://www.youtube.com/watch?v=qIDjtFbCHcI) In October and November, Mreaggle reconnects with older Brazilian jumpers and reaches new dancers through TikTok. A November gathering at Ibirapuera includes jumpers wearing Topper Dominator boots, and Topper shares the scene on Instagram. Elvis Bugalu and Danshaper are among the new generation. [Mreaggle’s November 7 upload shows him and Dourado dancing at Ibirapuera.](https://www.youtube.com/watch?v=Y6qgEudHF3k) [He publishes a São Paulo meeting film on December 11.](https://www.youtube.com/watch?v=cmXQXVyan1E) <!-- global-event:241 -->
 
 #### 2024
 
 - **February**: Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`. The event and creative collaboration are documented by Jumpstyle Brasil's public archive and the maintainer's approved first-person record. <!-- global-event:245 -->
 - **March 5**: [Jumpstyle dancers perform live for eight minutes on Rede Globo's national morning programme `Mais Você`, one of the largest Brazilian television exposures in the dance's history.](https://gshow.globo.com/tv/mais-voce/episodio/2024/03/05/videos-do-episodio-de-mais-voce-de-terca-feira-5-de-marco-de-2024.ghtml) <!-- global-event:247 -->
-- **March 27**: [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00) <!-- global-event:249 -->
+- **March 27**: [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00) [D-Stroyer founded Hardfall.](https://r.shotgun.live/en/artists/dstroyerofficial) Jumpstyle Brasil’s community account describes Hardfall as a home for Brazilian jumpers, from Fireborn Squad’s appearances at its events to this recording and release. <!-- global-event:249 -->
 - **April**: New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood. <!-- global-event:250 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era

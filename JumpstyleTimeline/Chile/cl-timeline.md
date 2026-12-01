@@ -1171,11 +1171,12 @@
 
 #### 2023
 
-- **February**: In April, Mreaggle, Dourado, Matrix and Grilox visit Chile for the Hardstyle Mafia festival, and meet Lauth for a meeting in Santiago. Mreaggle reaches the new generation around October to November 2023. The community reunites soon after Mreaggle makes a compilation of old-generation jumpers and the new generation he found on TikTok under the influence of Yabujincore and RomancePlanet. Old-school jumpers join the community. A meeting takes place at Ibirapuera in November 2023, the jumpers are wearing the Topper Dominator boot, where the manufacturer itself encouraged the scene on its Instagram. Digital influencers and dancers such as Elvis Bugalu and Danshaper are part of the new generation of Brazilian jumpers. <!-- global-event:241 -->
+- **During 2023**: [In April, Mreaggle, Dourado, Matrix and Grilox visit Lauth and the Chilean Jumpstyle community in Santiago and attend the Hardstyle Mafia festival.](https://www.youtube.com/watch?v=qIDjtFbCHcI) In October and November, Mreaggle reconnects with older Brazilian jumpers and reaches new dancers through TikTok. A November gathering at Ibirapuera includes jumpers wearing Topper Dominator boots, and Topper shares the scene on Instagram. Elvis Bugalu and Danshaper are among the new generation. [Mreaggle’s November 7 upload shows him and Dourado dancing at Ibirapuera.](https://www.youtube.com/watch?v=Y6qgEudHF3k) [He publishes a São Paulo meeting film on December 11.](https://www.youtube.com/watch?v=cmXQXVyan1E) <!-- global-event:241 -->
 
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

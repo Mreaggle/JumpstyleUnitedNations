@@ -1243,7 +1243,7 @@
 
 #### 2007
 
-- **March**: [One of the most famous Duo Jump's videos, is released to promote belgian-jumpstyle.com. It is already possible to see hardjump moves being performed.](https://youtu.be/IUbh_FCo8QU?si=Fs3egYB4yKgmQ5Rb) <!-- global-event:068 -->
+- **January 14 (upload)**: [Pierre-Yves Orban publishes a Jumpstyle duo filmed in Jodoigne for Belgian-Jumpstyle.com.](https://www.youtube.com/watch?v=IUbh_FCo8QU) The footage shows synchronized steps and sequences associated with early Hardjump. <!-- global-event:068 -->
 - **March**: [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) [Finnish chart entry, July 2007.](https://acharts.co/finland_singles_top_20/2007/30) <!-- global-event:069 -->
 - **June**: [The two-disc "Belgian Jumpstyle Top 100" compilation is released on June 11, preserving a broad commercial canon that includes Coone, Mark With A K, Jeckyll & Hyde, Binum and many other Belgian-scene artists.](https://www.ultratop.be/nl/compilation/11a12/Belgian-Jumpstyle-Top-100) <!-- global-event:076 -->
 - **June**: [Dutch technology press describes teenagers filling YouTube with Jumpstyle videos and traces the craze spreading from Flanders and the southern Netherlands since 2005.](https://www.emerce.nl/nieuws/jumpende-pubers-vullen-youtube) <!-- global-event:077 -->
@@ -1291,11 +1291,16 @@
 
 #### 2022
 
+- **August 6**: [Complexe Cap’tain in La Glanerie, Belgium, hosts Jumpstyle Is My Style.](https://www.cap-tain.com/album/jumpstyle-my-style) [The club’s aftermovie credits Post Neo.](https://www.youtube.com/watch?v=U9U-_wg6vkc) [Organizer Snak’e documents sets for Oldschool Jumpstyle, Hardjump and Ownstyle, followed by battles.](https://www.youtube.com/watch?v=J29T8B9Id0A) [Snak’e, Edx and Covin also appear in the credited cast of (LA)HORDE’s “To Da Bone”.](https://www.dance-muenchen.de/de/produktionen/the-master-s-tools) <!-- global-event:445 -->
 - **September 24**: [Flashback Festival expands to three Belgian areas dedicated to Jump & Tek, Hardstyle and Hardcore, formalizing the historical branches of the harder-dance audience in one event.](https://www.bassevents.be/tags/flashback-festival) <!-- global-event:238 -->
 
 #### 2023
 
 - **May 13**: [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival) <!-- global-event:243 -->
+
+#### 2024
+
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
@@ -1307,5 +1312,6 @@
 #### 2026
 
 - **January**: [Da Rick officially revives Jumper Records in Belgium with new releases, events and an active catalogue, reconnecting the label that helped name the sound in 1997 with a new global audience.](https://www.jumperrecords.com/) <!-- global-event:269 -->
+- **September 19**: [Complexe Cap’tain hosts Let’s Jump in La Glanerie, Belgium.](https://www.cap-tain.com/album/lets-jump) [The club’s aftermovie documents an international Jumpstyle group and a bill featuring Papi Jumper, K-Style, Ronald-V and Loïc D.](https://www.youtube.com/watch?v=niiKPgZOAQE) The community account identifies the performing group as French Jumpstyle, led by Snak’e. <!-- global-event:448 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

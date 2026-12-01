@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-01",
   "sources": [
     {
       "id": "jumper-records",
@@ -594,7 +594,10 @@
       "language": "en",
       "countries": ["DE"],
       "status": "supported",
-      "url": "https://www.youtube.com/watch?v=J3vQS_kBNeQ"
+      "url": "https://www.youtube.com/watch?v=J3vQS_kBNeQ",
+      "recordIds": ["150"],
+      "uploadDate": "2010-01-14",
+      "accessDate": "2026-12-01"
     },
     {
       "id": "sven-l-show-weekend-big-jumpaz",
@@ -658,7 +661,10 @@
       "language": "en",
       "countries": ["DE"],
       "status": "supported",
-      "url": "https://www.youtube.com/watch?v=iWRolPgp9JY"
+      "url": "https://www.youtube.com/watch?v=iWRolPgp9JY",
+      "recordIds": ["131"],
+      "uploadDate": "2009-11-04",
+      "accessDate": "2026-12-01"
     },
     {
       "id": "italobrothers-stamp-on-the-ground-2009",
@@ -3982,6 +3988,611 @@
       "recordIds": ["434"],
       "accessDate": "2026-11-30",
       "notes": "The track linked from the PlixSend Andorre log credits Jakarta and Mondotek and lists the 2009 Jumpstyle compilation. The station appeared once in the track's rolling airplay summary on the access date."
+    },
+    {
+      "id": "belgian-jumpstyle-jodoigne-duo-2007",
+      "type": "original-video",
+      "language": "fr",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=IUbh_FCo8QU",
+      "recordIds": [
+        "068"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2007-01-14",
+      "notes": "Pierre-Yves Orban identifies Jodoigne and Belgian-Jumpstyle.com. The platform dates the upload to January 14."
+    },
+    {
+      "id": "2fast2jump-opperjumper-energy-vinnie",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=_4bX5LyC6vw",
+      "recordIds": [
+        "079"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2007-04-23",
+      "notes": "Bastiaan Verloop names the three dancers in the public video title."
+    },
+    {
+      "id": "jumplycan-the-art-of-hard",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uXY-l65sAGg",
+      "recordIds": [
+        "150"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2010-01-15",
+      "notes": "JumpLycan credits The Big Jumpaz and labels this the second compilation."
+    },
+    {
+      "id": "dourado-mreaggle-duo-2016",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=MArwp4kVcSc",
+      "recordIds": [
+        "211"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2016-09",
+      "uploadDate": "2016-10-17",
+      "notes": "The upload is described as the second joint film. The September return comes from the community account, separately from the upload date."
+    },
+    {
+      "id": "dourado-sao-paulo-international-meeting-2019",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=e0u42NteZmc",
+      "recordIds": [
+        "225"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2019-12-08",
+      "uploadDate": "2019-12-10"
+    },
+    {
+      "id": "mreaggle-chile-2023",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BR",
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=qIDjtFbCHcI",
+      "recordIds": [
+        "241"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2023-04",
+      "uploadDate": "2023-05-02"
+    },
+    {
+      "id": "mreaggle-dourado-ibirapuera-2023",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Y6qgEudHF3k",
+      "recordIds": [
+        "241"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2023-11-07",
+      "notes": "The title identifies Ibirapuera Park and the description identifies Mreaggle and Dourado."
+    },
+    {
+      "id": "mreaggle-sao-paulo-meeting-2023",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cmXQXVyan1E",
+      "recordIds": [
+        "241"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2023-12-11",
+      "notes": "The title identifies a São Paulo meeting in 2023. The date of the meeting is not stated."
+    },
+    {
+      "id": "d-stroyer-hardfall-founder-shotgun",
+      "type": "artist-profile",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://r.shotgun.live/en/artists/dstroyerofficial",
+      "recordIds": [
+        "249",
+        "438",
+        "440",
+        "441",
+        "443"
+      ],
+      "accessDate": "2026-12-01",
+      "notes": "D-Stroyer’s artist profile identifies him as the founder and organizer of Hardfall."
+    },
+    {
+      "id": "hardfall-tenth-anniversary-programme-2026",
+      "type": "official-event-listing",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://www.sympla.com.br/evento/hardfall-10-anos-aprs-d-sturb/3521909",
+      "recordIds": [
+        "249"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2026-09-11",
+      "notes": "The promoter lists the 10th anniversary edition in São Paulo with D-Sturb and D-Stroyer. This citation documents the series’ continuity."
+    },
+    {
+      "id": "different92-mixed-dance-compilation",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "GLOBAL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=aja2Wlp9OD0",
+      "recordIds": [
+        "435"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2009-07-08",
+      "notes": "The uploader describes copying a video from VK. The original authorship and filming date are unknown."
+    },
+    {
+      "id": "kevin-f-hardjump-tjp",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "GLOBAL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=yPjk-wJjEXU",
+      "recordIds": [
+        "436"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2012-08-19"
+    },
+    {
+      "id": "jumpstyletv-international-compilation",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "GLOBAL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Guxf_Tjqg70",
+      "recordIds": [
+        "437"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2014-04-12"
+    },
+    {
+      "id": "hardfall-neon-dourado-mreaggle",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=2G479fRckUs",
+      "recordIds": [
+        "438"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-02-17",
+      "uploadDate": "2017-02-20",
+      "notes": "The original participant video identifies the duo and Hardfall. The community account identifies this as the Neon edition."
+    },
+    {
+      "id": "mreaggle-second-sao-paulo-meeting-2017",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=rsyDN7smoAY",
+      "recordIds": [
+        "439"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-04-15",
+      "uploadDate": "2017-04-26"
+    },
+    {
+      "id": "hardfall-festival-fbs-june-2017",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=_fpPZotcdV8",
+      "recordIds": [
+        "440"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-06-09",
+      "uploadDate": "2017-06-11"
+    },
+    {
+      "id": "hardfall-festival-2017-beat-for-beat",
+      "type": "contemporary-press",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://beatforbeat.com.br/site/hardfall-festival-2017/",
+      "recordIds": [
+        "440"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-06-09",
+      "notes": "The same-day preview names Estação Marquês and identifies Wildstylez and Villain in the bill."
+    },
+    {
+      "id": "hardfall-horror-show-fbs-2017",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mbYB6EHc14I",
+      "recordIds": [
+        "441"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-10-06",
+      "uploadDate": "2017-10-08"
+    },
+    {
+      "id": "hardfall-horror-show-2017-ticketing",
+      "type": "official-event-listing",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "verified",
+      "url": "https://www.sympla.com.br/evento/lgc/177582",
+      "recordIds": [
+        "441"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-10-06",
+      "notes": "Hardfall’s listing identifies Fabrique Club in São Paulo and preserves the event artwork."
+    },
+    {
+      "id": "hardfall-horror-show-2017-playbpm",
+      "type": "contemporary-press",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://playbpm.com.br/noticias/18443-2/",
+      "recordIds": [
+        "441"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-10-06",
+      "notes": "The published preview supplies the advertised line-up."
+    },
+    {
+      "id": "dourado-december-meeting-2017",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vrxb8yzemWY",
+      "recordIds": [
+        "442"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2017-12-16",
+      "uploadDate": "2018-04-03"
+    },
+    {
+      "id": "hardfall-this-is-madness-fbs-2018",
+      "type": "original-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lbjpc31lILE",
+      "recordIds": [
+        "443"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2018-04-14",
+      "uploadDate": "2018-04-16",
+      "notes": "Dourado’s title and description identify the Hardfall edition and event date. Jumpstyle Brasil’s community account confirms the team and Sickddellz."
+    },
+    {
+      "id": "sickddellz-d-stroyer-sao-paulo-april-2018",
+      "type": "concert-listing",
+      "language": "en",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.concertarchives.org/concerts/sickddellz-d-stroyer",
+      "recordIds": [
+        "443"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2018-04-14",
+      "notes": "Lists both artists in São Paulo on that date. Its event label differs from the participant video, which supplies the Hardfall name."
+    },
+    {
+      "id": "french-jumpstyle-lille-2020",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "FR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uuZ9QjohWKA",
+      "recordIds": [
+        "444"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2020-09-12",
+      "notes": "Snak’e identifies Lille and names the cast. The date is the upload date."
+    },
+    {
+      "id": "snak-e-french-jumpstyle-video-archive",
+      "type": "official-channel",
+      "language": "en",
+      "countries": [
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/@SnakeJumpstyle/videos",
+      "recordIds": [
+        "444",
+        "445",
+        "447",
+        "448"
+      ],
+      "accessDate": "2026-12-01"
+    },
+    {
+      "id": "captain-2022-jumpstyle-is-my-style",
+      "type": "official-video",
+      "language": "fr",
+      "countries": [
+        "BE",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=U9U-_wg6vkc",
+      "recordIds": [
+        "445"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2022-08-06",
+      "uploadDate": "2022-08-22"
+    },
+    {
+      "id": "snak-e-captain-jumpstyle-is-my-style-2022",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "BE",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=J29T8B9Id0A",
+      "recordIds": [
+        "445"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2022-08-06",
+      "uploadDate": "2022-08-26",
+      "notes": "Organizer Snak’e names Post Neo, the dancers, and the sequence of performances and battles."
+    },
+    {
+      "id": "captain-jumpstyle-is-my-style-2022-album",
+      "type": "official-event-gallery",
+      "language": "fr",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.cap-tain.com/album/jumpstyle-my-style",
+      "recordIds": [
+        "445"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2022-08-06"
+    },
+    {
+      "id": "dance-munich-to-da-bone-cast",
+      "type": "official-programme",
+      "language": "de",
+      "countries": [
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.dance-muenchen.de/de/produktionen/the-master-s-tools",
+      "recordIds": [
+        "445"
+      ],
+      "accessDate": "2026-12-01",
+      "notes": "The To Da Bone credits include Covin, Edx and Snak’e, named in the 2022 Cap’tain account."
+    },
+    {
+      "id": "adt-kajtek-wedding-performance",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=_s2jMzIqku0",
+      "recordIds": [
+        "446"
+      ],
+      "accessDate": "2026-12-01",
+      "uploadDate": "2023-06-10",
+      "notes": "The team credits the dancers and Xardas as camera operator, without dating the wedding in the description."
+    },
+    {
+      "id": "captain-2024-jumpstyle-is-my-style",
+      "type": "official-video",
+      "language": "fr",
+      "countries": [
+        "BE",
+        "FR",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=FRzMxPJJ_iU",
+      "recordIds": [
+        "447"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2024-08-10",
+      "uploadDate": "2024-09-10"
+    },
+    {
+      "id": "snak-e-captain-jumpstyle-is-my-style-2024",
+      "type": "official-video",
+      "language": "en",
+      "countries": [
+        "BE",
+        "FR",
+        "PL",
+        "CL"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=M0Bq6WZTwrE",
+      "recordIds": [
+        "447"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2024-08-10",
+      "uploadDate": "2024-09-24",
+      "notes": "Organizer Snak’e names the participating dancers, including Phantom, Philip, Lauth and Magali."
+    },
+    {
+      "id": "captain-jumpstyle-is-my-style-2024-album",
+      "type": "official-event-gallery",
+      "language": "fr",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.cap-tain.com/album/jumpstyle-my-style-1",
+      "recordIds": [
+        "447"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2024-08-10"
+    },
+    {
+      "id": "serendipity-to-da-bone-cast",
+      "type": "official-programme",
+      "language": "en",
+      "countries": [
+        "FR",
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://archive2024.serendipityartsfestival.com/programmes/to-da-bone",
+      "recordIds": [
+        "447"
+      ],
+      "accessDate": "2026-12-01",
+      "notes": "The festival’s To Da Bone cast includes Magali Casters and Snak’e."
+    },
+    {
+      "id": "captain-lets-jump-2026-aftermovie",
+      "type": "official-video",
+      "language": "fr",
+      "countries": [
+        "BE",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=niiKPgZOAQE",
+      "recordIds": [
+        "448"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2026-09-19",
+      "uploadDate": "2026-10-12",
+      "notes": "The club names DJs and credits the dancers collectively. The community account identifies French Jumpstyle and Snak’e as its lead."
+    },
+    {
+      "id": "captain-lets-jump-2026-album",
+      "type": "official-event-gallery",
+      "language": "fr",
+      "countries": [
+        "BE"
+      ],
+      "status": "verified",
+      "url": "https://www.cap-tain.com/album/lets-jump",
+      "recordIds": [
+        "448"
+      ],
+      "accessDate": "2026-12-01",
+      "eventDate": "2026-09-19"
+    },
+    {
+      "id": "myotis-hardfall-neon-contest-mix",
+      "type": "contemporary-participant-audio",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.mixcloud.com/myotis/hardfall-contest-20-myotis/",
+      "recordIds": [
+        "438"
+      ],
+      "eventDate": "2017-02-17",
+      "accessDate": "2026-12-01",
+      "notes": "Myotis’s contest submission names Hardfall Neon and February 17. Its cover preserves the event artwork."
     }
   ]
 }

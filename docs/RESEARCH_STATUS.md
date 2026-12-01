@@ -1,6 +1,6 @@
 # Research Status
 
-Last reviewed: 2026-11-30
+Last reviewed: 2026-12-01
 
 ## Continental research checklist
 
@@ -14,6 +14,22 @@ Last reviewed: 2026-11-30
 - [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
+
+## Dance video review
+
+Records 435–448 add films of meetings, club events and performances. The
+Hardfall footage shows Fireborn Squad dancers at the Neon edition, the June
+festival and Horror Show in 2017, and This Is Madness in 2018. The 2022 and
+2024 Cap’tain entries compare the venue films with organizer Snak’e’s casts.
+The Cap’tain aftermovie for 2026 credits the dancers collectively, and the
+community account identifies French Jumpstyle.
+
+The upload date of the Jodoigne duo (068) is January 14, 2007. The old
+2Fast2Jump citation (079) pointed to Gabber Piet, so the record now uses
+Bastiaan Verloop’s April 23 upload and is assigned to the Netherlands.
+The return of Mreaggle and Dourado (211) moves from January to September 2016
+on their community account. The archive retains each existing record ID.
+The Chile trip film supports the existing 2023 account (241).
 
 ## Belgian fieldwork and 2026 releases
 
