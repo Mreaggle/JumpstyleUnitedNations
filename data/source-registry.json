@@ -4593,6 +4593,102 @@
       "eventDate": "2017-02-17",
       "accessDate": "2026-12-01",
       "notes": "Myotis’s contest submission names Hardfall Neon and February 17. Its cover preserves the event artwork."
+    },
+    {
+      "id": "gijohnnyk-jumpstyle-kosovo-november-2009",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "XK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FwjHbZNALHA",
+      "recordIds": [
+        "449"
+      ],
+      "uploadDate": "2009-11-20",
+      "accessDate": "2026-12-01",
+      "notes": "The uploader names Kosovo and Jumpstyle in the title. The filming day and town are not stated."
+    },
+    {
+      "id": "gijohnnyk-jumpstyle-kosovo-december-24-2009",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "XK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=9S-ziVKcRAg",
+      "recordIds": [
+        "449"
+      ],
+      "uploadDate": "2009-12-24",
+      "accessDate": "2026-12-01",
+      "notes": "The original description identifies Kosovo."
+    },
+    {
+      "id": "gijohnnyk-jumpstyle-kosovo-december-31-2009",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "XK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=N1IrBqpKuqc",
+      "recordIds": [
+        "449"
+      ],
+      "uploadDate": "2009-12-31",
+      "accessDate": "2026-12-01",
+      "notes": "The original description identifies Kosovo."
+    },
+    {
+      "id": "sheva-trip-to-montenegro-2010",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "ME"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=YBTEHs51ZCc",
+      "recordIds": [
+        "450"
+      ],
+      "uploadDate": "2010-08-27",
+      "accessDate": "2026-12-01",
+      "notes": "SheVa identifies Montenegro in the title and describes visiting the country."
+    },
+    {
+      "id": "sheva-wsjl-montenegro-2012",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "ME"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=7UvqVrJjwqQ",
+      "recordIds": [
+        "451"
+      ],
+      "uploadDate": "2012-06-06",
+      "accessDate": "2026-12-01",
+      "notes": "The dancer identifies the mountains in Montenegro as the filming location."
+    },
+    {
+      "id": "sheva-fair-jumpstyle-league-montenegro-2012",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "ME"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Z9CIyIfFoj4",
+      "recordIds": [
+        "452"
+      ],
+      "uploadDate": "2012-10-15",
+      "accessDate": "2026-12-01",
+      "notes": "The dancer describes filming in Montenegro in the summer of 2012 and supplies music credits."
     }
   ]
 }

@@ -431,6 +431,8 @@ Add your Nation's information.
   - [ItaloBrothers release `Stamp on the Ground` through Zooland Records. Its title, choreography and repeated stamping refrain give Jumpstyle-adjacent movement a durable international pop-culture reference.](https://music.apple.com/ch/album/stamp-on-the-ground/328826869)
 - **October**:
   - [The Russian Jump League (RJL) is formed, bringing a new level of competition to the scene.](https://www.youtube.com/watch?v=lgNqkkIu8iE)
+- **November–December (uploads)**:
+  - [GIJohnnyK posts a Jumpstyle clip from Kosovo on November 20, using “ArmyStyle” in the title.](https://www.youtube.com/watch?v=FwjHbZNALHA) The same account identifies Kosovo in the descriptions of [a December 24 upload](https://www.youtube.com/watch?v=9S-ziVKcRAg) and [a December 31 upload](https://www.youtube.com/watch?v=N1IrBqpKuqc). The uploads document dance footage from his time in Kosovo in 2009. <!-- jun-event:449 -->
 - **November 28**:
   - [Gliwice hosts its third regional Polish Jump Meeting, preserved in the multilingual event archive at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/925-3rd-regional-jumpmeeting-in-gliwice-pl-28th-november-2009.html)
 - **December 26 (forum post)**:
@@ -481,6 +483,8 @@ Add your Nation's information.
   - [IsMusicfromDance posts a Jumpstyle video titled 2Fast2Jump Denmark — JumpingMathii, 1 Year in Jumpstyle.](https://www.youtube.com/watch?v=Z7sXGQlc0qk) The country and dancer are identified in the title. <!-- jun-event:397 -->
 - **August 23 (upload)**:
   - [A dancer identifies Honduras in the title and description of his first Jumpstyle video.](https://www.youtube.com/watch?v=vdYv55r0A74) <!-- jun-event:342 -->
+- **August 27 (upload)**:
+  - [SheVa publishes “Trip to Europe: Montenegro (Part 1)”.](https://www.youtube.com/watch?v=YBTEHs51ZCc) In the description he identifies Montenegro as the filming location and greets his One Style Brothers teammates. August 27 is the publication date. <!-- jun-event:450 -->
 - **October 9 (upload)**:
   - [SCARR uploads This is SCARR — Jumpstyle from Denmark/Danmark. The dancer’s description identifies Kokkedal and Nivå as the filming locations.](https://www.youtube.com/watch?v=oL8bBkA9Vxk) <!-- jun-event:398 -->
 - **October 10**:
@@ -573,6 +577,8 @@ Add your Nation's information.
   - Public archives preserve Yabujin dancing before his later music career through [two Shuffle recordings](https://www.youtube.com/watch?v=TVBpISwCHlw) ([second recording](https://www.youtube.com/watch?v=HDCxKakMW0Y)) and a [Jumpstyle archive](https://www.youtube.com/watch?v=1MNDsM9RzQM).
 - **April 15 (league end)**:
   - [The 2011/12 World JumpStyle League awards the solo title to Joey and DuoJump to Quatre and Stumz.](https://jumpstylers.ru/jumpstyle-league-winners.html) [DuoJump final.](https://www.youtube.com/watch?v=OSIeoaq_6m0) <!-- jun-event:308 -->
+- **June 6 (upload)**:
+  - [SheVa uploads his Group 16 entry for the World Summer JumpStyle League (WSJL).](https://www.youtube.com/watch?v=7UvqVrJjwqQ) He says he filmed the dance in Montenegro's mountains. [The organizer's archive dates the league from June 1 to October 1.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- jun-event:451 -->
 - **June 14 (publication)**:
   - [Kendall Montenegro publishes the first part of a Jumpstyle tutorial labelled Costa Rica.](https://www.youtube.com/watch?v=OdgFSMrXolg) <!-- jun-event:352 -->
 - **July 10**:
@@ -591,6 +597,8 @@ Add your Nation's information.
   - [The Russian Summer JumpStyle League runs from May 1 to August 27 and names BioUniT the HardFreeStyle champion, T.o.x.i.c the SideJump champion, and JW and SheVa the Random Feat winners.](https://jumpstylers.ru/jumpstyle-league-winners.html) [HardFreeStyle final.](https://www.youtube.com/watch?v=wJPJQa6rucY) [Random Feat final.](https://www.youtube.com/watch?v=h6rw2JqPMRg) <!-- jun-event:309 -->
 - **October 1 (league end)**:
   - [JumpStylers.ru records Vanito as solo champion of the World Summer JumpStyle League, which ran from June 1 to October 1.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- jun-event:310 -->
+- **October 15 (upload)**:
+  - [SheVa publishes his third group-stage entry for The Fair Jumpstyle League.](https://www.youtube.com/watch?v=Z9CIyIfFoj4) His description places the filming in Montenegro's mountains in the summer of 2012 and lists three tracks, including Andrew Rayel's remix of Bobina's “The Space Track”. <!-- jun-event:452 -->
 - **October 28 (upload)**:
   - [WianekJumper's video shows a large multijump at the seventh national Jumpstyle meeting in Kraków. October 28 is the 2012 upload date; the film's metadata does not give a separate meeting date.](https://www.youtube.com/watch?v=odfmHe2-_Mo) <!-- jun-event:182 -->
 - **November 13**:

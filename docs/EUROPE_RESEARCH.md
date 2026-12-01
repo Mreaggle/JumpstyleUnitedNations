@@ -185,3 +185,58 @@ The radio sweep returned 433 daily logs with tracks from 62 stations across 14 e
 - **Albania.** PLIPKI Records’ event listing dates I Hate Models’ Tirana set to February 20, 2026. An attendee uploaded the closing track, whose title remains unidentified in the sources checked. The municipality of Berat describes a June 2018 sports event in which the Lushnjë group named “Jump Style” accompanied an aerobics performance. The Albanian Gymnastics Federation lists the association in its 2020 assembly report. Neither source identifies the electronic dance style. [Tirana programme](https://ra.co/events/2287166) · [Closing clip](https://www.youtube.com/watch?v=fquCll0ZcsY) · [Berat event report](https://bashkiaberat.gov.al/jeta-sportive-e-nje-qyteti/) · [Gymnastics Federation assembly](https://gjimnastika.al/2020/12/29/asamblea-e-pergjithshme-zgjedhore-e-fshgj/)
 - **San Marino.** Rai preserves Molella and Maxè performing “Fever” in the 2026 San Marino Song Contest. The programme gives a local performance date and a specific song. The artist and programme sources checked supplied no Jumpstyle link to the performance. [RaiPlay performance](https://www.raiplay.it/video/2026/03/Molella-feat-Maxe---Fever---San-Marino-Song-Contest-2026-3978209f-3a23-4f4c-a96b-2a13b69ce026.html)
 - **Armenia.** The Fondation Cartier programme credits Armenia for Saudaá Group’s “Orgue-Paysage” and describes “Keep Calm and Listen to Hardstyle” as a separate programme led by (LA)HORDE. The catalogue does not establish Armenian participation in the Jumpstyle production. [Fondation Cartier programme](https://medias.fondationcartier.com/fondation/documents/press/DP_US_BD.pdf#page=18)
+
+## December 1 follow-up on the remaining 16 entries
+
+This pass searched all 16 entries with 143 YouTube queries covering long-form
+videos and Shorts. Queries combined local names, aliases, dance terminology,
+clubs and named artists. For the country matches, channel searches and watch
+pages supplied full descriptions and publication dates. Venue programmes,
+local reports and uploaded DJ footage were checked alongside the video searches.
+
+### Checklist
+
+- [x] Reconcile the 16 entries with the archive and revisit all of them.
+- [x] Cross-check video descriptions, publication dates and local attribution.
+- [x] Follow the original channels for additional films in Kosovo and Montenegro.
+- [x] Update the Global Timeline and national archives with supported records.
+- [x] Record the open leads for the 14 entries still awaiting evidence.
+
+| Scope | Documented before | Documented after | In queue |
+| --- | ---: | ---: | ---: |
+| European countries, including Cyprus and Kosovo | 38 / 46 | 40 / 46 | 6 |
+| Territories | 0 / 7 | 0 / 7 | 7 |
+| Supplementary entries | 4 / 5 | 4 / 5 | 1 |
+
+### First records
+
+| Entry | New records | Evidence |
+| --- | ---: | --- |
+| Kosovo | 1 | GIJohnnyK identifies Kosovo in three uploads from November and December 2009. The dates refer to publication. [November 20](https://www.youtube.com/watch?v=FwjHbZNALHA) · [December 24](https://www.youtube.com/watch?v=9S-ziVKcRAg) · [December 31](https://www.youtube.com/watch?v=N1IrBqpKuqc) · [Record 449](https://jumpstyle.com.br/JUN/#jun-record-449) |
+| Montenegro | 3 | The dancer SheVa names Montenegro in his 2010 trip film and identifies the country's mountains in two filmed league entries published in 2012. [Trip film](https://www.youtube.com/watch?v=YBTEHs51ZCc) · [WSJL Group 16](https://www.youtube.com/watch?v=7UvqVrJjwqQ) · [The Fair Jumpstyle League](https://www.youtube.com/watch?v=Z9CIyIfFoj4) · [Montenegro timeline](../JumpstyleTimeline/Montenegro/me-timeline.md) |
+
+The Kosovo searches also recovered an audience film titled “Vieze Asbak @
+Euphoria Prishtina”. The organizer lists the artist at AMC Hall on April 17,
+2026. The excerpts checked supplied no verifiable Jumpstyle track credits.
+“KOSOVO BOOTLEG” is a separate music lead. The title supplies a place name,
+and the upload gives no evidence of local production or performance.
+[Audience film](https://www.youtube.com/watch?v=yA2QF73OBjI) · [Euphoria programme](https://ra.co/events/2370509) · [Bootleg upload](https://www.youtube.com/watch?v=Z650A5x-PbE)
+
+### Entries still awaiting evidence
+
+| Entry | Search focus and result |
+| --- | --- |
+| Albania | Tirana and Durrës searches covered dance terms in Albanian, music releases and club clips. A follower's film documents the closing track of I Hate Models’ set in Tirana. The recording remains unidentified. [Set excerpt](https://www.youtube.com/watch?v=fquCll0ZcsY) · [Promoter listing](https://ra.co/events/2287166) |
+| Cyprus | Checked The Castle Club’s own channel, searches for individual songs in Ayia Napa and local dance-education sources. The 2011 Alex Kidd film gives an event date and venue. Its track identities remain open. [Club film](https://www.youtube.com/watch?v=8R5qDpmuzSE) · [University of Cyprus dance competition](https://www.ucy.ac.cy/frml/street-dance-and-contemporary-dance-competition-set-to-french-rap-and-funk-music/?lang=en) |
+| Liechtenstein | Checked Vaduz, Schaan, Balzers and Triesen dance searches and regional DJ catalogues. “Bergfeuer” uses Liechtenstein imagery and is labelled as Hardstyle, punk, Hardcore and metal. The listing supplies no local production or performance. [Tanzclub Liechtenstein](https://www.tcl.li/street-dance) · [Artist’s release listing](https://audiomack.com/dj-seb/song/bergfeuer) |
+| Monaco | Checked Monte-Carlo dance, live mixes and DJ programmes. Jimmy’z 2026 announcement identifies its electro, rap and disco bookings. The names and recordings checked supplied no Jumpstyle evidence. [Venue season announcement](https://fr.montecarlosbm-corporate.com/wp-content/uploads/2026/04/mcsbm-flash-info-jimmyz-monte-carlo-2026.pdf) |
+| San Marino | Checked DJ-producer finals and dance footage for Dogana and Serravalle. The 2022 Tour Music Fest film identifies the event and venue. The programme and footage metadata supply no Jumpstyle track credit. [Organiser’s film](https://www.youtube.com/watch?v=TUeRU39Gq8E) |
+| Vatican City | Checked St Peter’s Square and DJ-performance searches. Vatican News places the youth jubilee with Padre Guilherme in Košice, Slovakia. The pope appeared by video. [Vatican News report](https://www.vaticannews.va/en/pope/news/2025-11/pope-leo-young-people-slovakia-kosice-bridge-builders.html) |
+| Åland Islands | Checked Mariehamn and Finnish and Swedish spellings, the Monday Bar cruise and local dance. The available sources for the cruise still leave Coone’s track selection open. “Hardstyle Fish” is documented as a separate performance. A Jumpstyle connection remains open. [Cruise programme](https://partyflock.nl/party/423702:Monday-Bar) · [Dance project](https://imagininggodzilla.fi/ragnar-elnyg/) |
+| Faroe Islands | Used Faroese and Danish place and dance terms. The G! Festival report names DJ 2xSlay and Trygvi and describes the latter’s remixes of Faroese songs. No Jumpstyle attribution surfaced in the material checked. [Festival report](https://www.eyp.fo/elektroniskur-veitsluromur-a-g/) |
+| Gibraltar | Checked dance shows and local DJ programmes, including the Tourist Board’s 2026 on-street series. The announcement names DJ Nate and the site of the performance. It supplies no track credit. [Tourist Board announcement](https://www.gibraltar.gov.gi/press-releases/gibraltar-tourist-board-launches-on-street-entertainment-initiative-5842026-12230) |
+| Guernsey | Checked video searches, dance festivals and DJ lineups. The 2026 Let’s Dance account includes a general street dance session. The programme evidence checked did not identify Jumpstyle. [Event account](https://guernseypress.com/news/2026/03/11/lets-dance-from-ballroom-to-bhangra) |
+| Isle of Man | The Onchan “Go Hard Or Go Home” listing provides a lineup, with no identified Jumpstyle track. A June 2025 Isle of Man TT short credits Jumpstyle in its title as music for a motor-racing edit. The upload supplies no local DJ, music producer or dance event. [Onchan listing](https://www.manxlife.im/events/end-presents-go-hard-or-go-home-x-double-trouble-x-hd-soundz) · [TT edit](https://www.youtube.com/watch?v=9NOfn5Urfj8) |
+| Jersey | Checked St Helier, Trinity and Channel Islands variants, plus Jersey Live and Weekender coverage. The festival entries reviewed named local and visiting electronic artists. No dated Jumpstyle appearance surfaced. [Contemporary festival retrospective](https://www.bailiwickexpress.com/news/jersey-live-13-years-13-videos/) |
+| Svalbard and Jan Mayen | Checked Longyearbyen, Barentsburg, Spitsbergen and Jan Mayen. DJ Falk dates his Arctic Dance Experience concept at Huset to 1996 and describes it as trance/dance. Contemporary Longyearbyen dance listings supplied no Jumpstyle indication. [Artist account](https://dj-falk.wixsite.com/djfalkofficial/info) · [Local studio programme](https://www.soulpeakstudio.com/events-workshops/conscious-dance-event) |
+| Armenia | Checked Armenian, Russian and English dance and release searches, alongside electronic programmes. The 2026 HORIZON listing identifies the Garni Temple show and Stephan Bodzin. The catalogue and searches supplied no dated local Jumpstyle evidence. [Promoter listing](https://ra.co/events/2485524) |
