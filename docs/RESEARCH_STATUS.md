@@ -1,6 +1,6 @@
 # Research Status
 
-Last reviewed: 2026-12-01
+Last reviewed: 2026-12-02
 
 ## Continental research checklist
 
@@ -11,6 +11,7 @@ Last reviewed: 2026-12-01
 - [x] Europe, fourth follow-up on all 17 entries in the queue. A dated broadcast is Andorra's first record. [Broadcast and remaining leads](EUROPE_RESEARCH.md#follow-up-on-the-remaining-17-entries)
 - [x] Europe, fifth follow-up on the 16 pending entries. Checked additional radio logs, regional charts and competition entries. The cruise programme locates Coone’s stage in Mariehamn during the port stop. The set’s tracklist is still open. [Sources and results](EUROPE_RESEARCH.md#follow-up-on-the-remaining-16-entries)
 - [x] Europe, December 1 follow-up on the 16 pending entries. Kosovo and Montenegro gain their first records. [Results and remaining leads](EUROPE_RESEARCH.md#december-1-follow-up-on-the-remaining-16-entries)
+- [x] Europe, December 2 follow-up on all 14 pending entries. Reviewed 567 daily radio logs and cross-checked club listings, festival programmes and release credits. The Monaco broadcast and the 2008 Åland club listing remain leads. [Sources by entry](EUROPE_RESEARCH.md#december-2-follow-up-on-the-remaining-14-entries)
 - [ ] Europe, a record in each country. The European scope has 40 of 46 countries documented. Six countries, seven territories and one supplementary entry await evidence.
 - [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
