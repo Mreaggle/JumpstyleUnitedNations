@@ -115,3 +115,28 @@ supplies no new geographic credit for the production. [UK tryout](https://www.yo
 - **Central America (2)** — BZ, SV
 - **Caribbean (23)** — AG, AI, BL, BQ, BS, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
 - **North America (3)** — GL, PM, UM
+
+## December 2 follow-up on the remaining 31 entries
+
+- [x] Screened all 31 entries for dance. The first sweep ran 137 YouTube searches using cities, local names, demonyms, and terms such as *bailando*, *danse*, *Hard Jump* and *Jumping Is Not a Crime*. Of these, 130 returned video results, five returned no videos and two could not be parsed.
+- [x] Followed uploader credits, crew names, venue names and related footage. Searching the Teckrist crew by name recovered the Multiplaza film. A separate search for historic Salvadoran Electro crews recovered the Electro Street duo.
+- [x] Reviewed original footage and checked geography, upload dates and event dates. Embedded the four videos and added NotiCel’s supplied concert photograph.
+- [x] Checked the music leads. The radio sweep covered 1,322 daily playlists where available, across 29 initially pending entries.
+- [ ] Establish records for the 28 entries still in the queue.
+
+| Country or territory | New dance records | Total records in the country archive | Evidence |
+| --- | ---: | ---: | --- |
+| Bolivia (BO) | 1 | 1 | Roly Canido’s 2009 upload identifies Santa Cruz, Bolivia. The film credits Juan Pablo in its Jumpstyle segment, with both solo and duo practice. [Record 461](https://jumpstyle.com.br/JUN/#jun-record-461) |
+| El Salvador (SV) | 2 | 2 | Electro Street’s 2012 promotional upload labels its Jumpstyle duo. The same year, the Teckrist Electro Team’s upload identifies Jumpstyle, Tecktonik and Freestep in footage from outside Multiplaza in Antiguo Cuscatlán. [Record 464](https://jumpstyle.com.br/JUN/#jun-record-464) · [Record 463](https://jumpstyle.com.br/JUN/#jun-record-463) |
+| Puerto Rico (PR) | 1 | 1 | An audience film and local coverage document “Berghain” at Rosalía’s September 3, 2026, LUX Tour concert in San Juan. A review of the tour opening identifies Jumpstyle and Hakken in the production. This is a touring performance. [Record 462](https://jumpstyle.com.br/JUN/#jun-record-462) · [Local report and photographs](https://noticel.com/entretenimiento/20260905/rosalia-abarroto-el-coliseo-de-puerto-rico-con-su-lux-tour/) |
+
+Searches by the names credited in the Salvadoran films and the crews’ channels yielded related Electro and Shuffle footage. The original film dates in Bolivia and El Salvador remain open. The dates in the timeline are the platform upload dates.
+
+Radio playlists in Guadeloupe and Martinique listed Calumny and DJ Furax’s 2025 recording “The Feeling (Big Orgus)”. The release catalogue classifies this version as Dance / Pop. The broadcasts remain leads for circulation of the older Jumpstyle repertoire. [Release listing](https://www.beatport.com/track/the-feeling/21772467) · [Guadeloupe station](https://onlineradiobox.com/gp/hits1antilles/) · [Martinique station](https://onlineradiobox.com/mq/ckantillesguyane/)
+
+The four dance records bring the Global Timeline to 464 records and the Americas to 28 documented entries out of 56.
+
+- **South America (2)** — FK, GY
+- **Central America (1)** — BZ
+- **Caribbean (22)** — AG, AI, BL, BQ, BS, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, SX, TC, VC, VG, VI
+- **North America (3)** — GL, PM, UM

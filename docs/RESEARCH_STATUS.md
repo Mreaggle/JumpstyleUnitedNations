@@ -15,6 +15,7 @@ Last reviewed: 2026-12-02
 - [ ] Europe, a record in each country. The European scope has 40 of 46 countries documented. Six countries, seven territories and one supplementary entry await evidence.
 - [x] Americas, initial pass and November 30 follow-up. [Americas research log](AMERICAS_RESEARCH.md)
 - [x] Americas, December 2 dance-first pass. Bermuda, Paraguay and Cuba gained their first records. The regional count is 25 documented entries and 31 in the queue. [Sources and pending entries](AMERICAS_RESEARCH.md#december-2-dance-first-pass-on-the-34-pending-entries)
+- [x] Americas, December 2 follow-up on all 31 entries. Four dance records document Bolivia, El Salvador and Puerto Rico for the first time. The regional count is 28 documented entries and 28 in the queue. [Sources and pending entries](AMERICAS_RESEARCH.md#december-2-follow-up-on-the-remaining-31-entries)
 - [ ] Americas, follow the remaining countries and territories, starting with dance in each entry.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.

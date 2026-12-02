@@ -435,6 +435,8 @@ Add your Nation's information.
   - [GIJohnnyK posts a Jumpstyle clip from Kosovo on November 20, using “ArmyStyle” in the title.](https://www.youtube.com/watch?v=FwjHbZNALHA) The same account identifies Kosovo in the descriptions of [a December 24 upload](https://www.youtube.com/watch?v=9S-ziVKcRAg) and [a December 31 upload](https://www.youtube.com/watch?v=N1IrBqpKuqc). The uploads document dance footage from his time in Kosovo in 2009. <!-- jun-event:449 -->
 - **November 28**:
   - [Gliwice hosts its third regional Polish Jump Meeting, preserved in the multilingual event archive at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/925-3rd-regional-jumpmeeting-in-gliwice-pl-28th-november-2009.html)
+- **December 12 (upload)**:
+  - [Roly Canido posts a practice film titled “Electro y Jumpstyle desde Santa Cruz Bolivia”.](https://www.youtube.com/watch?v=6N16QltKe20&t=95s) The video names Juan Pablo in its Jumpstyle segment and shows solo and duo steps. The uploader describes the recording as a Saturday practice in Santa Cruz. <!-- jun-event:461 -->
 - **December 26 (forum post)**:
   - [A post in the Icelandic Hugi.is dance forum calls for local Jumpstyle, Shuffle and other electronic-dance practitioners to meet and practise together.](https://www.hugi.is/dans/korkar/684980/allir-sem-dansa-jumpstyleshuffletecktonikelectronicog-adra-tekkno-dansa/) The post documents an invitation to organize. <!-- jun-event:396 -->
 - **December 28**:
@@ -563,11 +565,15 @@ Add your Nation's information.
   - [Patrick Jumpen admires Polish Jump and travels to Poznan with Dion Teurlings for a national meeting.](https://youtu.be/4OLRJ27VU4g)
 - **January 23 (upload)**:
   - [Costa Rica's BaZh Crew publishes a video featuring Melbourne Shuffle, Jumpstyle and Tecktonik.](https://www.youtube.com/watch?v=5ANK2u6lcy0) <!-- jun-event:350 -->
+- **February 1 (upload)**:
+  - [Jonathan Ayala uploads a promotional film for El Salvador's Electro Street crew.](https://www.youtube.com/watch?v=GUKkZBcGZtQ&t=67s) The film labels its Jumpstyle segment and shows a duo before moving on to Melbourne Shuffle and other dance styles. The crew's description advertises performances at parties and school festivals. <!-- jun-event:464 -->
 - **February**:
   - All-Ass organized the 2012 meeting at Ibirapuera. Add more information about events and JSB.
   - [The third Italian Jumpstyle Meeting is held in Brescia on February 19, bringing together participants from the country's growing scene.](https://youtu.be/OJJ_zOeYV5s)
 - **March 13 (upload)**:
   - [Omaztar posts a Guatemala Hardstyle battle. The description identifies Omaztar as the Shuffle dancer and Mmo as the Jumpstyle dancer.](https://www.youtube.com/watch?v=piJDkw3dePI) <!-- jun-event:351 -->
+- **March 27 (upload)**:
+  - [ChrisOfcial 7 publishes the Teckrist Electro Team's dance film from outside Multiplaza in Antiguo Cuscatlán, El Salvador.](https://www.youtube.com/watch?v=DAObO8nVK18&t=21s) The original description lists Jumpstyle, Tecktonik and Freestep and credits Soy Awrik, Soy Moha and Chris Sh. [The same channel identifies the crew as active in El Salvador.](https://www.youtube.com/watch?v=nGDT9jiJY10) [Venue address.](https://multiplaza.com/san-salvador) <!-- jun-event:463 -->
 - **April 1 (league end)**:
   - [The Russian JumpStyle League 2011/12 lists Quatre as HardFreeStyle champion and Stasoballaz as RealHardJump champion. Its SideJump division has no champion recorded by the organizer.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Final footage.](https://www.youtube.com/watch?v=weszAvdI6H0) <!-- jun-event:307 -->
 - **April**:
@@ -1018,6 +1024,8 @@ Add your Nation's information.
   - [TOPJUMPERZ publishes an official compilation of ten July 2026 league solos, preserving participants' performances as a separate record from the competition bracket.](https://topjumperz.com/videos/) <!-- jun-event:289 -->
 - **August 13**:
   - [Glitch Festival bills Fenrick and DJ IP and lists Gianpula Village for the main programme in Malta.](https://www.glitchfestival.com/lineup/budg-2/) [SECTION.’s recording of their August 13 back-to-back set](https://www.youtube.com/watch?v=QI05DibIZ1E&t=720s) [contains Polska Jumpstyle identified at 12:00 in the published tracklist.](https://www.mixmachina.com/set/fenrick-b2b-dj-ip-section-x-glitch-festival-2026-QI05DibIZ1E/) The recording was published on November 5. <!-- jun-event:408 -->
+- **September 3**:
+  - [Rosalía brings the LUX Tour to the Coliseo José Miguel Agrelot in San Juan, Puerto Rico.](https://news.livenationentertainment.com/news/rosalia-announces-global-lux-tour-2026) [An audience film preserves the ensemble choreography in “Berghain”.](https://www.youtube.com/watch?v=QNp7iKpG6go&t=200s) [Contemporary coverage identifies Jumpstyle and Hakken in the tour's choreography by (LA)HORDE.](https://www.articulo14.es/cultura/el-arranque-del-lux-tour-de-rosalia-el-concierto-pop-como-teatro-total-20260317.html) [Local concert report and photographs.](https://noticel.com/entretenimiento/20260905/rosalia-abarroto-el-coliseo-de-puerto-rico-con-su-lux-tour/) <!-- jun-event:462 -->
 - **September 18 (season announcement)**:
   - [Athens 9.84 reports that Onassis Stegi has announced two Athens performances of “Age of Content” by (LA)HORDE and the Ballet National de Marseille for January 23–24, 2027.](https://athina984.gr/2026/09/18/stegi-stin-quot-efiveia-quot-oidipodas-techniti-noimosyni-iliada-sto-gipedo-kai-oles-oi-ekplixeis-tis-sezon-2026-2027/) [The venue’s programme names Jumpstyle among the choreographic references.](https://www.onassis.org/whats-on/age-of-content-ballet-national-de-marseille-la-horde) [Production trailer.](https://www.youtube.com/watch?v=iMSEiQQIqo4) <!-- jun-event:427 -->
 - **September 19**:

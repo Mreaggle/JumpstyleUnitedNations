@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-01",
+  "lastReviewed": "2026-12-02",
   "sources": [
     {
       "id": "jumper-records",
@@ -4899,6 +4899,151 @@
       "eventDate": "2026-02-28",
       "accessDate": "2026-12-02",
       "notes": "Aaron Parsons’s original gallery documents Rosalía and the ensemble at the BRIT Awards."
+    },
+    {
+      "id": "roly-canido-santa-cruz-jumpstyle-2009",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "BO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=6N16QltKe20&t=95s",
+      "recordIds": [
+        "461"
+      ],
+      "uploadDate": "2009-12-12",
+      "accessDate": "2026-12-02",
+      "notes": "The uploader identifies Santa Cruz, Bolivia, and names both styles. The film credits Juan Pablo in its Jumpstyle segment and preserves solo and duo steps."
+    },
+    {
+      "id": "rosalia-lux-tour-san-juan-2026",
+      "type": "promoter-listing",
+      "language": "en",
+      "countries": [
+        "PR"
+      ],
+      "status": "verified",
+      "url": "https://news.livenationentertainment.com/news/rosalia-announces-global-lux-tour-2026",
+      "recordIds": [
+        "462"
+      ],
+      "eventDate": "2026-09-03",
+      "accessDate": "2026-12-02",
+      "notes": "The promoter lists the September 3 concert in San Juan at the Coliseo de Puerto Rico José Miguel Agrelot."
+    },
+    {
+      "id": "rosalia-berghain-san-juan-audience-film-2026",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "PR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QNp7iKpG6go&t=200s",
+      "recordIds": [
+        "462"
+      ],
+      "eventDate": "2026-09-03",
+      "uploadDate": "2026-09-05",
+      "accessDate": "2026-12-02",
+      "notes": "José T. Ochoa Arana’s audience film identifies the September 3 San Juan concert and shows ensemble footwork in the closing section of Berghain."
+    },
+    {
+      "id": "lux-tour-jumpstyle-hakken-choreography-2026",
+      "type": "contemporary-press",
+      "language": "es",
+      "countries": [
+        "PR"
+      ],
+      "status": "supported",
+      "url": "https://www.articulo14.es/cultura/el-arranque-del-lux-tour-de-rosalia-el-concierto-pop-como-teatro-total-20260317.html",
+      "recordIds": [
+        "462"
+      ],
+      "publicationDate": "2026-03-17",
+      "accessDate": "2026-12-02",
+      "notes": "The Lyon opening-night review names Jumpstyle and Hakken in the touring choreography and describes the treatment of Berghain."
+    },
+    {
+      "id": "noticel-rosalia-san-juan-review-2026",
+      "type": "contemporary-press",
+      "language": "es",
+      "countries": [
+        "PR"
+      ],
+      "status": "supported",
+      "url": "https://noticel.com/entretenimiento/20260905/rosalia-abarroto-el-coliseo-de-puerto-rico-con-su-lux-tour/",
+      "recordIds": [
+        "462"
+      ],
+      "eventDate": "2026-09-03",
+      "publicationDate": "2026-09-05",
+      "accessDate": "2026-12-02",
+      "notes": "The local concert report describes Berghain with the ensemble and publishes supplied photographs from the San Juan show."
+    },
+    {
+      "id": "teckrist-electro-team-multiplaza-2012",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "SV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=DAObO8nVK18&t=21s",
+      "recordIds": [
+        "463"
+      ],
+      "uploadDate": "2012-03-27",
+      "accessDate": "2026-12-02",
+      "notes": "The uploader identifies Multiplaza, names Jumpstyle, Tecktonik and Freestep, and credits Soy Awrik, Soy Moha and Chris Sh."
+    },
+    {
+      "id": "teckrist-electro-team-el-salvador-2011",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "SV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=nGDT9jiJY10",
+      "recordIds": [
+        "463"
+      ],
+      "uploadDate": "2011-08-03",
+      "accessDate": "2026-12-02",
+      "notes": "A separate Electro Dance upload by the same account identifies the Teckrist Electro Team in El Salvador and credits Chris Sh."
+    },
+    {
+      "id": "multiplaza-antiguo-cuscatlan-venue-address",
+      "type": "institutional-website",
+      "language": "es",
+      "countries": [
+        "SV"
+      ],
+      "status": "verified",
+      "url": "https://multiplaza.com/san-salvador",
+      "recordIds": [
+        "463"
+      ],
+      "accessDate": "2026-12-02",
+      "notes": "The venue’s website places Multiplaza El Salvador in Antiguo Cuscatlán on the Pan-American Highway."
+    },
+    {
+      "id": "electro-street-el-salvador-jumpstyle-2012",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "SV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=GUKkZBcGZtQ&t=67s",
+      "recordIds": [
+        "464"
+      ],
+      "uploadDate": "2012-02-01",
+      "accessDate": "2026-12-02",
+      "notes": "The title identifies Electro Street and El Salvador. The film labels its Jumpstyle segment and preserves the duo’s routine from about 1:10. The crew advertises appearances at parties and school festivals."
     }
   ]
 }
