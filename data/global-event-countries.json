@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "JumpstyleTimeline/Global/global-timeline.md",
-  "sourceSha256": "f55c61378cf5bb5ac560536990ea0e963f798ba14b0f315e7e186a8ca4d6b3ae",
-  "expectedEventCount": 452,
+  "sourceSha256": "c7a7a7a089f03fb298a29fcd70a9fb0534cd9b5311c960c58dd43869e2a3f139",
+  "expectedEventCount": 460,
   "introCountries": [
     "BE",
     "NL"
@@ -1439,6 +1439,32 @@
     ],
     "452": [
       "ME"
+    ],
+    "453": [
+      "BM"
+    ],
+    "454": [
+      "BM"
+    ],
+    "455": [
+      "BM"
+    ],
+    "456": [
+      "PY"
+    ],
+    "457": [
+      "AR",
+      "PY"
+    ],
+    "458": [
+      "PY"
+    ],
+    "459": [
+      "CU"
+    ],
+    "460": [
+      "GB",
+      "FR"
     ]
   }
 }

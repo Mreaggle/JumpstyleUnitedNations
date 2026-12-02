@@ -1,13 +1,14 @@
 import { normalizeSearch } from "./search.mjs";
 
 export function researchPlan({ vocabulary, countryNames, events, from, to, country, focus, type, seeds, limit }) {
+  const selectedFocus = focus ?? (type ? vocabulary.types[type].focus : "dance");
   return vocabulary.eras
     .filter((era) => era.from <= to && era.to >= from)
     .map((era) => {
       const first = Math.max(era.from, from);
       const last = Math.min(era.to, to);
       const codes = country && country !== "GLOBAL" ? [country] : era.countries;
-      const topics = (type ? [type] : era.types).filter((id) => !focus || vocabulary.types[id].focus === focus);
+      const topics = (type ? [type] : era.types).filter((id) => vocabulary.types[id].focus === selectedFocus);
       const span = events.filter((event) => Number(event.year) >= first && Number(event.year) <= last);
       const yearScope = country ? span.filter((event) => event.countries.includes(country)) : span;
       const yearsWithoutPublicLinks = [];

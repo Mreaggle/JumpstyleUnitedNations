@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-02",
   "statuses": [
     "research-in-progress",
     "research-needed",
@@ -179,7 +179,7 @@
       "code": "BM",
       "name": "Bermuda",
       "timeline": "JumpstyleTimeline/Bermuda/bm-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -403,7 +403,7 @@
       "code": "CU",
       "name": "Cuba",
       "timeline": "JumpstyleTimeline/Cuba/cu-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {
@@ -1229,7 +1229,7 @@
       "code": "PY",
       "name": "Paraguay",
       "timeline": "JumpstyleTimeline/Paraguay/py-timeline.md",
-      "status": "research-needed",
+      "status": "research-in-progress",
       "legacyTemplate": false
     },
     {

@@ -75,3 +75,43 @@ Twenty-two of 56 regional entries now have attributed records. Thirty-four remai
 - **Central America (2)** — BZ, SV
 - **Caribbean (24)** — AG, AI, BL, BQ, BS, CU, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
 - **North America (4)** — BM, GL, PM, UM
+
+## December 2 dance-first pass on the 34 pending entries
+
+The pass began with dance footage, crew names, early uploads and possible
+competition entries. It ran 238 YouTube searches with local place names and
+variants such as *HardJump*, *Ownstyle*, *junta* and *rencontre*. Of these,
+229 returned video results, seven returned no videos and two could not be
+parsed. Dailymotion was checked for each entry. The candidates were followed
+through original descriptions, uploader channels and the footage itself.
+
+- [x] Review dance searches for all 34 entries by subregion.
+- [x] Verify upload dates, dance styles and geographic attribution for the usable footage.
+- [x] Follow the Bermuda crew and Paraguayan dancer channels for further recordings.
+- [x] Review the dated Paraguayan music release after following the country's dance leads.
+- [ ] Establish records for the 31 remaining entries.
+
+| Country or territory | New dance records | New music records | Evidence |
+| --- | ---: | ---: | --- |
+| Bermuda (BM) | 3 | 0 | BDA Hardjumperz credits Craiz and Healz in its first-day film. LleelZz describes the Bermuda scene in his JumpTek tryout. The crew's later *JumpStars* duo credits LleelZz and Smyles. The 2013 duo's filming location is unstated. [Records 453](https://jumpstyle.com.br/JUN/#jun-record-453), [454](https://jumpstyle.com.br/JUN/#jun-record-454), [455](https://jumpstyle.com.br/JUN/#jun-record-455) |
+| Paraguay (PY) | 2 | 1 | A 2020 upload identifies Paraguay and shows a solo HardJump routine. A 2023 remote battle features Jumpstyle on the Argentine side and Freestep on the Paraguayan side. Mitxel Code's Asunción release uses Jumpstyle as one of several album tags. [Records 456](https://jumpstyle.com.br/JUN/#jun-record-456), [457](https://jumpstyle.com.br/JUN/#jun-record-457), [458](https://jumpstyle.com.br/JUN/#jun-record-458) |
+| Cuba (CU) | 1 | 0 | Wasup Alex's August 2025 upload demonstrates Jumpstyle, Shuffle and Hakken. The arch, carved garlands and openings in the Jumpstyle segment match the José Miguel Gómez monument in Vedado, Havana. [Record 459](https://jumpstyle.com.br/JUN/#jun-record-459) · [Monument photograph](https://www.loc.gov/pictures/item/89708667/) |
+| Argentina (AR) | 1 | 0 | The existing national archive also gains the cross-border battle counted under Paraguay. [Record 457](https://jumpstyle.com.br/JUN/#jun-record-457) |
+
+The round adds seven unique records and documents three entries for the first
+time. Twenty-five of 56 entries now have attributed records. Record 460 was
+added separately for Rosalía's BRIT Awards performance in Manchester.
+
+The Cuba footage was verified against photographs of the public monument.
+The Bermuda search also recovered a 2013 UK tryout by LleelZz. It is held as
+related footage because the artist said he was moving to England in his 2012
+Bermuda tryout and the later video supplies no Bermuda location. The Bonaire
+video titled *Djumpen* shows people jumping from a boat into the sea. The
+Puerto Rico lead uses *Polska Jumpstyle* as its soundtrack, with the filming
+location unidentified. The Guyana-tagged repost of *Heavenly Jumpstyle*
+supplies no new geographic credit for the production. [UK tryout](https://www.youtube.com/watch?v=7uinH0UoNTw) · [Bonaire video](https://www.youtube.com/watch?v=SM7HpbakJX0) · [Puerto Rico lead](https://www.youtube.com/watch?v=VOHKiYTiiUw) · [Guyana-tagged repost](https://audiomack.com/miss-circle/song/heavenly-jumpstyle-slowed-reverb)
+
+- **South America (3)** — BO, FK, GY
+- **Central America (2)** — BZ, SV
+- **Caribbean (23)** — AG, AI, BL, BQ, BS, DM, DO, GD, GP, HT, JM, KN, KY, LC, MF, MQ, MS, PR, SX, TC, VC, VG, VI
+- **North America (3)** — GL, PM, UM

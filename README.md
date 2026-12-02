@@ -108,8 +108,9 @@ differs. After a timeline update reaches `main`, dispatch
 
 Use `npm run research -- coverage --from 1991 --to 2026` to compare
 record counts, citations and source hosts. The documentary planner builds
-queries for external search, with local-language variants, places, archives
-and music or dance topics. For example, run
+queries for external search, with local-language variants, places and archives.
+It defaults to dance. After the dance pass, use `--focus music` or choose a
+music topic directly. For example, run
 `npm run research -- plan --country BE --from 1998 --to 2004 --type release --seed 'Da Boy Tommy'`.
 `npm run research -- search 'encontro Brasil' --country BR` searches the
 existing timeline and source registry. Use `search --url <URL>` to check for a

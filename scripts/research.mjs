@@ -100,7 +100,7 @@ switch (command) {
     break;
   }
   default:
-    fail("Use coverage, plan or search. Options: --from YYYY --to YYYY --country ISO --url URL --limit N --json. Plans also take --focus music|dance, --type TYPE and --seed TERM (repeatable).");
+    fail("Use coverage, plan or search. Options: --from YYYY --to YYYY --country ISO --url URL --limit N --json. Plans default to dance and take --focus dance|music, --type TYPE and --seed TERM (repeatable).");
 }
 
 function publicHost(value) {

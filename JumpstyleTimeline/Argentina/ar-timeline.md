@@ -1156,6 +1156,10 @@
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
+#### 2023
+
+- **April 7 (upload)**: [IxBaLanKeR publishes an online Jumpstyle versus Freestep battle, representing Argentina in Jumpstyle against Paraguay's Huge Bass in Freestep.](https://www.youtube.com/watch?v=LroMbVcR3yY) The original title and description identify the pairing and both countries. <!-- global-event:457 -->
+
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->

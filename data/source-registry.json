@@ -4689,6 +4689,216 @@
       "uploadDate": "2012-10-15",
       "accessDate": "2026-12-01",
       "notes": "The dancer describes filming in Montenegro in the summer of 2012 and supplies music credits."
+    },
+    {
+      "id": "bda-hardjumperz-first-day-2012",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=swQ4n_m2xpo",
+      "recordIds": [
+        "453"
+      ],
+      "uploadDate": "2012-05-05",
+      "accessDate": "2026-12-02",
+      "notes": "The BDA Stylerz account calls this the crew’s first day and credits its two HardJump dancers, Craiz and Healz."
+    },
+    {
+      "id": "craiz-bda-hardjump-practice-2012",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Ih6AH9qFt4E",
+      "recordIds": [
+        "453"
+      ],
+      "uploadDate": "2012-06-12",
+      "accessDate": "2026-12-02",
+      "notes": "The BDA Stylerz account identifies Craiz in a later HardJump practice clip."
+    },
+    {
+      "id": "lleelzz-bermuda-jumptek-tryout-2012",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mYmxkJm9byw",
+      "recordIds": [
+        "454"
+      ],
+      "uploadDate": "2012-08-16",
+      "accessDate": "2026-12-02",
+      "notes": "LleelZz identifies Bermuda, HardJump and Ownstyle in his JumpTek tryout and describes the local practice."
+    },
+    {
+      "id": "bda-stylerz-jumpstars-lleelzz-smyles-2013",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=xFnqscTn21Y",
+      "recordIds": [
+        "455"
+      ],
+      "uploadDate": "2013-02-02",
+      "accessDate": "2026-12-02",
+      "notes": "The Bermuda crew credits LleelZz and Smyles in the title and description. The filming location is unstated."
+    },
+    {
+      "id": "paraguay-hardjump-andrea-alvarez-2020",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "PY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=9jms_pn5Rjc",
+      "recordIds": [
+        "456"
+      ],
+      "uploadDate": "2020-08-31",
+      "accessDate": "2026-12-02",
+      "notes": "The original title identifies Paraguay, HardJump and the year 2020. The footage shows a solo routine."
+    },
+    {
+      "id": "ixbalanker-huge-bass-online-battle-2023",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "AR",
+        "PY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=LroMbVcR3yY",
+      "recordIds": [
+        "457"
+      ],
+      "uploadDate": "2023-04-07",
+      "accessDate": "2026-12-02",
+      "notes": "IxBaLanKeR describes the collaboration with Paraguay’s Huge Bass. The video identifies the Jumpstyle and Freestep sides."
+    },
+    {
+      "id": "mitxel-code-dias-meses-anos-2023",
+      "type": "release-catalogue",
+      "language": "es",
+      "countries": [
+        "PY"
+      ],
+      "status": "verified",
+      "url": "https://mitxelcode.bandcamp.com/album/d-as-meses-a-os",
+      "recordIds": [
+        "458"
+      ],
+      "eventDate": "2023-10-27",
+      "accessDate": "2026-12-02",
+      "notes": "The artist page identifies Asunción and dates the album. Jumpstyle is one of several album tags."
+    },
+    {
+      "id": "wasup-alex-havana-jumpstyle-2025",
+      "type": "original-video",
+      "language": "es",
+      "countries": [
+        "CU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=RDKodxA73Pk",
+      "recordIds": [
+        "459"
+      ],
+      "uploadDate": "2025-08-12",
+      "accessDate": "2026-12-02",
+      "notes": "The Cuba-tagged original names Jumpstyle, Shuffle and Hakken in the video. The carved arch and openings match the José Miguel Gómez monument in Havana."
+    },
+    {
+      "id": "jose-miguel-gomez-monument-havana-library-of-congress",
+      "type": "archive-photograph",
+      "language": "en",
+      "countries": [
+        "CU"
+      ],
+      "status": "verified",
+      "url": "https://www.loc.gov/pictures/item/89708667/",
+      "recordIds": [
+        "459"
+      ],
+      "accessDate": "2026-12-02",
+      "notes": "The Library of Congress photograph identifies the monument in the Vedado neighbourhood of Havana."
+    },
+    {
+      "id": "rosalia-berghain-brits-official-film-2026",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "GB"
+      ],
+      "status": "verified",
+      "url": "https://www.youtube.com/watch?v=7fyufPkXLbs&t=206s",
+      "recordIds": [
+        "460"
+      ],
+      "eventDate": "2026-02-28",
+      "uploadDate": "2026-02-28",
+      "accessDate": "2026-12-02",
+      "notes": "The official performance film preserves EDX’s transition from Hakken into the HardJump basic and Rosalía joining him around 3:26."
+    },
+    {
+      "id": "rosalia-berghain-brit-awards-event-report-2026",
+      "type": "event-report",
+      "language": "en",
+      "countries": [
+        "GB"
+      ],
+      "status": "verified",
+      "url": "https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/",
+      "recordIds": [
+        "460"
+      ],
+      "eventDate": "2026-02-28",
+      "accessDate": "2026-12-02",
+      "notes": "The organiser identifies Rosalía, Björk and the Heritage Orchestra in the performance of Berghain."
+    },
+    {
+      "id": "nscd-rosalia-berghain-verve-dancers-2026",
+      "type": "institutional-programme-essay",
+      "language": "en",
+      "countries": [
+        "GB",
+        "FR"
+      ],
+      "status": "verified",
+      "url": "https://www.nscd.ac.uk/blog/verve-graduates-perform-with-rosalia-and-bjork-at-the-brit-awards/",
+      "recordIds": [
+        "460"
+      ],
+      "eventDate": "2026-02-28",
+      "accessDate": "2026-12-02",
+      "notes": "Northern School of Contemporary Dance identifies (LA)HORDE and documents the participation of 28 VERVE graduates."
+    },
+    {
+      "id": "rosalia-berghain-brits-aaron-parsons-photos-2026",
+      "type": "event-photography",
+      "language": "en",
+      "countries": [
+        "GB"
+      ],
+      "status": "supported",
+      "url": "https://www.rollingstone.co.uk/music/news/rosalia-bjork-berghain-performance-brit-awards-2026-exclusive-photo-gallery-59152/",
+      "recordIds": [
+        "460"
+      ],
+      "eventDate": "2026-02-28",
+      "accessDate": "2026-12-02",
+      "notes": "Aaron Parsons’s original gallery documents Rosalía and the ensemble at the BRIT Awards."
     }
   ]
 }

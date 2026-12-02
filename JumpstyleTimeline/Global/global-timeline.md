@@ -577,6 +577,8 @@ Add your Nation's information.
   - Public archives preserve Yabujin dancing before his later music career through [two Shuffle recordings](https://www.youtube.com/watch?v=TVBpISwCHlw) ([second recording](https://www.youtube.com/watch?v=HDCxKakMW0Y)) and a [Jumpstyle archive](https://www.youtube.com/watch?v=1MNDsM9RzQM).
 - **April 15 (league end)**:
   - [The 2011/12 World JumpStyle League awards the solo title to Joey and DuoJump to Quatre and Stumz.](https://jumpstylers.ru/jumpstyle-league-winners.html) [DuoJump final.](https://www.youtube.com/watch?v=OSIeoaq_6m0) <!-- jun-event:308 -->
+- **May 5 (upload)**:
+  - [The Bermuda crew BDA Hardjumperz posts its first-day HardJump film featuring Craiz and Healz.](https://www.youtube.com/watch?v=swQ4n_m2xpo) The description says Craiz had been practising for about six weeks and Healz began that day. [Craiz posts a separate practice clip in June.](https://www.youtube.com/watch?v=Ih6AH9qFt4E) <!-- jun-event:453 -->
 - **June 6 (upload)**:
   - [SheVa uploads his Group 16 entry for the World Summer JumpStyle League (WSJL).](https://www.youtube.com/watch?v=7UvqVrJjwqQ) He says he filmed the dance in Montenegro's mountains. [The organizer's archive dates the league from June 1 to October 1.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- jun-event:451 -->
 - **June 14 (publication)**:
@@ -591,6 +593,8 @@ Add your Nation's information.
   - [The Hard Evol Beatbreakerz league concludes after six months. JumpStylers.ru lists Forest (Solo), SheVa and Motor (DuoJump), Fokin3DoX (RealSideJump), IriSka (women's division), and Sky and Shkap (Feat).](https://jumpstylers.ru/jumpstyle-league-winners.html) [Women's final.](https://www.youtube.com/watch?v=EcS-jJ6L0Cs) [Feat final.](https://www.youtube.com/watch?v=PrRxJ3HSWi0)
 - **August 6 (organizer report)**:
   - [Hard&Jump Venezuela publishes a report on its sixth meeting, in Carabobo. August 6 is the report date.](https://web.archive.org/web/20120825042937/http://hardjumpvzla.ucoz.com:80/news/2012-08) <!-- jun-event:355 -->
+- **August 16 (upload)**:
+  - [LleelZz posts a HardJump and Ownstyle tryout for JumpTek under the Bermuda name.](https://www.youtube.com/watch?v=mYmxkJm9byw) He describes practising HardJump in Bermuda and explains why he wanted to represent the island in international leagues. <!-- jun-event:454 -->
 - **August 19 (upload)**:
   - [Kévin f. uploads a dance video titled “Jumpstyle (hardjump - tjp)”.](https://www.youtube.com/watch?v=yPjk-wJjEXU) <!-- jun-event:436 -->
 - **August 27 (league end)**:
@@ -617,6 +621,8 @@ Add your Nation's information.
   - [Chile's "First Summer Meet Up" is preserved by a video published on January 8; because no separate event date is stated, the upload date is used.](https://youtu.be/3MT35IfrKGs)
 - **January 17**:
   - [The fourth Ukrainian Jumpstyle Meeting aftermovie brings together Ukrainian and Russian jumpers; because no separate event date survives, the publication date is used.](https://www.youtube.com/watch?v=2ATYQUM--js)
+- **February 2 (upload)**:
+  - [Bermuda crew BDA Stylerz publishes “JumpStars”, a duo film featuring LleelZz and Smyles.](https://www.youtube.com/watch?v=xFnqscTn21Y) The upload identifies the crew and dancers. The filming location is unstated. <!-- jun-event:455 -->
 - **February**:
   - Jumpstyle becomes a niche competitive dance formed by a league-driven Global Community.
 - **February 24**:
@@ -812,6 +818,8 @@ Add your Nation's information.
   - [A sudden Jumpstyle meet-up is documented in Japan on February 16, preserving a small national scene immediately before pandemic restrictions.](https://youtu.be/cVOy9rEKXYU)
 - **June 13 (publication)**:
   - [Yalser's international Jumpstyle compilation credits Lixter to Nicaragua. Lixter's segment starts at 9:55.](https://www.youtube.com/watch?v=lsr8T3ePbmM) <!-- jun-event:372 -->
+- **August 31 (upload)**:
+  - [The Andrea Alvarez channel posts a solo dance clip titled “Jumpstyle paraguay 2020 hardjump”.](https://www.youtube.com/watch?v=9jms_pn5Rjc) The same channel publishes [a Paraguay-labelled Melbourne Shuffle clip](https://www.youtube.com/watch?v=Qn_r8ToNvjc) and [a later video labelled with Jumpstyle, Shuffle and skank](https://www.youtube.com/watch?v=fpS7EbLzgwo). <!-- jun-event:456 -->
 - **September 12 (upload)**:
   - [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) <!-- jun-event:444 -->
 - **October 24 (league notice)**:
@@ -850,6 +858,8 @@ Add your Nation's information.
   - [In April, Mreaggle, Dourado, Matrix and Grilox visit Lauth and the Chilean Jumpstyle community in Santiago and attend the Hardstyle Mafia festival.](https://www.youtube.com/watch?v=qIDjtFbCHcI) In October and November, Mreaggle reconnects with older Brazilian jumpers and reaches new dancers through TikTok. A November gathering at Ibirapuera includes jumpers wearing Topper Dominator boots, and Topper shares the scene on Instagram. Elvis Bugalu and Danshaper are among the new generation. [Mreaggle’s November 7 upload shows him and Dourado dancing at Ibirapuera.](https://www.youtube.com/watch?v=Y6qgEudHF3k) [He publishes a São Paulo meeting film on December 11.](https://www.youtube.com/watch?v=cmXQXVyan1E)
 - **March**:
   - Travsz is Global champion for the WJL against Ivi.
+- **April 7 (upload)**:
+  - [IxBaLanKeR publishes an online Jumpstyle versus Freestep battle, representing Argentina in Jumpstyle against Paraguay's Huge Bass in Freestep.](https://www.youtube.com/watch?v=LroMbVcR3yY) The original title and description identify the pairing and both countries. <!-- jun-event:457 -->
 - **May 13**:
   - [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival)
 - **June 10 (upload)**:
@@ -862,6 +872,8 @@ Add your Nation's information.
   - [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto)
 - **October 6 (publication)**:
   - [Hong publishes a Chinese-language beginner Jumpstyle tutorial with simplified steps, following his earlier Taiwan HardJump films.](https://www.youtube.com/watch?v=-q2CCH_baf0) <!-- jun-event:328 -->
+- **October 27 (release)**:
+  - [Asunción producer Mitxel Code releases the album “Días Meses Años”.](https://mitxelcode.bandcamp.com/album/d-as-meses-a-os) The artist's release tags include Jumpstyle alongside Hardcore, Hardstyle and Psytrance. <!-- jun-event:458 -->
 - **October 27 (programme)**:
   - [Fabrica in Bucharest lists Jumpstyle and early Hardstyle for the warm-up at EnKore: Gabber Halloween, alongside a programme of Hardcore and Frenchcore.](https://fabrica-club.ro/eveniment/enkore-gabber-halloween/) <!-- jun-event:402 -->
 - **December 9 (premiere)**:
@@ -942,6 +954,8 @@ Add your Nation's information.
   - [0to8 releases “REAL MOONSHINE FUNK (Jumpstyle remix)”, credited to DJ ROBE, TRXSHBXY and Azerbaijani producer HARDX.](https://music.apple.com/us/album/real-moonshine-funk-jumpstyle-remix-ep/1821410212) [The distributor publishes one of the EP’s slowed versions on YouTube.](https://www.youtube.com/watch?v=psJbm1QoWRE) <!-- jun-event:426 -->
 - **July 27**:
   - [The Balé da Cidade de São Paulo presents Réquiem SP at the 42nd Joinville Dance Festival's gala. The company's programme and Ballet de Monterrey's account both identify Jumpstyle in the choreography.](https://theatromunicipal.org.br/eventos/danca-festival-de-danca-de-joinville-noite-de-gala/) [Festival participant's report.](https://balletdemonterrey.com/ballet-de-monterrey-en-el-festival-de-danza-de-joinville-2025/) <!-- jun-event:381 -->
+- **August 12 (upload)**:
+  - [Wasup Alex publishes a short demonstration with separate sections labelled Jumpstyle, Shuffle and Hakken.](https://www.youtube.com/watch?v=RDKodxA73Pk) The Jumpstyle part shows the arch of the [Monument to José Miguel Gómez in Vedado, Havana](https://www.loc.gov/pictures/item/89708667/). <!-- jun-event:459 -->
 - **September 6 (programme)**:
   - [The Chicago JUMPCORE organizer advertises Jumpstyle, Gabber and Hardcore for the September 6 event at Ingrown.](https://ra.co/events/2239009) <!-- jun-event:382 -->
 - **November 17 and 22 (programme)**:
@@ -970,6 +984,8 @@ Add your Nation's information.
   - [TWXNY and Innxcence release “NEON SAD JUMPSTYLE” on January 16 through 0to8. Apple Music lists it under Baile Funk.](https://music.apple.com/us/album/neon-sad-jumpstyle-ep/1867625688) [On January 26, they release “OMAE WA MO JUMPSTYLE” with prodArvee through Echo8/0to8.](https://music.apple.com/us/album/omae-wa-mo-jumpstyle-ep/1872519042) <!-- jun-event:430 -->
 - **February 2–16 (releases)**:
   - TWXNY appears on four releases titled Jumpstyle: [“MIDU ECHOING JUMPSTYLE” with KPHK and Innxcence on February 2](https://music.apple.com/us/album/midu-echoing-jumpstyle-ep/1873446460), [“MONTAGEM HIKARI JUMPSTYLE” with BellyJay and Innxcence on February 6](https://music.apple.com/us/album/montagem-hikari-jumpstyle-ep/1874081223), [“MONTAGEM MIAU JUMPSTYLE” with Lenar and Innxcence on February 12](https://music.apple.com/us/album/montagem-miau-jumpstyle-ep/1880605693), and [“MIDU KAWAI JUMPSTYLE” with KPHK, Kaien Nuen and Innxcence on February 16](https://music.apple.com/us/album/midu-kawai-jumpstyle-ep/1877781470). The first is listed under Hardcore in the Apple Music catalogue. Label-supplied audio: [Midu Echoing](https://www.youtube.com/watch?v=8jPZEcpCAfI), [Montagem Hikari](https://www.youtube.com/watch?v=hwaPdvcF55A), and [Montagem Miau](https://www.youtube.com/watch?v=74dNwejFE3c). <!-- jun-event:431 -->
+- **February 28**:
+  - [Rosalía performs “Berghain” with Björk and the Heritage Orchestra at the BRIT Awards in Manchester.](https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/) Edgar Scassa (EDX) dances Hakken in the finale and switches to the HardJump basic around 3:26. [Rosalía joins him in the Jumpstyle sequence.](https://www.youtube.com/watch?v=7fyufPkXLbs&t=206s) [Northern School of Contemporary Dance credits (LA)HORDE with the choreography and documents the participation of 28 VERVE graduates.](https://www.nscd.ac.uk/blog/verve-graduates-perform-with-rosalia-and-bjork-at-the-brit-awards/) [Performance photographs.](https://www.rollingstone.co.uk/music/news/rosalia-bjork-berghain-performance-brit-awards-2026-exclusive-photo-gallery-59152/) <!-- jun-event:460 -->
 - **March 11 (release)**:
   - [United Jump Front releases SAINTCLAIR's four-track BODYWORK EP. The label identifies SAINTCLAIR as Barbados-raised and New York-based and describes the record as Hard House, Hard Club and Clubtek with Latin club influences. Jumpstyle appears among the release tags.](https://unitedjumpfront.bandcamp.com/album/bodywork) <!-- jun-event:384 -->
 - **March 28 (upload)**:

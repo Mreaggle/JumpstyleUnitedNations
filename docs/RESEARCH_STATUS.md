@@ -13,11 +13,19 @@ Last reviewed: 2026-12-02
 - [x] Europe, December 1 follow-up on the 16 pending entries. Kosovo and Montenegro gain their first records. [Results and remaining leads](EUROPE_RESEARCH.md#december-1-follow-up-on-the-remaining-16-entries)
 - [x] Europe, December 2 follow-up on all 14 pending entries. Reviewed 567 daily radio logs and cross-checked club listings, festival programmes and release credits. The Monaco broadcast and the 2008 Åland club listing remain leads. [Sources by entry](EUROPE_RESEARCH.md#december-2-follow-up-on-the-remaining-14-entries)
 - [ ] Europe, a record in each country. The European scope has 40 of 46 countries documented. Six countries, seven territories and one supplementary entry await evidence.
-- [x] Americas. The first dedicated pass and the follow-up on all 36 pending entries are documented in the [Americas research log](AMERICAS_RESEARCH.md). The regional count is 22 documented entries and 34 in the queue.
+- [x] Americas, initial pass and November 30 follow-up. [Americas research log](AMERICAS_RESEARCH.md)
+- [x] Americas, December 2 dance-first pass. Bermuda, Paraguay and Cuba gained their first records. The regional count is 25 documented entries and 31 in the queue. [Sources and pending entries](AMERICAS_RESEARCH.md#december-2-dance-first-pass-on-the-34-pending-entries)
+- [ ] Americas, follow the remaining countries and territories, starting with dance in each entry.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
 
 ## Dance video review
+
+Record 460 documents Rosalía's BRIT Awards performance of “Berghain” on
+February 28, 2026 at Manchester's Co-op Live. At about 3:26, Rosalía dances
+Jumpstyle with Edgar Scassa (EDX) as his footwork moves from Hakken into the
+HardJump basic. The performance director credits (LA)HORDE with the
+choreography. [Official film](https://www.youtube.com/watch?v=7fyufPkXLbs&t=206s) · [Director's credits](https://www.linkedin.com/posts/amalie-w-52130b266_rosal%C3%ADas-berghain-feat-bj%C3%B6rk-at-the-brits-activity-7436708154127691776-Oygh)
 
 Records 435–448 add films of meetings, club events and performances. The
 Hardfall footage shows Fireborn Squad dancers at the Neon edition, the June

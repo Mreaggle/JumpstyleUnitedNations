@@ -32,6 +32,12 @@ Prefer sources in this order:
 
 ## Evidence workflow
 
+For each country or territory in a coverage round, investigate dance first.
+Follow public footage, crews, meetings, competitions, teaching and performances
+in local languages and across eras. Exhaust promising dance leads before
+starting music-focused research for that entry. Log unresolved leads and the
+sources reviewed.
+
 1. Search `data/source-registry.json` and existing timelines for duplicates.
 2. Record the public URL, source type, language, country and access status.
 3. Determine `event_date`, `upload_date` and `archive_date` separately.

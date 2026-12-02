@@ -35,4 +35,10 @@ This national view is synchronized from sourced records in the Global Timeline.
 
 - **February**: [A JumpForce UK meeting in Cardiff is preserved by a video published on February 11; because the event date is not stated, the upload date is used.](https://youtu.be/F_jQO7fKimA) <!-- global-event:124 -->
 
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **February 28**: [Rosalía performs “Berghain” with Björk and the Heritage Orchestra at the BRIT Awards in Manchester.](https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/) Edgar Scassa (EDX) dances Hakken in the finale and switches to the HardJump basic around 3:26. [Rosalía joins him in the Jumpstyle sequence.](https://www.youtube.com/watch?v=7fyufPkXLbs&t=206s) [Northern School of Contemporary Dance credits (LA)HORDE with the choreography and documents the participation of 28 VERVE graduates.](https://www.nscd.ac.uk/blog/verve-graduates-perform-with-rosalia-and-bjork-at-the-brit-awards/) [Performance photographs.](https://www.rollingstone.co.uk/music/news/rosalia-bjork-berghain-performance-brit-awards-2026-exclusive-photo-gallery-59152/) <!-- global-event:460 -->
+
 <!-- JUN:GLOBAL-SYNC:END -->

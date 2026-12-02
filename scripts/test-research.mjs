@@ -36,7 +36,14 @@ assert.match(fallback.tasks[0].query, /Angola/);
 
 const periods = plan("--from", "2007", "--to", "2008");
 assert.deepEqual(periods.map(({ from, to }) => [from, to]), [[2007, 2007], [2008, 2008]]);
-assert.ok(periods.every(({ tasks }) => new Set(tasks.map(({ type }) => type)).size === 6));
+for (const { tasks } of periods) {
+  assert.ok(tasks.every(({ focus }) => focus === "dance"));
+  assert.deepEqual(new Set(tasks.map(({ type }) => type)), new Set(["meeting", "competition", "teaching", "media"]));
+}
 assert.ok(new Set(periods[1].tasks.map(({ country }) => country)).size > 10);
+
+const [release] = plan("--country", "BE", "--from", "2001", "--to", "2001", "--type", "release");
+assert.ok(release.tasks.length > 0);
+assert.ok(release.tasks.every(({ focus, type }) => focus === "music" && type === "release"));
 
 console.log("check: research planner ok");
