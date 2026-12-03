@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-02",
+  "lastReviewed": "2026-12-03",
   "sources": [
     {
       "id": "jumper-records",
@@ -5152,6 +5152,119 @@
       "uploadDate": "2026-08-05",
       "accessDate": "2026-12-02",
       "notes": "Morry Jumben’s original footage and description identify the domestic Jumpstyle competition at the third Juezhan Jingji and credit Baozi Street Dance."
+    },
+    {
+      "id": "cherry-moon-vhs-payen-upload-2022",
+      "type": "archival-video",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uPdt9NHxGX0",
+      "recordIds": [
+        "469"
+      ],
+      "eventYear": 1999,
+      "uploadDate": "2022-08-31",
+      "accessDate": "2026-12-03",
+      "notes": "The uploader and opening title identify this as a 1999 Cherry Moon promotional VHS. The surviving footage shows the dance floor, lighting and crowds. The filming day is unspecified."
+    },
+    {
+      "id": "dj-candyman-cherry-moon-playlist",
+      "type": "public-video-index",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/playlist?list=PLfET32h3sklJ72Kb18xpKnfmu07wO3Xvf",
+      "recordIds": [
+        "469"
+      ],
+      "accessDate": "2026-12-03",
+      "notes": "DJ Candyman’s playlist includes Payen’s VHS upload and audio recordings credited to DJs including Yves Deruyter, Youri and Ghost. Individual uploaders supply the set dates."
+    },
+    {
+      "id": "ngi-lokeren-cherry-moon-aerial-1995-1999",
+      "type": "archive-photograph",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://vlaanderenvroeger.be/discotheken/cherry-moon.html#o95",
+      "recordIds": [
+        "469"
+      ],
+      "accessDate": "2026-12-03",
+      "notes": "Vlaanderen Vroeger identifies the venue on Gentse Steenweg in aerial imagery supplied by the Belgian National Geographic Institute and dated to 1995–1999."
+    },
+    {
+      "id": "anthony-leclercq-cherry-moon-dance-2015",
+      "type": "original-video",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=OzDRDtBvGfE&t=6s",
+      "recordIds": [
+        "025",
+        "470"
+      ],
+      "uploadDate": "2015-07-13",
+      "accessDate": "2026-12-03",
+      "notes": "Leclercq describes the demonstration as 1990s Cherry Moon-style dancing. The clip shows the forward-and-back rhythm and accompanying arm movement. The upload dates the recording’s publication."
+    },
+    {
+      "id": "nos-journaal-jumpstyle-verovert-nederland-2007",
+      "type": "contemporary-press",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://web.archive.org/web/20070317034939/http://www.nos.nl/nosjournaal/artikelen/2007/3/11/110307_jumpen.html",
+      "recordIds": [
+        "471"
+      ],
+      "originalUrl": "http://www.nos.nl/nosjournaal/artikelen/2007/3/11/110307_jumpen.html",
+      "publicationDate": "2007-03-11",
+      "archiveDate": "2007-03-17",
+      "accessDate": "2026-12-03",
+      "notes": "NOS describes the trend in West Brabant, mentions the Frozen Flame LEGO clip and quotes organiser Frank Aarts on the skiing-like motion. The legacy audio link is currently unavailable."
+    },
+    {
+      "id": "frozen-flame-lego-video-cited-by-nos-2007",
+      "type": "public-video",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=wk3FLB-tU0Q",
+      "recordIds": [
+        "471"
+      ],
+      "accessDate": "2026-12-03",
+      "notes": "The video ID matches the Frozen Flame LEGO dance video that NOS linked from its March 2007 report."
+    },
+    {
+      "id": "studio-brussel-jumpen-television-excerpt-2026",
+      "type": "broadcaster-archival-excerpt",
+      "language": "nl",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.instagram.com/reel/Deg3TPrRaYl/",
+      "recordIds": [
+        "472"
+      ],
+      "uploadDate": "2026-10-15",
+      "accessDate": "2026-12-03",
+      "notes": "Studio Brussel’s October 2026 excerpt preserves interviews captioned Nayim Adriaenssen and Glenn Hayen, plus demonstrations. The Instagram caption recalls sharing Freefall via Bluetooth. The original programme and broadcast date are still under review."
     }
   ]
 }

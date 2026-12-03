@@ -130,6 +130,8 @@ Add your Nation's information.
   - [Hardstyle begins rising as a more melodic Dutch alternative within the harder-dance continuum. Q-dance's official history anchors the first Qlimax and Qlubtempo events in 2001 and the registration of the `hardstyle` name in 2002, rather than supporting a single creation date in 1999.](https://www.q-dance.com/en/static/hardstyle)
 - **October**:
   - [Da Boy Tommy's "Halloween" becomes a defining Belgian Jump hit and reaches number one on the official Flemish Ultratop chart for three weeks.](https://www.ultratop.be/nl/ultratop50/1999/19991113) [Da Rick's official history records more than 60,000 singles sold.](https://www.da-rick.com/info-bio/music)
+- **During 1999 (club VHS)**:
+  - [A promotional VHS attributed to Cherry Moon preserves footage of its dance floor and lighting in Lokeren.](https://www.youtube.com/watch?v=uPdt9NHxGX0) Mathieu Payen identifies the tape as a club release from 1999 and uploaded this copy in 2022. [DJ Candyman's collection includes the VHS and DJ sets dated to the 1990s and later.](https://www.youtube.com/playlist?list=PLfET32h3sklJ72Kb18xpKnfmu07wO3Xvf) [Aerial photograph of the club site from Belgium's national geographic institute.](https://vlaanderenvroeger.be/discotheken/cherry-moon.html#o95) <!-- jun-event:469 -->
 
 ---
 
@@ -238,6 +240,8 @@ Add your Nation's information.
 - **March**:
   - [Jeckyll & Hyde release "Freefall" as a CD single on March 9; it later spends 27 weeks on the Dutch chart and reaches number one, while also charting in Belgium, Germany and Finland.](https://www.ultratop.be/nl/song/489d9/Jeckyll-%26-Hyde-Freefall) [Finnish chart entry, July 2007.](https://acharts.co/finland_singles_top_20/2007/30) <!-- jun-event:069 -->
   - [On March 31, VPRO's 3voor12 devotes a radio hour to Jumpstyle and reports that Dutch teenagers Jesse and Rick had begun learning from shared videos in October 2006; roughly ten clips had already accumulated about 600,000 views.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html) <!-- jun-event:070 -->
+- **March 11 (press report)**:
+  - [NOS Journaal reports on jumpen spreading from West Brabant, citing youth competitions, community programmes and Jeckyll & Hyde's “Frozen Flame”.](https://web.archive.org/web/20070317034939/http://www.nos.nl/nosjournaal/artikelen/2007/3/11/110307_jumpen.html) Interviewed organiser Frank Aarts describes the steps as resembling a skiing motion. [The LEGO dance video linked by NOS.](https://www.youtube.com/watch?v=wk3FLB-tU0Q) [Single cover.](https://music.apple.com/be/album/frozen-flame-single/1874304874) <!-- jun-event:471 -->
 - **March 14 (broadcast)**:
   - [Dutch current-affairs programme EenVandaag covers Jumpstyle, an early example of national television documenting the jumpen craze as it was unfolding.](https://eenvandaag.avrotros.nl/artikelen/jump-31815) <!-- jun-event:277 -->
 - **April**:
@@ -689,6 +693,8 @@ Add your Nation's information.
   - [Ownstylerz.ID holds its second Indonesian Jump Meeting, continuing the organized Jakarta-area community documented the previous year.](https://youtu.be/Xx5RLkz2mK0)
 - **April 4**:
   - [Dalter Jumper publishes the official video of the fourth Jumpstyle meeting in Mexico City, credited to SJA and AS and dated April 4.](https://www.youtube.com/watch?v=DNc-61tZx2c) <!-- jun-event:359 -->
+- **July 13 (upload)**:
+  - [Anthony Leclercq publishes a demonstration of the Jump he associates with Cherry Moon in 1990s Belgium.](https://www.youtube.com/watch?v=OzDRDtBvGfE&t=6s) The demonstration shows the forward-and-back steps and arm motion of the club style known as skiën. July 13, 2015 is the upload date of this retrospective demonstration. <!-- jun-event:470 -->
 - **July 26**:
   - [An Argentina Jumpstyle Meeting takes place at Puerto Madero in Buenos Aires; because no separate event date is stated, the upload date is used.](https://youtu.be/YhvNyxMt9Ng)
 - **Early September**:
@@ -1039,6 +1045,8 @@ Add your Nation's information.
   - [Complexe Cap’tain hosts Let’s Jump in La Glanerie, Belgium.](https://www.cap-tain.com/album/lets-jump) [The club’s aftermovie documents an international Jumpstyle group and a bill featuring Papi Jumper, K-Style, Ronald-V and Loïc D.](https://www.youtube.com/watch?v=niiKPgZOAQE) The community account identifies the performing group as French Jumpstyle, led by Snak’e. <!-- jun-event:448 -->
 - **September 30 (upload)**:
   - [Piwie publishes footage of the 2026 Jumpstyle Chile meet at Baquedano. The description mentions both Chilean and international jumpers.](https://www.youtube.com/watch?v=gP6i6Yf3nBo) <!-- jun-event:387 -->
+- **October 15 (archive excerpt published)**:
+  - [VRT Studio Brussel shares Dutch-language television footage of young people showing and explaining jumpen.](https://www.instagram.com/reel/Deg3TPrRaYl/) Nayim Adriaenssen explains how the steps follow the beat, and Glenn Hayen describes trying new moves together. Studio Brussel recalls young people sharing Jeckyll & Hyde's “Freefall” by Bluetooth in schoolyards. The date of the original broadcast remains open. <!-- jun-event:472 -->
 - **October 30**:
   - [Natte Visstick releases the five-track EP “Jumpstyle Revolution” on 4 THE PEOPLE. Its track “Energy” with RomancePlanet connects the new release to artists associated with the online revival.](https://music.apple.com/us/album/jumpstyle-revolution-ep/6826238800) [Artist's release links.](https://linktr.ee/nattevisstick) <!-- jun-event:290 -->
 - **October 31**:

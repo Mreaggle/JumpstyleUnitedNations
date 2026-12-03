@@ -1193,6 +1193,7 @@
 #### 1999
 
 - **October**: [Da Boy Tommy's "Halloween" becomes a defining Belgian Jump hit and reaches number one on the official Flemish Ultratop chart for three weeks.](https://www.ultratop.be/nl/ultratop50/1999/19991113) [Da Rick's official history records more than 60,000 singles sold.](https://www.da-rick.com/info-bio/music) <!-- global-event:033 -->
+- **During 1999 (club VHS)**: [A promotional VHS attributed to Cherry Moon preserves footage of its dance floor and lighting in Lokeren.](https://www.youtube.com/watch?v=uPdt9NHxGX0) Mathieu Payen identifies the tape as a club release from 1999 and uploaded this copy in 2022. [DJ Candyman's collection includes the VHS and DJ sets dated to the 1990s and later.](https://www.youtube.com/playlist?list=PLfET32h3sklJ72Kb18xpKnfmu07wO3Xvf) [Aerial photograph of the club site from Belgium's national geographic institute.](https://vlaanderenvroeger.be/discotheken/cherry-moon.html#o95) <!-- global-event:469 -->
 
 #### 2000
 
@@ -1269,6 +1270,10 @@
 
 - **February 24**: [Belgian pioneer Da Boy Tommy dies at age 36 following a road accident. His records, including "Halloween" and "Candyman", remain foundational documents of the genre's first commercial era.](https://qmusic.be/nieuws/da-boy-tommyis-overleden-1-1) <!-- global-event:193 -->
 
+#### 2015
+
+- **July 13 (upload)**: [Anthony Leclercq publishes a demonstration of the Jump he associates with Cherry Moon in 1990s Belgium.](https://www.youtube.com/watch?v=OzDRDtBvGfE&t=6s) The demonstration shows the forward-and-back steps and arm motion of the club style known as skiën. July 13, 2015 is the upload date of this retrospective demonstration. <!-- global-event:470 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2017
@@ -1313,5 +1318,6 @@
 
 - **January**: [Da Rick officially revives Jumper Records in Belgium with new releases, events and an active catalogue, reconnecting the label that helped name the sound in 1997 with a new global audience.](https://www.jumperrecords.com/) <!-- global-event:269 -->
 - **September 19**: [Complexe Cap’tain hosts Let’s Jump in La Glanerie, Belgium.](https://www.cap-tain.com/album/lets-jump) [The club’s aftermovie documents an international Jumpstyle group and a bill featuring Papi Jumper, K-Style, Ronald-V and Loïc D.](https://www.youtube.com/watch?v=niiKPgZOAQE) The community account identifies the performing group as French Jumpstyle, led by Snak’e. <!-- global-event:448 -->
+- **October 15 (archive excerpt published)**: [VRT Studio Brussel shares Dutch-language television footage of young people showing and explaining jumpen.](https://www.instagram.com/reel/Deg3TPrRaYl/) Nayim Adriaenssen explains how the steps follow the beat, and Glenn Hayen describes trying new moves together. Studio Brussel recalls young people sharing Jeckyll & Hyde's “Freefall” by Bluetooth in schoolyards. The date of the original broadcast remains open. <!-- global-event:472 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->
