@@ -50,6 +50,7 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 
 - [MKP](https://www.youtube.com/watch?v=3jJh3cZB3Xk)
 - [Jaegar](https://www.youtube.com/watch?v=n7lZ06jKFYU)
+- [NeeV](https://www.youtube.com/watch?v=z7mZHM-nzvI)
 
 ### 🇮🇹 Italy
 
@@ -64,6 +65,11 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 
 - [Decade](https://www.youtube.com/watch?v=qdjhTgYcxA8)
 - [EV](https://www.youtube.com/watch?v=v6SJkzxRa8s)
+
+### 🇲🇽 Mexico
+
+- [Marshall](https://www.youtube.com/watch?v=NgykUNCFTI0)
+- [Darking](https://www.youtube.com/watch?v=zZTB2Ff876g)
 
 ### 🇲🇪 Montenegro
 
@@ -107,6 +113,7 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [Grinzler](https://www.youtube.com/watch?v=w53EWqLCERI)
 - [Travsz](https://www.youtube.com/watch?v=IbXi7NLmPjo)
 - [ilyhiryu](https://www.youtube.com/watch?v=7xoM8-8Uawk) (From Russia)
+- [El Yucatecoo](https://www.youtube.com/watch?v=hSIKlTBbIVU)
 
 ### 🇻🇪 Venezuela
 
