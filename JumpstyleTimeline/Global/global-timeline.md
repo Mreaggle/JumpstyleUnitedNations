@@ -897,18 +897,23 @@ Add your Nation's information.
   - [Jumpstyle dancers perform live for eight minutes on Rede Globo's national morning programme `Mais Você`, one of the largest Brazilian television exposures in the dance's history.](https://gshow.globo.com/tv/mais-voce/episodio/2024/03/05/videos-do-episodio-de-mais-voce-de-terca-feira-5-de-marco-de-2024.ghtml)
 - **March**:
   - Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw.
+- **March 17 (upload)**:
+  - [Morry Jumben (Morry_Jumben茉莉) publishes the first instalment of a Chinese-language Jumpstyle tutorial on Bilibili.](https://www.bilibili.com/video/BV1BK421x7L2/) [The second instalment follows on March 22.](https://www.bilibili.com/video/BV1AH4y1W7sE/) [Baidu Baike's JumpStyle entry lists Morry among dancers in mainland China.](https://baike.baidu.com/en/item/JumpStyle/3373580) <!-- jun-event:465 -->
 - **March 27**:
   - [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00) [D-Stroyer founded Hardfall.](https://r.shotgun.live/en/artists/dstroyerofficial) Jumpstyle Brasil’s community account describes Hardfall as a home for Brazilian jumpers, from Fireborn Squad’s appearances at its events to this recording and release.
 - **April**:
   - New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood.
 - **August 10**:
   - [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- jun-event:447 -->
+- **August 25**:
+  - [Footage from Hardstyle CN in Guangzhou shows dancing in the crowd.](https://www.bilibili.com/video/BV1tZnReLEnQ/) The uploader names Rebelion and Avi8 and identifies Jumpstyle, Shuffle, Hakken and Capoeira among the dances filmed. The clips are dated August 25 in the original upload, published August 31. <!-- jun-event:466 -->
 - **September 15 (uploads)**:
   - [Argentina's White Wings posts its World Jumpstyle League Team Edition quarterfinal entry against Jumpstyle House. Both teams publish match videos on September 15.](https://www.youtube.com/watch?v=OVs_PcDXZAw) [Jumpstyle House submission.](https://www.youtube.com/watch?v=4CbjkaopOGI) <!-- jun-event:376 -->
 - **October 11–12 (programme)**:
   - [Spirit Studio in Tallinn lists a public meetup and two workshops with Infinity. The programme includes Jumpstyle fundamentals and a separate session applying them to Shuffle.](https://www.spiritstudio.ee/event-details-registration/jumpstyle-shuffle-with-infinity) <!-- jun-event:329 -->
 - **December 11 (publication)**:
   - [A public video titled Melbourne Shuffle & JumpStyle Vietnam Compilation / RUVN preserves a mixed dance compilation labelled Vietnam. December 11 is its publication date.](https://www.youtube.com/watch?v=ggvK1qk1cK4) <!-- jun-event:330 -->
+  - [w-razor publishes a Jumpstyle duo video titled “jumpstyle 云南 双人”, identifying Yunnan as the location.](https://www.bilibili.com/video/BV1o6qDYMEMw/) December 11 is the Bilibili upload date. <!-- jun-event:467 -->
 
 ---
 
@@ -1022,6 +1027,8 @@ Add your Nation's information.
   - [TOPJUMPERZ League 2026 reaches the 1/8 finals; the remaining competitors are asked to publish two complementary solo submissions, assessed for technique, variety, energy, style and on-beat execution.](https://www.youtube.com/watch?v=sgtaBNigIM8)
 - **August 3 (publication)**:
   - [TOPJUMPERZ publishes an official compilation of ten July 2026 league solos, preserving participants' performances as a separate record from the competition bracket.](https://topjumperz.com/videos/) <!-- jun-event:289 -->
+- **August 5 (upload)**:
+  - [Morry Jumben publishes footage of a domestic Jumpstyle competition at the third edition of 决战京畿 (Juezhan Jingji) in China.](https://www.bilibili.com/video/BV1ccMm64ELZ/) His description credits 包子街舞 (Baozi Street Dance) and describes the Jumpstyle bracket as a first formal domestic competition. <!-- jun-event:468 -->
 - **August 13**:
   - [Glitch Festival bills Fenrick and DJ IP and lists Gianpula Village for the main programme in Malta.](https://www.glitchfestival.com/lineup/budg-2/) [SECTION.’s recording of their August 13 back-to-back set](https://www.youtube.com/watch?v=QI05DibIZ1E&t=720s) [contains Polska Jumpstyle identified at 12:00 in the published tracklist.](https://www.mixmachina.com/set/fenrick-b2b-dj-ip-section-x-glitch-festival-2026-QI05DibIZ1E/) The recording was published on November 5. <!-- jun-event:408 -->
 - **September 3**:

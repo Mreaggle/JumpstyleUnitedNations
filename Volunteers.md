@@ -27,6 +27,8 @@ Each person shared what they could. Every lead, piece of evidence, statement of 
 - [LuVa](https://www.youtube.com/watch?v=vQ3dJW-b61U)
 - [Digo](https://www.tiktok.com/@digo3492_)
 - [D-Stroyer](https://www.youtube.com/watch?v=AxL1BJcTx00)
+- [c0mila](https://vt.tiktok.com/ZSsXXtFrj/)
+- [Figura](https://www.youtube.com/watch?v=1CTVrKd2eho)
 
 ### 🇨🇱 Chile
 

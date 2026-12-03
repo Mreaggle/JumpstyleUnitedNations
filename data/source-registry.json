@@ -5044,6 +5044,114 @@
       "uploadDate": "2012-02-01",
       "accessDate": "2026-12-02",
       "notes": "The title identifies Electro Street and El Salvador. The film labels its Jumpstyle segment and preserves the duo’s routine from about 1:10. The crew advertises appearances at parties and school festivals."
+    },
+    {
+      "id": "baidu-baike-jumpstyle-mainland-china",
+      "type": "encyclopedia-entry",
+      "language": "en",
+      "countries": [
+        "CN"
+      ],
+      "status": "community-lead",
+      "url": "https://baike.baidu.com/en/item/JumpStyle/3373580",
+      "recordIds": [
+        "465"
+      ],
+      "accessDate": "2026-12-02",
+      "notes": "The English rendering lists mainland Chinese dancers including Morry. Its Chinese Teams section credits Yu Ze and gives December 1, 2013 as the Chinese Vitality Jumpstyle Army’s founding date. The article does not cite a dated crew source for the founding."
+    },
+    {
+      "id": "newton-jumpstyle-chinese-vitality-crew-account",
+      "type": "encyclopedia-entry",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "community-lead",
+      "url": "https://www.newton.com.tw/wiki/JumpStyle",
+      "accessDate": "2026-12-02",
+      "notes": "The traditional-Chinese text repeats the same account of the 唐人街 Jumpstyle crew, including the original Chinese spelling 雨澤 for Yu Ze."
+    },
+    {
+      "id": "morry-jumben-jumpstyle-tutorial-2024",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "supported",
+      "url": "https://www.bilibili.com/video/BV1BK421x7L2/",
+      "recordIds": [
+        "465"
+      ],
+      "uploadDate": "2024-03-17",
+      "accessDate": "2026-12-02",
+      "notes": "Morry Jumben’s Bilibili upload identifies this as the first instalment of his Chinese-language Jumpstyle tutorial."
+    },
+    {
+      "id": "morry-jumben-jumpstyle-tutorial-part-2-2024",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "supported",
+      "url": "https://www.bilibili.com/video/BV1AH4y1W7sE/",
+      "recordIds": [
+        "465"
+      ],
+      "uploadDate": "2024-03-22",
+      "accessDate": "2026-12-02",
+      "notes": "The same channel marks the follow-up as part two, and its title includes the upload date."
+    },
+    {
+      "id": "guangzhou-hardstyle-cn-dance-footage-2024",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "supported",
+      "url": "https://www.bilibili.com/video/BV1tZnReLEnQ/",
+      "recordIds": [
+        "466"
+      ],
+      "eventDate": "2024-08-25",
+      "uploadDate": "2024-08-31",
+      "accessDate": "2026-12-02",
+      "notes": "The original uploader names Guangzhou, Hardstyle CN, Rebelion and Avi8, and labels the crowd footage with Jumpstyle, Shuffle, Hakken and Capoeira. The date 20240825 appears in the original chapter titles."
+    },
+    {
+      "id": "w-razor-yunnan-jumpstyle-duo-2024",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "supported",
+      "url": "https://www.bilibili.com/video/BV1o6qDYMEMw/",
+      "recordIds": [
+        "467"
+      ],
+      "uploadDate": "2024-12-11",
+      "accessDate": "2026-12-02",
+      "notes": "w-razor’s original upload identifies Jumpstyle, a duo and Yunnan in its title."
+    },
+    {
+      "id": "juezhan-jingji-jumpstyle-competition-morry-2026",
+      "type": "original-video",
+      "language": "zh",
+      "countries": [
+        "CN"
+      ],
+      "status": "supported",
+      "url": "https://www.bilibili.com/video/BV1ccMm64ELZ/",
+      "recordIds": [
+        "468"
+      ],
+      "uploadDate": "2026-08-05",
+      "accessDate": "2026-12-02",
+      "notes": "Morry Jumben’s original footage and description identify the domestic Jumpstyle competition at the third Juezhan Jingji and credit Baozi Street Dance."
     }
   ]
 }
