@@ -1209,6 +1209,7 @@
 
 #### 2015
 
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
 - **Early September**: [The first local Jumpstyle gathering in Tuczępy, Poland, closes the youth project “Skacząc w dorosłość”. Its participant report names visiting dancers from Piekary Śląskie, Katowice, Bielsko-Biała, Kraków and Pabianice; the Piekary youth centre confirms Total Monkey Squad attended.](https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf) [Youth centre record.](https://mdk2.piekary.pl/page/96/) <!-- global-event:283 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era
@@ -1216,25 +1217,28 @@
 #### 2016
 
 - **July (reported July 11–12)**: [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- global-event:284 -->
+- **July 23**: [Owen films the second International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s) Linda records Ducj first and JC second in solo, Bartox and Radnaro of Poland first in duo, Ranelle best on-beat and Linda best female jumper. <!-- global-event:510 -->
 - **July 30**: [The second local Jumpstyle gathering in Tuczępy, Poland, follows the 2015 youth project. The municipal bulletin documents workshops, demonstrations and a competition, with the local cultural centre and the Polish Hard Dance Team community involved.](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) <!-- global-event:297 -->
 - **August 27**: [Gliwice hosts a nationwide Polish Jumpstyle meeting organized by JumpIsLife, with workshops, a tournament and teams travelling from cities including Łódź, Pabianice, Poznań, Kraków and Olsztyn.](https://gliwice.eu/wydarzenia/kulturalne/2016-08-27/i-ogolnopolski-zlot-jumpstyle-w-gliwicach) <!-- global-event:213 -->
 
 #### 2019
 
 - **April 13**: [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- global-event:286 -->
+- **July 13–14**: [The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup.](https://www.youtube.com/watch?v=ev0PZ8sZNYc) [Infinity's footage.](https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s) [Linda's footage.](https://www.youtube.com/watch?v=j9yi2hfhH84) Linda recalls travelling with Infinity and Grazi. She records that she and Infinity both went out in the medium-division quarterfinals and that she and Grazi placed third in choreography. <!-- global-event:519 -->
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
 #### 2023
 
 - **June 10 (upload)**: [Poland’s Atomic Destination Team publishes a surprise Jumpstyle performance for the wedding of teammate Kajtek. Xardas films the routine, which features Kajtek alongside his teammates.](https://www.youtube.com/watch?v=_s2jMzIqku0) <!-- global-event:446 -->
+- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- global-event:524 -->
 - **August 7**: [Mr. Polska, Natte Visstick and Vieze Asbak release “Polska Jumpstyle”. The distributor's listing dates the release to August 7, 2023, one day after the public YouTube upload.](https://www.youtube.com/watch?v=sAY4KVtsTUE) <!-- global-event:287 -->
 - **August**: [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto) <!-- global-event:244 -->
 
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
-- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) The organiser also credits Infinity alongside Linda among the international dancers. Both represented the German scene. <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
@@ -1253,7 +1257,7 @@
 #### 2026
 
 - **April 24**: [“Polska Jumpstyle VIP” revisits the 2023 single with the same credited trio. The artist channel lists April 24 as the release date and its public video was posted April 23.](https://www.youtube.com/watch?v=YctK0i45tDA) <!-- global-event:288 -->
-- **May 15 (release)**: [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) <!-- global-event:419 -->
+- **May 15 (release)**: [Mr. Polska, Ski Aggu and Natte Visstick release “Spring”.](https://music.apple.com/us/album/spring-single/6766620247) The Dutch- and German-language track combines rap with a Jumpstyle beat. [Official music video, whose description identifies the project as a German, Polish and Dutch co-production.](https://www.youtube.com/watch?v=fSr2P2T7E4g) [HARD CULTR coverage.](https://www.hardcultr.com/culture/jumpstyle-revival-2026/) The cast credits include German dancers Linda and Infinity. [Atomic Destination Team confirms that its dancers filmed in Berlin.](https://adtjumpstyle.com/media/) <!-- global-event:419 -->
 - **May 23**: [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/) <!-- global-event:272 -->
 - **November 8–18 (judging window)**: [The official TOPJUMPERZ League 2026 bracket lists Marshall (Mexico) as champion after a 6–3 final against Klucha (Poland), with Sel (Spain) third and Clay (Indonesia) fourth. The organizer lists 89 entrants in the main division, set the final stage for September 25 to November 8, and scheduled judging for November 8–18. A separate publication day for the results is not specified.](https://topjumperz.com/league/?id=lg-d1) <!-- global-event:292 -->
 

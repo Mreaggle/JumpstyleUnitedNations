@@ -1176,7 +1176,7 @@
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
-- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) The organiser also credits Infinity alongside Linda among the international dancers. Both represented the German scene. <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

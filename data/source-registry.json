@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-03",
+  "lastReviewed": "2026-12-06",
   "sources": [
     {
       "id": "jumper-records",
@@ -3569,8 +3569,8 @@
         "419"
       ],
       "uploadDate": "2026-05-14",
-      "accessDate": "2026-11-30",
-      "notes": "Artist's official clip. The description identifies the production as German, Polish and Dutch."
+      "accessDate": "2026-12-06",
+      "notes": "Artist's official clip. The description identifies the production as German, Polish and Dutch and credits Linda and Infinity in the cast."
     },
     {
       "id": "razvigor-jumpstyle-2007",
@@ -4418,17 +4418,18 @@
       "language": "en",
       "countries": [
         "BE",
-        "FR"
+        "FR",
+        "DE"
       ],
       "status": "verified",
       "url": "https://www.youtube.com/watch?v=J29T8B9Id0A",
       "recordIds": [
         "445"
       ],
-      "accessDate": "2026-12-01",
+      "accessDate": "2026-12-06",
       "eventDate": "2022-08-06",
       "uploadDate": "2022-08-26",
-      "notes": "Organizer Snak’e names Post Neo, the dancers, and the sequence of performances and battles."
+      "notes": "Organizer Snak’e credits Linda and Infinity from Germany, names Post Neo, and lists the performances and battles."
     },
     {
       "id": "captain-jumpstyle-is-my-style-2022-album",
@@ -4502,17 +4503,18 @@
         "BE",
         "FR",
         "PL",
-        "CL"
+        "CL",
+        "DE"
       ],
       "status": "verified",
       "url": "https://www.youtube.com/watch?v=M0Bq6WZTwrE",
       "recordIds": [
         "447"
       ],
-      "accessDate": "2026-12-01",
+      "accessDate": "2026-12-06",
       "eventDate": "2024-08-10",
       "uploadDate": "2024-09-24",
-      "notes": "Organizer Snak’e names the participating dancers, including Phantom, Philip, Lauth and Magali."
+      "notes": "Organizer Snak’e names Phantom, Philip, Lauth, Infinity, Linda and Magali among the performers."
     },
     {
       "id": "captain-jumpstyle-is-my-style-2024-album",
@@ -5265,6 +5267,1137 @@
       "uploadDate": "2026-10-15",
       "accessDate": "2026-12-03",
       "notes": "Studio Brussel’s October 2026 excerpt preserves interviews captioned Nayim Adriaenssen and Glenn Hayen, plus demonstrations. The Instagram caption recalls sharing Freefall via Bluetooth. The original programme and broadcast date are still under review."
+    },
+    {
+      "id": "linda-germany-adtjumpstyle-com-media",
+      "type": "participant-account",
+      "language": "pl",
+      "countries": [
+        "PL",
+        "DE"
+      ],
+      "status": "verified",
+      "url": "https://adtjumpstyle.com/media/",
+      "recordIds": [
+        "419"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Atomic Destination Team’s own account places filming for Spring in Berlin."
+    },
+    {
+      "id": "linda-germany-QWMIRkTs8Aw",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QWMIRkTs8Aw",
+      "recordIds": [
+        "473"
+      ],
+      "uploadDate": "2009-04-17",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper introduces its Chemnitz Jumpstyle crew on YouTube."
+    },
+    {
+      "id": "linda-germany-www-chemnitz-de-de-unsere-stadt-stadtmarketing-die-stadt-bin-ich-macherderwoche-2016-nischelhupper",
+      "type": "municipal-interview",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "verified",
+      "url": "https://www.chemnitz.de/de/unsere-stadt/stadtmarketing/die-stadt-bin-ich/macherderwoche/2016/nischelhupper",
+      "recordIds": [
+        "473"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Chemnitz later dates the group's founding to 2009."
+    },
+    {
+      "id": "linda-germany-2PI4cNsDC5I",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=2PI4cNsDC5I",
+      "recordIds": [
+        "474"
+      ],
+      "uploadDate": "2009-07-20",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpcrew Baden-Württemberg (JCBW) posts its Karlsruhe Reloaded meeting film."
+    },
+    {
+      "id": "linda-germany-ayMTPjrAlr4",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ayMTPjrAlr4",
+      "recordIds": [
+        "474"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "JCBW's Mannheim film."
+    },
+    {
+      "id": "linda-germany-wGhTcQu81oU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=wGhTcQu81oU",
+      "recordIds": [
+        "474"
+      ],
+      "uploadDate": "2010-03-10",
+      "accessDate": "2026-12-06",
+      "notes": "A surviving copy of the crew's Tübingen film."
+    },
+    {
+      "id": "linda-germany-XE3TJX_Rbbc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=XE3TJX_Rbbc",
+      "recordIds": [
+        "475"
+      ],
+      "uploadDate": "2009-10-23",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpcrew Rheinland-Pfalz (JcRLP) posts the official film of its second meeting in Koblenz."
+    },
+    {
+      "id": "linda-germany-jfuGhmzHScM",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=jfuGhmzHScM",
+      "recordIds": [
+        "476"
+      ],
+      "uploadDate": "2009-11-08",
+      "accessDate": "2026-12-06",
+      "notes": "StyleBreakerz publishes its first crew film, from Osnabrück."
+    },
+    {
+      "id": "linda-germany-bmi8DFZjsXo",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=bmi8DFZjsXo",
+      "recordIds": [
+        "478"
+      ],
+      "uploadDate": "2010-04-19",
+      "eventDate": "2010-04-03",
+      "accessDate": "2026-12-06",
+      "notes": "JCBW holds its tenth official Stuttgart Jumpmeeting."
+    },
+    {
+      "id": "linda-germany-AFSWNJPT5gU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=AFSWNJPT5gU",
+      "recordIds": [
+        "478"
+      ],
+      "uploadDate": "2010-02-17",
+      "accessDate": "2026-12-06",
+      "notes": "The crew publishes Stuttgart Choreo 2010 ahead of the meeting."
+    },
+    {
+      "id": "linda-germany-XFpGNGYPBfU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=XFpGNGYPBfU",
+      "recordIds": [
+        "479"
+      ],
+      "uploadDate": "2010-04-06",
+      "accessDate": "2026-12-06",
+      "notes": "Rupart introduces himself and links to his Skyjumperz crew."
+    },
+    {
+      "id": "linda-germany-PIZQw6Bb9Bs",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "GB",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PIZQw6Bb9Bs",
+      "recordIds": [
+        "480"
+      ],
+      "uploadDate": "2010-04-27",
+      "accessDate": "2026-12-06",
+      "notes": "A video titled Jumpforce-Pforzheim in London documents the German crew abroad."
+    },
+    {
+      "id": "linda-germany-4KD0pfA8XFo",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=4KD0pfA8XFo",
+      "recordIds": [
+        "482"
+      ],
+      "uploadDate": "2012-01-22",
+      "accessDate": "2026-12-06",
+      "notes": "DenloH and Tommy's 2012 Bro Power preview."
+    },
+    {
+      "id": "linda-germany-NHUdNcPvddA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=NHUdNcPvddA",
+      "recordIds": [
+        "483"
+      ],
+      "uploadDate": "2011-01-15",
+      "accessDate": "2026-12-06",
+      "notes": "Jump!ng_FreaK posts an opening-round submission to the JCBW League 2011."
+    },
+    {
+      "id": "linda-germany-8H36lx8dcnc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=8H36lx8dcnc",
+      "recordIds": [
+        "484"
+      ],
+      "uploadDate": "2011-03-30",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpstyle-Germany.eu posts its official outtakes from the Düsseldorf Jumpmeeting."
+    },
+    {
+      "id": "linda-germany-3sGZKptvVTI",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=3sGZKptvVTI",
+      "recordIds": [
+        "485"
+      ],
+      "uploadDate": "2011-09-01",
+      "eventDate": "2011-06-18",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper hosts Karlchen's JumpSensation Chapter 3 in Chemnitz."
+    },
+    {
+      "id": "linda-germany-IfwKuPgUGfs",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=IfwKuPgUGfs",
+      "recordIds": [
+        "486"
+      ],
+      "uploadDate": "2011-08-28",
+      "eventDate": "2011-08-27",
+      "accessDate": "2026-12-06",
+      "notes": "A participant films Jumpcrew Baden-Württemberg meeting Ravers Nation in Stuttgart."
+    },
+    {
+      "id": "linda-germany-69u28khZNvI",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=69u28khZNvI",
+      "recordIds": [
+        "486"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "A Ravers Nation preview from the team's channel."
+    },
+    {
+      "id": "linda-germany-_vShWTLbko8",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=_vShWTLbko8",
+      "recordIds": [
+        "487"
+      ],
+      "uploadDate": "2011-12-10",
+      "eventDate": "2011-12-03",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpcrew Rheinland-Pfalz films its Koblenz meeting."
+    },
+    {
+      "id": "linda-germany-hsh-QvefIz4",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hsh-QvefIz4",
+      "recordIds": [
+        "490"
+      ],
+      "uploadDate": "2012-06-07",
+      "eventDate": "2012-04-14",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpcrew Thüringen organises the third Gera Jumpmeeting, filmed by De Nischelhupper."
+    },
+    {
+      "id": "linda-germany-9ipMj6sxeCY",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=9ipMj6sxeCY",
+      "recordIds": [
+        "491"
+      ],
+      "eventDate": "2012-08-25",
+      "accessDate": "2026-12-06",
+      "notes": "Linda's aftermovie dates a Stuttgart Jumpmeeting to August 25."
+    },
+    {
+      "id": "linda-germany-PCU8cTTQIKM",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PCU8cTTQIKM",
+      "recordIds": [
+        "492"
+      ],
+      "uploadDate": "2012-08-30",
+      "eventDate": "2012-08-25",
+      "accessDate": "2026-12-06",
+      "notes": "Bleen Wave Attack holds its birthday meeting in Rostock."
+    },
+    {
+      "id": "linda-germany-lYijrR9Fs4o",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lYijrR9Fs4o",
+      "recordIds": [
+        "493"
+      ],
+      "uploadDate": "2012-11-03",
+      "accessDate": "2026-12-06",
+      "notes": "Bleen Wave Attack (BWA) releases its 2012 crew film."
+    },
+    {
+      "id": "linda-germany-T0GcLYq6220",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=T0GcLYq6220&t=28s",
+      "recordIds": [
+        "494"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Rupart publishes the German League final pairing Tkay of Bleen Wave Attack and Moogle of Ravers Nation Germany."
+    },
+    {
+      "id": "linda-germany-CZcBTsxjWYA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=CZcBTsxjWYA",
+      "recordIds": [
+        "494"
+      ],
+      "uploadDate": "2012-11-20",
+      "accessDate": "2026-12-06",
+      "notes": "November final entry."
+    },
+    {
+      "id": "linda-germany-_Nd9uG310hE",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=_Nd9uG310hE",
+      "recordIds": [
+        "494"
+      ],
+      "uploadDate": "2012-12-20",
+      "accessDate": "2026-12-06",
+      "notes": "December final entry."
+    },
+    {
+      "id": "linda-germany-2_kttCeBFvM",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=2_kttCeBFvM",
+      "recordIds": [
+        "496"
+      ],
+      "uploadDate": "2013-02-12",
+      "eventDate": "2013-02-02",
+      "accessDate": "2026-12-06",
+      "notes": "Bleen Wave Attack films its February 2 Jumpstyle meeting in Berlin."
+    },
+    {
+      "id": "linda-germany-lzbX7X5oewk",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lzbX7X5oewk&t=55s",
+      "recordIds": [
+        "497"
+      ],
+      "uploadDate": "2013-05-10",
+      "eventDate": "2013-05-04",
+      "accessDate": "2026-12-06",
+      "notes": "Linda films Ravers Nation Germany and Jumpcrew Rheinland-Pfalz meeting in Mannheim."
+    },
+    {
+      "id": "linda-germany-FxK0CrH3YPo",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FxK0CrH3YPo",
+      "recordIds": [
+        "499"
+      ],
+      "uploadDate": "2014-05-02",
+      "eventDate": "2014-01-25",
+      "accessDate": "2026-12-06",
+      "notes": "Jumpcrew Rheinland-Pfalz films a Jumpstyle and Shuffle meet-up in Mainz, edited by eMPii."
+    },
+    {
+      "id": "linda-germany-7PODEuo9ooQ",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=7PODEuo9ooQ",
+      "recordIds": [
+        "500"
+      ],
+      "uploadDate": "2014-03-11",
+      "eventDate": "2014-03-08",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper performs at the Chemnitz Dance Parade."
+    },
+    {
+      "id": "linda-germany-mK2jCWVN3Mk",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s",
+      "recordIds": [
+        "501"
+      ],
+      "uploadDate": "2014-05-11",
+      "eventDate": "2014-04-24",
+      "accessDate": "2026-12-06",
+      "notes": "Linda films the Stuttgart Jumpmeeting credited to JCBW and Ravers Nation Germany."
+    },
+    {
+      "id": "linda-germany-hIuCkRz1w40",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hIuCkRz1w40",
+      "recordIds": [
+        "502"
+      ],
+      "uploadDate": "2014-04-29",
+      "eventDate": "2014-04-26",
+      "accessDate": "2026-12-06",
+      "notes": "Bleen Wave Attack films its Jumpstyle meeting in Schwerin."
+    },
+    {
+      "id": "linda-germany-r7A5c__QM6I",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "PL",
+        "FR",
+        "UA",
+        "CZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=r7A5c__QM6I",
+      "recordIds": [
+        "504"
+      ],
+      "uploadDate": "2015-06-15",
+      "eventDate": "2015-06-13",
+      "accessDate": "2026-12-06",
+      "notes": "Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin."
+    },
+    {
+      "id": "linda-germany-qCEUGIm6GMw",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "PL",
+        "FR",
+        "UA",
+        "CZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=qCEUGIm6GMw",
+      "recordIds": [
+        "504"
+      ],
+      "uploadDate": "2015-06-27",
+      "accessDate": "2026-12-06",
+      "notes": "Owen's group choreography film identifies Berlin and the June 13 date."
+    },
+    {
+      "id": "linda-germany-FjZ4CH8LV7o",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FjZ4CH8LV7o",
+      "recordIds": [
+        "505"
+      ],
+      "uploadDate": "2015-12-20",
+      "eventDate": "2015-12-12",
+      "accessDate": "2026-12-06",
+      "notes": "Owen films the second Christmas Jumpstyle Meeting."
+    },
+    {
+      "id": "linda-germany-OpDOP1DcaZU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=OpDOP1DcaZU",
+      "recordIds": [
+        "506"
+      ],
+      "uploadDate": "2015-12-29",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper publishes Karlchen's JumpSensation Chapter 7 in Chemnitz."
+    },
+    {
+      "id": "linda-germany-mFJepqUaEM0",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mFJepqUaEM0",
+      "recordIds": [
+        "508"
+      ],
+      "eventDate": "2016-04-23",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper hosts Karlchen's JumpSensation Chapter 8 in Chemnitz."
+    },
+    {
+      "id": "linda-germany-WIwBxgPdpWo",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=WIwBxgPdpWo",
+      "recordIds": [
+        "508"
+      ],
+      "uploadDate": "2016-03-23",
+      "accessDate": "2026-12-06",
+      "notes": "The organiser's trailer confirms the date."
+    },
+    {
+      "id": "linda-germany-NX6hN4BFQtA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=NX6hN4BFQtA",
+      "recordIds": [
+        "508"
+      ],
+      "uploadDate": "2016-04-25",
+      "accessDate": "2026-12-06",
+      "notes": "Linda's film shows her and Grazi at the meeting."
+    },
+    {
+      "id": "linda-germany-hIbShVE_sVI",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hIbShVE_sVI",
+      "recordIds": [
+        "509"
+      ],
+      "uploadDate": "2016-04-23",
+      "accessDate": "2026-12-06",
+      "notes": "Bleen Wave Attack publishes a birthday film for Ceddicus."
+    },
+    {
+      "id": "linda-germany-ere6fDYJ3oc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s",
+      "recordIds": [
+        "510"
+      ],
+      "uploadDate": "2016-07-26",
+      "eventDate": "2016-07-23",
+      "accessDate": "2026-12-06",
+      "notes": "Owen films the second International Jumpstyle Meeting in Berlin."
+    },
+    {
+      "id": "linda-germany-0-XNeU_C1hI",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=0-XNeU_C1hI",
+      "recordIds": [
+        "511"
+      ],
+      "uploadDate": "2016-12-11",
+      "accessDate": "2026-12-06",
+      "notes": "Supporting Power Jumpstyle Team publishes its Season 3 autumn film."
+    },
+    {
+      "id": "linda-germany-T_wYRgzNIaU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=T_wYRgzNIaU",
+      "recordIds": [
+        "512"
+      ],
+      "uploadDate": "2017-10-22",
+      "eventDate": "2017-06-03",
+      "accessDate": "2026-12-06",
+      "notes": "De Nischelhupper holds Karlchen's JumpSensation Chapter 10 in Chemnitz."
+    },
+    {
+      "id": "linda-germany-QAt0D2AZ1hA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QAt0D2AZ1hA",
+      "recordIds": [
+        "513"
+      ],
+      "uploadDate": "2017-08-10",
+      "accessDate": "2026-12-06",
+      "notes": "Hardstyle Nations footage documents the third International Jumpstyle Meeting in Berlin."
+    },
+    {
+      "id": "linda-germany-VwoK9Sj015M",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=VwoK9Sj015M&t=114s",
+      "recordIds": [
+        "513"
+      ],
+      "uploadDate": "2017-08-17",
+      "accessDate": "2026-12-06",
+      "notes": "Vichur's report from the same meeting."
+    },
+    {
+      "id": "linda-germany-HmiFJHsISI8",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=HmiFJHsISI8",
+      "recordIds": [
+        "514"
+      ],
+      "uploadDate": "2017-10-28",
+      "accessDate": "2026-12-06",
+      "notes": "FootPrints publishes Unleashed, a project filmed near Lille with twelve international dancers."
+    },
+    {
+      "id": "linda-germany-FzL6YlvV8uM",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FzL6YlvV8uM",
+      "recordIds": [
+        "516"
+      ],
+      "uploadDate": "2018-08-29",
+      "eventDate": "2018-07-28",
+      "accessDate": "2026-12-06",
+      "notes": "An international Jumpstyle meeting takes place at La Villette in Paris."
+    },
+    {
+      "id": "linda-germany-isFeMNeHWq8",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=isFeMNeHWq8&t=373s",
+      "recordIds": [
+        "517"
+      ],
+      "uploadDate": "2018-12-23",
+      "accessDate": "2026-12-06",
+      "notes": "Supporting Power Jumpstyle Team publishes its 2018 crew film."
+    },
+    {
+      "id": "linda-germany-5rkRH0fIACw",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "RU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=5rkRH0fIACw",
+      "recordIds": [
+        "518"
+      ],
+      "uploadDate": "2019-05-03",
+      "eventDate": "2019-04-12",
+      "accessDate": "2026-12-06",
+      "notes": "Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow."
+    },
+    {
+      "id": "linda-germany-7DvmIVSN3bA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "RU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=7DvmIVSN3bA",
+      "recordIds": [
+        "518"
+      ],
+      "uploadDate": "2019-04-18",
+      "accessDate": "2026-12-06",
+      "notes": "BioUniT's footage of the Jumpstyle division."
+    },
+    {
+      "id": "linda-germany-ev0PZ8sZNYc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "PL",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ev0PZ8sZNYc",
+      "recordIds": [
+        "519"
+      ],
+      "uploadDate": "2019-07-19",
+      "accessDate": "2026-12-06",
+      "notes": "The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup."
+    },
+    {
+      "id": "linda-germany-yzu1ZGScu94",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "PL",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s",
+      "recordIds": [
+        "519"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Infinity's footage."
+    },
+    {
+      "id": "linda-germany-j9yi2hfhH84",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "PL",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=j9yi2hfhH84",
+      "recordIds": [
+        "519"
+      ],
+      "uploadDate": "2019-10-05",
+      "accessDate": "2026-12-06",
+      "notes": "Linda's footage."
+    },
+    {
+      "id": "linda-germany-Lo09kkP7hvk",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "UA",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Lo09kkP7hvk",
+      "recordIds": [
+        "520"
+      ],
+      "uploadDate": "2019-11-07",
+      "accessDate": "2026-12-06",
+      "notes": "Linda's video documents her invitation to judge United Dance Beat in Kyiv."
+    },
+    {
+      "id": "linda-germany-XhJRiJlNIy0",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "ID"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=XhJRiJlNIy0",
+      "recordIds": [
+        "523"
+      ],
+      "uploadDate": "2023-05-22",
+      "accessDate": "2026-12-06",
+      "notes": "Germany faces Indonesia in the WJC Nations quarterfinals."
+    },
+    {
+      "id": "linda-germany-jhzPMjEMANg",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "ID"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=jhzPMjEMANg",
+      "recordIds": [
+        "523"
+      ],
+      "uploadDate": "2023-05-22",
+      "accessDate": "2026-12-06",
+      "notes": "Indonesia's quarterfinal submission."
+    },
+    {
+      "id": "linda-germany-d0icOwZsQsw",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE",
+        "ID"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=d0icOwZsQsw",
+      "recordIds": [
+        "523"
+      ],
+      "uploadDate": "2023-03-05",
+      "accessDate": "2026-12-06",
+      "notes": "Germany's selection film."
+    },
+    {
+      "id": "linda-germany-www-cap-tain-com-agenda-jumpstyle-my-style-0",
+      "type": "official-event-programme",
+      "language": "fr",
+      "countries": [
+        "BE",
+        "DE",
+        "FR",
+        "PL"
+      ],
+      "status": "verified",
+      "url": "https://www.cap-tain.com/agenda/jumpstyle-my-style-0",
+      "recordIds": [
+        "524"
+      ],
+      "eventDate": "2023-07-29",
+      "accessDate": "2026-12-06",
+      "notes": "Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles."
+    },
+    {
+      "id": "linda-germany-E6AZGILTYQ4",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "BE",
+        "DE",
+        "FR",
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=E6AZGILTYQ4",
+      "recordIds": [
+        "524"
+      ],
+      "uploadDate": "2023-08-16",
+      "accessDate": "2026-12-06",
+      "notes": "The club's aftermovie credits Post Neo."
+    },
+    {
+      "id": "linda-germany-CKjNuj3PTZY",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=CKjNuj3PTZY",
+      "recordIds": [
+        "525"
+      ],
+      "uploadDate": "2024-04-03",
+      "eventDate": "2024-04-03",
+      "accessDate": "2026-12-06",
+      "notes": "Papi Jumper releases the music video for Sky."
+    },
+    {
+      "id": "linda-germany-music-apple-com-us-song-1736130267",
+      "type": "release-catalogue",
+      "language": "en",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "verified",
+      "url": "https://music.apple.com/us/song/1736130267",
+      "recordIds": [
+        "525"
+      ],
+      "releaseDate": "2024-04-03",
+      "accessDate": "2026-12-06",
+      "notes": "Papi Records' single and cover."
+    },
+    {
+      "id": "linda-germany-presse-augsburg-de-modular-festival-ski-aggu-in-augsburg-die-besten-bilder-des-abends-1166054",
+      "type": "local-press",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://presse-augsburg.de/modular-festival-ski-aggu-in-augsburg-die-besten-bilder-des-abends/1166054/",
+      "recordIds": [
+        "527"
+      ],
+      "eventDate": "2026-05-22",
+      "accessDate": "2026-12-06",
+      "notes": "A local photo report documents Ski Aggu's opening-night performance."
+    },
+    {
+      "id": "linda-germany-modular-festival-de-wp-content-uploads-2026-02-2026-02-06-modular-weitere-acts-1-pdf",
+      "type": "official-promoter-announcement",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "verified",
+      "url": "https://modular-festival.de/wp-content/uploads/2026/02/2026-02-06_Modular_weitere-Acts-1.pdf#page=1",
+      "recordIds": [
+        "527"
+      ],
+      "eventDate": "2026-05-22",
+      "accessDate": "2026-12-06",
+      "notes": "Festival announcement."
+    },
+    {
+      "id": "linda-germany-www-allgaeuer-zeitung-de-memmingen-ikarus-festival-2026-bilder-vom-sonntag-ski-aggu-fotos-besucher-party-114305168",
+      "type": "local-press",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.allgaeuer-zeitung.de/memmingen/ikarus-festival-2026-bilder-vom-sonntag-ski-aggu-fotos-besucher-party-114305168",
+      "recordIds": [
+        "528"
+      ],
+      "eventDate": "2026-05-24",
+      "accessDate": "2026-12-06",
+      "notes": "A local photo gallery documents Ski Aggu on the festival's final Sunday."
+    },
+    {
+      "id": "linda-germany-www-suedkurier-de-kreis-konstanz-kreis-konstanz-campus-festival-konstanz-2026-die-besten-bilder-videos-und-highlights-vom-festival-wochenende-03-06-26-114347373",
+      "type": "local-press",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.suedkurier.de/kreis-konstanz/kreis-konstanz/campus-festival-konstanz-2026-die-besten-bilder-videos-und-highlights-vom-festival-wochenende-03-06-26-114347373",
+      "recordIds": [
+        "529"
+      ],
+      "eventDate": "2026-05-30",
+      "accessDate": "2026-12-06",
+      "notes": "Local coverage documents the festival and Ski Aggu's appearance."
+    },
+    {
+      "id": "linda-germany-www-openairguide-net-festivals-deutschland-campus-festival-konstanz-ski-aggu-2cref-3dro",
+      "type": "festival-timetable",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.openairguide.net/festivals/deutschland/campus-festival-konstanz/ski-aggu%2Cref%3Dro",
+      "recordIds": [
+        "529"
+      ],
+      "eventDate": "2026-05-30",
+      "accessDate": "2026-12-06",
+      "notes": "The timetable lists his May 30 set."
+    },
+    {
+      "id": "wjc-nations-germany-v-spain",
+      "type": "original-competition-video",
+      "language": "en",
+      "countries": [
+        "DE",
+        "ES"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=YerZWRTEbYU",
+      "recordIds": [
+        "522"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Infinity’s title identifies Germany versus Spain as a WJC Nations group-stage pairing. Linda’s chronology supplies the year and the German team’s overall result."
+    },
+    {
+      "id": "wjc-nations-germany-v-indonesia",
+      "type": "original-competition-video",
+      "language": "en",
+      "countries": [
+        "DE",
+        "ID"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=419a6wgTfks",
+      "recordIds": [
+        "522"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Infinity’s title identifies Germany versus Indonesia as a WJC Nations group-stage pairing. Linda’s chronology supplies the year and the German team’s overall result."
     }
   ]
 }

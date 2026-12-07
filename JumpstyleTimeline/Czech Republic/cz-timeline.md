@@ -1155,4 +1155,8 @@
 
 - **June 21**: ["The Republic of Jumpstyle 4: Together in Prague" is published as a Czech community film; because no separate event date is stated, the upload date is used.](https://youtu.be/48b5BNfX94o) <!-- global-event:195 -->
 
+#### 2015
+
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
+
 <!-- JUN:GLOBAL-SYNC:END -->

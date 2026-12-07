@@ -1153,6 +1153,12 @@
 - **February**: [An International Meet Up in Bilbao brings together jumpers from Brazil, France and Spain; because no event date is stated, the February 6 upload date is used.](https://youtu.be/5fRHXHdWSnI) <!-- global-event:169 -->
 - **December 28**: [An international urban-dance meeting in Bilbao draws more than 100 participants, with Jumpstyle organizers Nitros and Xundi helping coordinate the event.](https://larutadelbacalao.blogspot.com/2011/12/?m=0) <!-- global-event:176 -->
 
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2021
+
+- **During 2021 (community record)**: Linda recalls Germany entering WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and being eliminated in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

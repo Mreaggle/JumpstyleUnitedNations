@@ -1211,6 +1211,12 @@
 - **October 28–29 (results posts)**: [The Russian JumpStyle League 2015 judging thread records CAP winning Premier 3–2 against Shkap.](https://jumpstylers.ru/forum/premier-rjl-2015/44343-final.html) [The Medium judging thread names DENDI the winner against Lucky.](https://jumpstylers.ru/forum/medium-rjl-2015/44344-final.html) [Premier final footage.](https://www.youtube.com/watch?v=y-6ZzcSzABM) [Medium final footage.](https://www.youtube.com/watch?v=V0kQppR522s) <!-- global-event:313 -->
 - **During 2015**: [Jumpstylers.ru preserves a dedicated Russian Jumpstyle League 2015 index as well as the fourth Russian championship, showing that the competitive archive remained active well beyond its first wave.](https://jumpstylers.ru/site-map.html) <!-- global-event:209 -->
 
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2019
+
+- **April 12**: [Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow.](https://www.youtube.com/watch?v=5rkRH0fIACw) [BioUniT's footage of the Jumpstyle division.](https://www.youtube.com/watch?v=7DvmIVSN3bA) Linda records Infinity placing second and her own role as a judge. <!-- global-event:518 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

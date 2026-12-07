@@ -1296,16 +1296,17 @@
 
 #### 2022
 
-- **August 6**: [Complexe Cap’tain in La Glanerie, Belgium, hosts Jumpstyle Is My Style.](https://www.cap-tain.com/album/jumpstyle-my-style) [The club’s aftermovie credits Post Neo.](https://www.youtube.com/watch?v=U9U-_wg6vkc) [Organizer Snak’e documents sets for Oldschool Jumpstyle, Hardjump and Ownstyle, followed by battles.](https://www.youtube.com/watch?v=J29T8B9Id0A) [Snak’e, Edx and Covin also appear in the credited cast of (LA)HORDE’s “To Da Bone”.](https://www.dance-muenchen.de/de/produktionen/the-master-s-tools) <!-- global-event:445 -->
+- **August 6**: [Complexe Cap’tain in La Glanerie, Belgium, hosts Jumpstyle Is My Style.](https://www.cap-tain.com/album/jumpstyle-my-style) [The club’s aftermovie credits Post Neo.](https://www.youtube.com/watch?v=U9U-_wg6vkc) [Organizer Snak’e documents sets for Oldschool Jumpstyle, Hardjump and Ownstyle, followed by battles.](https://www.youtube.com/watch?v=J29T8B9Id0A) [Snak’e, Edx and Covin also appear in the credited cast of (LA)HORDE’s “To Da Bone”.](https://www.dance-muenchen.de/de/produktionen/the-master-s-tools) Snak’e also credits Linda and Infinity from Germany among the performers. <!-- global-event:445 -->
 - **September 24**: [Flashback Festival expands to three Belgian areas dedicated to Jump & Tek, Hardstyle and Hardcore, formalizing the historical branches of the harder-dance audience in one event.](https://www.bassevents.be/tags/flashback-festival) <!-- global-event:238 -->
 
 #### 2023
 
 - **May 13**: [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival) <!-- global-event:243 -->
+- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- global-event:524 -->
 
 #### 2024
 
-- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) <!-- global-event:447 -->
+- **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) The organiser also credits Infinity alongside Linda among the international dancers. Both represented the German scene. <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

@@ -35,6 +35,10 @@ This national view is synchronized from sourced records in the Global Timeline.
 
 - **February**: [A JumpForce UK meeting in Cardiff is preserved by a video published on February 11; because the event date is not stated, the upload date is used.](https://youtu.be/F_jQO7fKimA) <!-- global-event:124 -->
 
+#### 2010
+
+- **April 27 (upload)**: [A video titled Jumpforce-Pforzheim in London documents the German crew abroad.](https://www.youtube.com/watch?v=PIZQw6Bb9Bs) <!-- global-event:480 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

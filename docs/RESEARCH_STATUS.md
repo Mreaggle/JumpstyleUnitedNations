@@ -1,6 +1,6 @@
 # Research Status
 
-Last reviewed: 2026-12-02
+Last reviewed: 2026-12-06
 
 ## Continental research checklist
 
@@ -19,6 +19,15 @@ Last reviewed: 2026-12-02
 - [ ] Americas, follow the remaining countries and territories, starting with dance in each entry.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
+
+## German Jumpstyle chronology from Linda
+
+Linda contributed a chronology spanning 2009–2026. The update adds 57 records, including 16 labelled as community records, and expands four existing records for Lille, Complexe Cap’tain and “Spring”. The [German timeline](../JumpstyleTimeline/Germany/de-timeline.md) includes the new entries and the German participants credited in international records.
+
+- Organiser and participant uploads establish the dates for many regional meetings, including the tenth Stuttgart meeting, the Mannheim crew meeting and the first two editions of Owen’s Berlin series. Upload dates are used where the film supplies no event date. Results and crew histories that come from Linda’s account are attributed to her.
+- Linda recalls the end of regular JCBW activity in 2011. The Stuttgart films still credit JCBW in August 2011 and at a joint meeting with RNG in 2014.
+- Germany’s 2023 WJC Nations selection and quarterfinal submissions credit Robber alongside Linda, Infinity, ChrizZz and Neon. Linda’s account also names Ceddicus in connection with the 2023 team. The submitted videos establish the credits for those rounds.
+- The 2025 Vanessa filming and planned Rotterdam preview come from Linda’s account. The festival reports confirm Ski Aggu’s 2026 appearances. Linda’s account supplies the performances by her and Infinity to “Spring”.
 
 ## Dance video review
 

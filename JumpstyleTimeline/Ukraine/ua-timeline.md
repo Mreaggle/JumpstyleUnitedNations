@@ -1169,6 +1169,7 @@
 
 #### 2015
 
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
 - **October 28–29 (results posts)**: [The Russian JumpStyle League 2015 judging thread records CAP winning Premier 3–2 against Shkap.](https://jumpstylers.ru/forum/premier-rjl-2015/44343-final.html) [The Medium judging thread names DENDI the winner against Lucky.](https://jumpstylers.ru/forum/medium-rjl-2015/44344-final.html) [Premier final footage.](https://www.youtube.com/watch?v=y-6ZzcSzABM) [Medium final footage.](https://www.youtube.com/watch?v=V0kQppR522s) <!-- global-event:313 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era
@@ -1184,5 +1185,6 @@
 #### 2019
 
 - **April 13**: [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- global-event:286 -->
+- **Autumn**: [Linda's video documents her invitation to judge United Dance Beat in Kyiv.](https://www.youtube.com/watch?v=Lo09kkP7hvk) She published her footage on November 7. <!-- global-event:520 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->
