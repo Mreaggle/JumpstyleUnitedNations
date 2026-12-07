@@ -5535,7 +5535,8 @@
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=IfwKuPgUGfs",
       "recordIds": [
-        "486"
+        "486",
+        "489"
       ],
       "uploadDate": "2011-08-28",
       "eventDate": "2011-08-27",
@@ -5765,6 +5766,7 @@
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s",
       "recordIds": [
+        "489",
         "501"
       ],
       "uploadDate": "2014-05-11",

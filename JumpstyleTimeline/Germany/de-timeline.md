@@ -63,7 +63,7 @@
 - **August 27**: [A participant films Jumpcrew Baden-Württemberg meeting Ravers Nation in Stuttgart.](https://www.youtube.com/watch?v=IfwKuPgUGfs) [A Ravers Nation preview from the team's channel.](https://www.youtube.com/watch?v=69u28khZNvI) Linda identifies Moogle, Dean, Linda and HEadbr3aker among RNG's dancers around this time. <!-- global-event:486 -->
 - **December 3**: [Jumpcrew Rheinland-Pfalz films its Koblenz meeting.](https://www.youtube.com/watch?v=_vShWTLbko8) Linda identifies eMPii and Mika among the crew's dancers during this period. <!-- global-event:487 -->
 - **During 2011 (community record)**: Linda recalls Tommy from StyleBreakerz hosting the Global Jumpstyle League (GJL) on YouTube. <!-- global-event:488 -->
-- **During 2011 (community record)**: Linda recalls JCBW's regular activity falling away in 2011, with RNG and JcRLP remaining active as larger southern crews. Stuttgart footage still names JCBW in August 2011 and in a 2014 joint meeting. <!-- global-event:489 -->
+- **During 2011 (community record)**: Linda recalls JCBW's regular activity falling away in 2011, with RNG and JcRLP remaining active as larger southern crews. [Footage from the August 2011 Stuttgart meeting](https://www.youtube.com/watch?v=IfwKuPgUGfs) and [Linda’s film from the 2014 Stuttgart meeting](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) both credit JCBW alongside RNG. <!-- global-event:489 -->
 
 #### 2012
 

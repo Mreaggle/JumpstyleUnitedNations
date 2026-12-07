@@ -592,7 +592,7 @@ Add your Nation's information.
   - The review preserves a distinctive clothing record: Russian dancers commonly wore beanies, slip-ons and loose `swag` trousers, while Polish dancers combined Sosho pants with white **Nike Ship** shoes and football boots.
 - **During 2011 (community record)**:
   - Linda recalls Tommy from StyleBreakerz hosting the Global Jumpstyle League (GJL) on YouTube. <!-- jun-event:488 -->
-  - Linda recalls JCBW's regular activity falling away in 2011, with RNG and JcRLP remaining active as larger southern crews. Stuttgart footage still names JCBW in August 2011 and in a 2014 joint meeting. <!-- jun-event:489 -->
+  - Linda recalls JCBW's regular activity falling away in 2011, with RNG and JcRLP remaining active as larger southern crews. [Footage from the August 2011 Stuttgart meeting](https://www.youtube.com/watch?v=IfwKuPgUGfs) and [Linda’s film from the 2014 Stuttgart meeting](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) both credit JCBW alongside RNG. <!-- jun-event:489 -->
 
 ---
 
