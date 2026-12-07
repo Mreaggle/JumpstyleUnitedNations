@@ -1157,6 +1157,6 @@
 
 #### 2015
 
-- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Dancers attend from Germany, Poland, France, Ukraine and Czechia, with some meeting in person for the first time. Schachti of Germany defeats Shkap of Ukraine in the final of an impromptu live tournament. <!-- global-event:504 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -1302,7 +1302,7 @@
 #### 2023
 
 - **May 13**: [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival) <!-- global-event:243 -->
-- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- global-event:524 -->
+- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda and Infinity perform alongside dancers from France and Poland. <!-- global-event:524 -->
 
 #### 2024
 

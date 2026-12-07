@@ -22,12 +22,13 @@ Last reviewed: 2026-12-06
 
 ## German Jumpstyle chronology from Linda
 
-Linda contributed a chronology spanning 2009–2026. The update adds 57 records, including 16 labelled as community records, and expands four existing records for Lille, Complexe Cap’tain and “Spring”. The [German timeline](../JumpstyleTimeline/Germany/de-timeline.md) includes the new entries and the German participants credited in international records.
+Linda contributed a chronology spanning 2009–2026. The update added 57 records and expanded four existing records for Lille, Complexe Cap’tain and “Spring”. The [German timeline](../JumpstyleTimeline/Germany/de-timeline.md) includes those entries and the German participants credited in international records. The records use direct prose. The community label marks details that still draw on the contributed chronology.
 
-- Organiser and participant uploads establish the dates for many regional meetings, including the tenth Stuttgart meeting, the Mannheim crew meeting and the first two editions of Owen’s Berlin series. Upload dates are used where the film supplies no event date. Results and crew histories that come from Linda’s account are attributed to her.
-- Linda recalls the end of regular JCBW activity in 2011. The Stuttgart films still credit JCBW in August 2011 and at a joint meeting with RNG in 2014.
+- The evidence review added citations to nine of the ten records that had no public links. The November 2011 Global Jumpstyle League finalists published their entries. Leslee credits Tommy and systm with organising and judging the league. The 2020 training restrictions and national championship cancellation are documented by Lehrter SV and the German DanceSport Federation.
+- The Stuttgart films credit JCBW in August 2011 and in 2014. They establish the crew’s presence at both meetings. The date its regular activity ended remains open. The organiser also documents Chapter 11 of Karlchen’s JumpSensation in Chemnitz in May 2018. Its trailer and aftermovie give different days, so the record uses the month.
 - Germany’s 2023 WJC Nations selection and quarterfinal submissions credit Robber alongside Linda, Infinity, ChrizZz and Neon. Linda’s account also names Ceddicus in connection with the 2023 team. The submitted videos establish the credits for those rounds.
-- The 2025 Vanessa filming and planned Rotterdam preview come from Linda’s account. The festival reports confirm Ski Aggu’s 2026 appearances. Linda’s account supplies the performances by her and Infinity to “Spring”.
+- The first publicly corroborated appearances of several crews and dancers are later than the dates in the chronology. The May 2011 forum post connects JfP and RNG, and the March 2014 Birkenfeld video identifies Grazi and Pika as RNG dancers. The summer 2014 footage of Midna and Linda establishes that they danced together. Grazi’s April 2016 upload credits the three dancers in SPJT. Their exact joining dates remain community details.
+- The 2025 Vanessa film and planned Rotterdam preview remain a community record without a public source. Searches of Dutch film programmes, project pages and the dancers’ uploads did not tie them to a public listing. Festival reports confirm Ski Aggu’s 2026 appearances. Linda’s and Infinity’s performances to “Spring” remain community details.
 
 ## Dance video review
 

@@ -1209,7 +1209,7 @@
 
 #### 2015
 
-- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Dancers attend from Germany, Poland, France, Ukraine and Czechia, with some meeting in person for the first time. Schachti of Germany defeats Shkap of Ukraine in the final of an impromptu live tournament. <!-- global-event:504 -->
 - **Early September**: [The first local Jumpstyle gathering in Tuczępy, Poland, closes the youth project “Skacząc w dorosłość”. Its participant report names visiting dancers from Piekary Śląskie, Katowice, Bielsko-Biała, Kraków and Pabianice; the Piekary youth centre confirms Total Monkey Squad attended.](https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf) [Youth centre record.](https://mdk2.piekary.pl/page/96/) <!-- global-event:283 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era
@@ -1217,21 +1217,21 @@
 #### 2016
 
 - **July (reported July 11–12)**: [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- global-event:284 -->
-- **July 23**: [Owen films the second International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s) Linda records Ducj first and JC second in solo, Bartox and Radnaro of Poland first in duo, Ranelle best on-beat and Linda best female jumper. <!-- global-event:510 -->
+- **July 23**: [Owen films the second International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s) Ducj wins the solo division and [JC places second](https://www.youtube.com/watch?v=VnK-3urnMYU). Bartox and Radnaro of Poland win duo, Ranelle wins best on-beat and Linda wins best female jumper. <!-- global-event:510 -->
 - **July 30**: [The second local Jumpstyle gathering in Tuczępy, Poland, follows the 2015 youth project. The municipal bulletin documents workshops, demonstrations and a competition, with the local cultural centre and the Polish Hard Dance Team community involved.](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) <!-- global-event:297 -->
 - **August 27**: [Gliwice hosts a nationwide Polish Jumpstyle meeting organized by JumpIsLife, with workshops, a tournament and teams travelling from cities including Łódź, Pabianice, Poznań, Kraków and Olsztyn.](https://gliwice.eu/wydarzenia/kulturalne/2016-08-27/i-ogolnopolski-zlot-jumpstyle-w-gliwicach) <!-- global-event:213 -->
 
 #### 2019
 
 - **April 13**: [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- global-event:286 -->
-- **July 13–14**: [The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup.](https://www.youtube.com/watch?v=ev0PZ8sZNYc) [Infinity's footage.](https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s) [Linda's footage.](https://www.youtube.com/watch?v=j9yi2hfhH84) Linda recalls travelling with Infinity and Grazi. She records that she and Infinity both went out in the medium-division quarterfinals and that she and Grazi placed third in choreography. <!-- global-event:519 -->
+- **July 13–14**: [The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup.](https://www.youtube.com/watch?v=ev0PZ8sZNYc) [Infinity's footage.](https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s) [Linda's footage.](https://www.youtube.com/watch?v=j9yi2hfhH84) Infinity, Linda and Grazi represent Germany. Infinity and Linda reach the quarterfinals of the medium division. Grazi and Linda place third in choreography. <!-- global-event:519 -->
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
 #### 2023
 
 - **June 10 (upload)**: [Poland’s Atomic Destination Team publishes a surprise Jumpstyle performance for the wedding of teammate Kajtek. Xardas films the routine, which features Kajtek alongside his teammates.](https://www.youtube.com/watch?v=_s2jMzIqku0) <!-- global-event:446 -->
-- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- global-event:524 -->
+- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda and Infinity perform alongside dancers from France and Poland. <!-- global-event:524 -->
 - **August 7**: [Mr. Polska, Natte Visstick and Vieze Asbak release “Polska Jumpstyle”. The distributor's listing dates the release to August 7, 2023, one day after the public YouTube upload.](https://www.youtube.com/watch?v=sAY4KVtsTUE) <!-- global-event:287 -->
 - **August**: [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto) <!-- global-event:244 -->
 

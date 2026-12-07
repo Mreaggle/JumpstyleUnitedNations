@@ -1215,7 +1215,7 @@
 
 #### 2019
 
-- **April 12**: [Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow.](https://www.youtube.com/watch?v=5rkRH0fIACw) [BioUniT's footage of the Jumpstyle division.](https://www.youtube.com/watch?v=7DvmIVSN3bA) Linda records Infinity placing second and her own role as a judge. <!-- global-event:518 -->
+- **April 12**: [Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow.](https://www.youtube.com/watch?v=5rkRH0fIACw) [BioUniT's footage of the Jumpstyle division.](https://www.youtube.com/watch?v=7DvmIVSN3bA) Infinity places second in Jumpstyle, and Linda serves as a judge. <!-- global-event:518 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

@@ -394,7 +394,7 @@ Add your Nation's information.
 - **April**:
   - [The shoe brand Olympikus invests in a sneaker model aimed at Jumpstyle, organizing the largest national Jumpstyle meeting in Brazil through Orkut together with the Jumpstyle Brasil community.](https://www.youtube.com/watch?v=B4FP-ACzWks)
 - **April 17 (upload)**:
-  - [De Nischelhupper introduces its Chemnitz Jumpstyle crew on YouTube.](https://www.youtube.com/watch?v=QWMIRkTs8Aw) [Chemnitz later dates the group's founding to 2009.](https://www.chemnitz.de/de/unsere-stadt/stadtmarketing/die-stadt-bin-ich/macherderwoche/2016/nischelhupper) Linda identifies Ducj as one of the crew's prominent dancers. <!-- jun-event:473 -->
+  - [De Nischelhupper introduces its Chemnitz Jumpstyle crew on YouTube.](https://www.youtube.com/watch?v=QWMIRkTs8Aw) [Chemnitz later dates the group's founding to 2009.](https://www.chemnitz.de/de/unsere-stadt/stadtmarketing/die-stadt-bin-ich/macherderwoche/2016/nischelhupper) Ducj dances with the crew. <!-- jun-event:473 -->
 - **April 18–19**:
   - [Hardjump.lt announces a Kaunas Jump Meeting at Dainų slėnis for April 18, while its later official-video post identifies the gathering as April 19; the surviving Lithuanian sources therefore leave the exact day unresolved.](https://web.archive.org/web/20090531032444/http://www.hardjump.lt/index.php?option=com_content&view=category&layout=blog&id=48&Itemid=97&lang=) [The official film preserves the meeting itself.](https://www.youtube.com/watch?v=3ufg2AcCzPM)
 - **April 20 (publication)**:
@@ -421,7 +421,7 @@ Add your Nation's information.
   - [The Summer Jumpstyle League begins on July 15 at Jumpstylers.ru, with separate Freestyle and Sidejump divisions won by k4^Jumpen and Jagr, respectively.](https://jumpstylers.ru/jumpstyle-league-winners.html)
   - [A C-walk versus Jumpstyle battle takes place at Moscow's Luzhniki complex on July 25, documenting exchange and competition between online-born street-dance communities.](https://jumpstylers.ru/forum/23-Event-Movies/603-luzhniki-25-07-2009-battle-c-walk-vs-jumpstyle-2-bonus.html)
 - **July 20 (upload)**:
-  - [Jumpcrew Baden-Württemberg (JCBW) posts its Karlsruhe Reloaded meeting film.](https://www.youtube.com/watch?v=2PI4cNsDC5I) Linda recalls regular meetings in Stuttgart, Mannheim, Karlsruhe and Tübingen, and names Jump!ng_FreaK, B!g D, Robster and Moogle. [JCBW's Mannheim film.](https://www.youtube.com/watch?v=ayMTPjrAlr4) [A surviving copy of the crew's Tübingen film.](https://www.youtube.com/watch?v=wGhTcQu81oU) <!-- jun-event:474 -->
+  - [Jumpcrew Baden-Württemberg (JCBW) posts its Karlsruhe Reloaded meeting film.](https://www.youtube.com/watch?v=2PI4cNsDC5I) JCBW holds meetings in Stuttgart, Mannheim, Karlsruhe and Tübingen. Its dancers include Jump!ng_FreaK, B!g D, Robster and Moogle. [JCBW's Mannheim film.](https://www.youtube.com/watch?v=ayMTPjrAlr4) [A surviving copy of the crew's Tübingen film.](https://www.youtube.com/watch?v=wGhTcQu81oU) <!-- jun-event:474 -->
 - **August**:
   - Russia created its own aesthetic and tricks and called it The Sidejump.
   - [Eindhoven hosts a Jump Meeting on August 22; although the original video is now private, its title, date and embed record survive in the Jumpstylers.ru event archive.](https://jumpstylers.ru/forum/23-Event-Movies/642-jumpmeeting-eindhoven-22-08-2009-holland.html)
@@ -444,7 +444,7 @@ Add your Nation's information.
 - **November–December (uploads)**:
   - [GIJohnnyK posts a Jumpstyle clip from Kosovo on November 20, using “ArmyStyle” in the title.](https://www.youtube.com/watch?v=FwjHbZNALHA) The same account identifies Kosovo in the descriptions of [a December 24 upload](https://www.youtube.com/watch?v=9S-ziVKcRAg) and [a December 31 upload](https://www.youtube.com/watch?v=N1IrBqpKuqc). The uploads document dance footage from his time in Kosovo in 2009. <!-- jun-event:449 -->
 - **November 8 (upload)**:
-  - [StyleBreakerz publishes its first crew film, from Osnabrück.](https://www.youtube.com/watch?v=jfuGhmzHScM) The title credits Killisch, KhaNy, B0NG and Jobo. Linda also remembers Tommy, NoEx!t and LunaticZ as dancers in the northern German crew. <!-- jun-event:476 -->
+  - [StyleBreakerz publishes its first crew film, from Osnabrück.](https://www.youtube.com/watch?v=jfuGhmzHScM) The title credits Killisch, KhaNy, B0NG and Jobo. The crew’s subsequent films also credit [Tommy and NoEx!T](https://www.youtube.com/watch?v=WGQxTZdvcJA) and [LunaticZ](https://www.youtube.com/watch?v=zAn9IHnQULs). <!-- jun-event:476 -->
 - **November 28**:
   - [Gliwice hosts its third regional Polish Jump Meeting, preserved in the multilingual event archive at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/925-3rd-regional-jumpmeeting-in-gliwice-pl-28th-november-2009.html)
 - **December 12 (upload)**:
@@ -461,7 +461,7 @@ Add your Nation's information.
 - **During 2009**:
   - [The Hard&Jump Venezuela Hall of Fame records a national champion for the 2009 Liga Nacional de Jumpstyle Venezuela (1LNJV). The archived index identifies the league and result category.](https://web.archive.org/web/20120901005656/http://hardjumpvzla.ucoz.com:80/publ) <!-- jun-event:340 -->
 - **During 2009 (community record)**:
-  - Linda recalls the growth of southern Germany's Jumpstyle scene, including the emergence of Jumpforce Pforzheim (JfP) and Jumpcrew Rheinland-Pfalz alongside JCBW. <!-- jun-event:477 -->
+  - Regional crews expand the southern German Jumpstyle scene in 2009, including [Jumpcrew Baden-Württemberg](https://www.youtube.com/watch?v=2PI4cNsDC5I) and [Jumpcrew Rheinland-Pfalz](https://www.youtube.com/watch?v=XE3TJX_Rbbc). Jumpforce Pforzheim (JfP) also emerges. A [January 2010 video](https://www.youtube.com/watch?v=-ipr54Izg5o) documents JfP and JCBW dancers meeting. <!-- jun-event:477 -->
 
 ---
 
@@ -489,9 +489,9 @@ Add your Nation's information.
 - **April 3 (announced start)**:
   - [A contemporary notice announces the first Czech–Slovak Jumpstyle league, organized online by Jump4.cz and Jumpstyle.sk. It names April 3 as the scheduled start and describes video submissions from both countries.](https://www.chrudimka.cz/1-esko-slovenska-jumpstyle-liga) <!-- jun-event:318 -->
 - **April 3**:
-  - [JCBW holds its tenth official Stuttgart Jumpmeeting.](https://www.youtube.com/watch?v=bmi8DFZjsXo) [The crew publishes Stuttgart Choreo 2010 ahead of the meeting.](https://www.youtube.com/watch?v=AFSWNJPT5gU) Linda recalls its circulation among dancers outside Germany and the neon clothing, Air Max shoes and caps worn at meetings during this period. <!-- jun-event:478 -->
+  - [JCBW holds its tenth official Stuttgart Jumpmeeting.](https://www.youtube.com/watch?v=bmi8DFZjsXo) [The crew publishes Stuttgart Choreo 2010 ahead of the meeting.](https://www.youtube.com/watch?v=AFSWNJPT5gU) Dancers outside Germany also learned the choreography. Neon clothing, Air Max shoes and caps were common at meetings during this period. <!-- jun-event:478 -->
 - **April 6 (upload)**:
-  - [Rupart introduces himself and links to his Skyjumperz crew.](https://www.youtube.com/watch?v=XFpGNGYPBfU) Linda dates the crew's emergence in central Germany to this period and identifies Rupart as its leader. <!-- jun-event:479 -->
+  - [Rupart introduces himself and links to his Skyjumperz crew.](https://www.youtube.com/watch?v=XFpGNGYPBfU) Rupart leads Skyjumperz in central Germany. <!-- jun-event:479 -->
 - **April 10 (upload)**:
   - [A participant uploads a duo performance titled JumpStyle Venezuela – Duo Jump. The upload gives no city or filming date.](https://www.youtube.com/watch?v=dW2bXDZDgYk) <!-- jun-event:341 -->
 - **April 27 (upload)**:
@@ -527,8 +527,8 @@ Add your Nation's information.
   - The [2025 community review](global-review.md) additionally identifies Effect, Xardas, Groszek, DudQ, Woren/Anointed and Cost alongside the already documented Scot, Badsz, S1dej, Jagr, Spiady and Rey'Steal; it records Badsz's monthly `TopJumperz` compilations and the JumpstylePolskaPL channel as important distribution points.
   - The review also records a contemporary criticism: competitive emphasis on complexity and variety could displace musical timing, an unresolved debate carried into later league culture.
 - **During 2010 (community record)**:
-  - Linda recalls 2010 as a peak year for southern Germany's meetings. She dates the split of Jumpforce Pforzheim and the formation of Ravers Nation, later Ravers Nation Germany (RNG), to this period. <!-- jun-event:481 -->
-  - Linda recalls Tommy gaining prominence with StyleBreakerz during 2010. [DenloH and Tommy's 2012 Bro Power preview](https://www.youtube.com/watch?v=4KD0pfA8XFo) describes the project as a return to their 2010 collaboration. <!-- jun-event:482 -->
+  - Southern Germany’s Jumpstyle meeting circuit reaches a peak in 2010. Jumpforce Pforzheim splits and former members start Ravers Nation, later Ravers Nation Germany (RNG). A [May 2011 forum post by a dancer](https://www.unrealsoftware.de/forum_posts.php?goto=253971&post=240519&start=20) connects the two crews, and an [October 2011 crew film](https://www.youtube.com/watch?v=TuIViuRmIN0) uses the Ravers Nation Germany name. <!-- jun-event:481 -->
+  - Tommy becomes a prominent StyleBreakerz dancer. [His 2012 Bro Power preview with DenloH](https://www.youtube.com/watch?v=4KD0pfA8XFo) traces their collaboration to 2010. The [crew’s early 2011 film](https://www.youtube.com/watch?v=WGQxTZdvcJA) features Tommy. <!-- jun-event:482 -->
 
 ---
 
@@ -554,7 +554,7 @@ Add your Nation's information.
 - **May 1 (league end)**:
   - [The 2010/11 World JumpStyle League, which opened November 6, awards the solo title to Noise and DuoJump to Noise and Energy.](https://jumpstylers.ru/jumpstyle-league-winners.html) [Solo final.](https://www.youtube.com/watch?v=chKindSMHKs) [DuoJump final.](https://www.youtube.com/watch?v=yWPhTUn9aPg) <!-- jun-event:305 -->
 - **June 18**:
-  - [De Nischelhupper hosts Karlchen's JumpSensation Chapter 3 in Chemnitz.](https://www.youtube.com/watch?v=3sGZKptvVTI) The crew dates the event in its aftermovie. Linda dates Neon’s entry into the crew to 2011. <!-- jun-event:485 -->
+  - [De Nischelhupper hosts Karlchen's JumpSensation Chapter 3 in Chemnitz.](https://www.youtube.com/watch?v=3sGZKptvVTI) The crew dates the event in its aftermovie. Neon joins De Nischelhupper that year. <!-- jun-event:485 -->
 - **July 23 (upload)**:
   - [The dancer's upload Jumpstyle newbie Suriname identifies the country in the title. The description identifies the performance as beginner practice.](https://www.youtube.com/watch?v=9gTjXN5_HK0) <!-- jun-event:344 -->
 - **August 8 (final video upload)**:
@@ -562,7 +562,7 @@ Add your Nation's information.
 - **August 17 (upload)**:
   - [A participant publishes Jumpstyle and Shuffle footage and identifies Cuesta del Plomo in Managua, Nicaragua, as the filming location.](https://www.youtube.com/watch?v=PqCQYNWgYTk) <!-- jun-event:345 -->
 - **August 27**:
-  - [A participant films Jumpcrew Baden-Württemberg meeting Ravers Nation in Stuttgart.](https://www.youtube.com/watch?v=IfwKuPgUGfs) [A Ravers Nation preview from the team's channel.](https://www.youtube.com/watch?v=69u28khZNvI) Linda identifies Moogle, Dean, Linda and HEadbr3aker among RNG's dancers around this time. <!-- jun-event:486 -->
+  - [A participant films Jumpcrew Baden-Württemberg meeting Ravers Nation in Stuttgart.](https://www.youtube.com/watch?v=IfwKuPgUGfs) [A Ravers Nation preview from the team's channel.](https://www.youtube.com/watch?v=69u28khZNvI) RNG’s dancers around this time include Moogle, Dean, Linda and HEadbr3aker. <!-- jun-event:486 -->
 - **August 29 (league promotion upload)**:
   - [HardJump Venezuela publishes a video promoting a national league for Venezuelan jumpers. The archived forum labels the third national league as a 2011–2012 edition and lists a final-round results topic.](https://www.youtube.com/watch?v=SMIJmJlv5hg) [Archived organizing forum.](https://web.archive.org/web/20120901001716/http://hardjumpvzla.ucoz.com:80/forum) <!-- jun-event:346 -->
 - **September 10**:
@@ -580,7 +580,7 @@ Add your Nation's information.
 - **October 26**:
   - [The JTP Cup announces an open Jumpstyle championship of Ukraine in Kyiv with international participation; because the competition day is not preserved in the description, the upload date is used.](https://youtu.be/JjTxxsAWJ54)
 - **December 3**:
-  - [Jumpcrew Rheinland-Pfalz films its Koblenz meeting.](https://www.youtube.com/watch?v=_vShWTLbko8) Linda identifies eMPii and Mika among the crew's dancers during this period. <!-- jun-event:487 -->
+  - [Jumpcrew Rheinland-Pfalz films its Koblenz meeting.](https://www.youtube.com/watch?v=_vShWTLbko8) The crew’s dancers include eMPii and Mika. <!-- jun-event:487 -->
 - **December 7 (upload)**:
   - [AttackSkills Morelia posts footage of its second Jumpstyle and Shuffle meeting in Morelia, Michoacán.](https://www.youtube.com/watch?v=za0rp9UNl0o) <!-- jun-event:349 -->
 - **December 28**:
@@ -590,9 +590,9 @@ Add your Nation's information.
 - **During 2011**:
   - The [2025 community review](global-review.md) records Rooler competing in Italy, Wiewior/Kamilkadze leading a Czech league, Cost winning a Russian New Generation division, Shkap organizing in Ukraine, PowerJumper active with 2f2j and Luksy attending his first Kraków meeting.
   - The review preserves a distinctive clothing record: Russian dancers commonly wore beanies, slip-ons and loose `swag` trousers, while Polish dancers combined Sosho pants with white **Nike Ship** shoes and football boots.
-- **During 2011 (community record)**:
-  - Linda recalls Tommy from StyleBreakerz hosting the Global Jumpstyle League (GJL) on YouTube. <!-- jun-event:488 -->
-  - Linda recalls JCBW's regular activity falling away in 2011, with RNG and JcRLP remaining active as larger southern crews. [Footage from the August 2011 Stuttgart meeting](https://www.youtube.com/watch?v=IfwKuPgUGfs) and [Linda’s film from the 2014 Stuttgart meeting](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) both credit JCBW alongside RNG. <!-- jun-event:489 -->
+- **During 2011**:
+  - Tommy of StyleBreakerz and systm organise and judge the Global Jumpstyle League (GJL). The online league’s November final pairs Leslee with EvaN. [Leslee’s winning submission](https://www.youtube.com/watch?v=1kSvUTMgDDE) credits the organisers. [EvaN’s final submission.](https://www.youtube.com/watch?v=62eekSMsOGc) <!-- jun-event:488 -->
+  - [Footage from the August 2011 Stuttgart meeting](https://www.youtube.com/watch?v=IfwKuPgUGfs) and [the 2014 Stuttgart meeting](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) credits Jumpcrew Baden-Württemberg (JCBW) alongside Ravers Nation. Jumpcrew Rheinland-Pfalz also continues to hold meetings, including [Koblenz in 2011](https://www.youtube.com/watch?v=_vShWTLbko8). <!-- jun-event:489 -->
 
 ---
 
@@ -642,7 +642,7 @@ Add your Nation's information.
 - **August 19 (upload)**:
   - [Kévin f. uploads a dance video titled “Jumpstyle (hardjump - tjp)”.](https://www.youtube.com/watch?v=yPjk-wJjEXU) <!-- jun-event:436 -->
 - **August 25**:
-  - [Linda's aftermovie dates a Stuttgart Jumpmeeting to August 25.](https://www.youtube.com/watch?v=9ipMj6sxeCY) Linda recalls that fewer meetings were being held by 2012. <!-- jun-event:491 -->
+  - [Linda's aftermovie dates a Stuttgart Jumpmeeting to August 25.](https://www.youtube.com/watch?v=9ipMj6sxeCY) Southern Germany’s meeting calendar becomes less active around this time. <!-- jun-event:491 -->
   - [Bleen Wave Attack holds its birthday meeting in Rostock.](https://www.youtube.com/watch?v=PCU8cTTQIKM) The crew's description dates its first meeting to August 27, 2011. <!-- jun-event:492 -->
 - **August 27 (league end)**:
   - [The Russian Summer JumpStyle League runs from May 1 to August 27 and names BioUniT the HardFreeStyle champion, T.o.x.i.c the SideJump champion, and JW and SheVa the Random Feat winners.](https://jumpstylers.ru/jumpstyle-league-winners.html) [HardFreeStyle final.](https://www.youtube.com/watch?v=wJPJQa6rucY) [Random Feat final.](https://www.youtube.com/watch?v=h6rw2JqPMRg) <!-- jun-event:309 -->
@@ -653,9 +653,9 @@ Add your Nation's information.
 - **October 28 (upload)**:
   - [WianekJumper's video shows a large multijump at the seventh national Jumpstyle meeting in Kraków. October 28 is the 2012 upload date; the film's metadata does not give a separate meeting date.](https://www.youtube.com/watch?v=odfmHe2-_Mo) <!-- jun-event:182 -->
 - **November–December (final videos)**:
-  - [Rupart publishes the German League final pairing Tkay of Bleen Wave Attack and Moogle of Ravers Nation Germany.](https://www.youtube.com/watch?v=T0GcLYq6220&t=28s) Moogle also posts his [November final entry](https://www.youtube.com/watch?v=CZcBTsxjWYA) and [December final entry](https://www.youtube.com/watch?v=_Nd9uG310hE). Linda records Rupart as the host and Tkay as the winner. <!-- jun-event:494 -->
+  - [Rupart publishes the German League final pairing Tkay of Bleen Wave Attack and Moogle of Ravers Nation Germany.](https://www.youtube.com/watch?v=T0GcLYq6220&t=28s) Moogle also posts his [November final entry](https://www.youtube.com/watch?v=CZcBTsxjWYA) and [December final entry](https://www.youtube.com/watch?v=_Nd9uG310hE). Rupart hosts the league, and Tkay wins the final. <!-- jun-event:494 -->
 - **November 3 (upload)**:
-  - [Bleen Wave Attack (BWA) releases its 2012 crew film.](https://www.youtube.com/watch?v=lYijrR9Fs4o) Linda describes a crew drawing dancers from existing teams in central and northern Germany. She names Paul (Hardstyleking or HSK), Ceddicus, Ravestar, Blizz, Ranelle, Tkay and Palma. <!-- jun-event:493 -->
+  - [Bleen Wave Attack (BWA) releases its 2012 crew film.](https://www.youtube.com/watch?v=lYijrR9Fs4o) The crew brings together dancers from teams in central and northern Germany, including Paul (Hardstyleking or HSK), Ceddicus, Ravestar, Blizz, Ranelle, Tkay and Palma. <!-- jun-event:493 -->
 - **November 13**:
   - [A Jumpstyle reunion is documented at Teatro Metropolitano in Tampico, Mexico, featuring Ownstyle and Hardjump; because no separate event date is stated, the upload date is used.](https://youtu.be/TNXwiscLY98)
 - **December 8**:
@@ -663,7 +663,7 @@ Add your Nation's information.
 - **During 2012 (organizer calendar)**:
   - [Hard&Jump Venezuela's archived calendar lists the fifth meeting in Caracas as completed. The calendar was captured on September 1 and gives no event day.](https://web.archive.org/web/20120901001717/http://hardjumpvzla.ucoz.com:80/index/eventos_proximos_de_hjv_2011_2012/0-4) <!-- jun-event:389 -->
 - **During 2012 (community record)**:
-  - Linda recalls former StyleBreakerz dancers staying active through Insane Stylez, whose members included Tommy, Neon and Rupart. She dates Infinity's entry into JcRLP to 2012. <!-- jun-event:495 -->
+  - Former StyleBreakerz dancers continue with Insane Stylez. [The crew’s 2012 film](https://www.youtube.com/watch?v=x_SWB7Dh3g4) features Tommy and Rupart. [A later league entry](https://www.youtube.com/watch?v=MjDrHxUBdfM) features Tommy, SiZe and Neon. Infinity joins Jumpcrew Rheinland-Pfalz in 2012 and [films a session with eMPii in Schwabsburg](https://www.youtube.com/watch?v=NlKUwa64Jcg). <!-- jun-event:495 -->
 
 ---
 
@@ -679,13 +679,13 @@ Add your Nation's information.
 - **February**:
   - Jumpstyle becomes a niche competitive dance formed by a league-driven Global Community.
 - **February 2**:
-  - [Bleen Wave Attack films its February 2 Jumpstyle meeting in Berlin.](https://www.youtube.com/watch?v=2_kttCeBFvM) Linda recalls that the crew gained dancers and visibility in 2013. <!-- jun-event:496 -->
+  - [Bleen Wave Attack films its February 2 Jumpstyle meeting in Berlin.](https://www.youtube.com/watch?v=2_kttCeBFvM) The crew attracts more dancers through 2013. <!-- jun-event:496 -->
 - **February 24**:
   - [Belgian pioneer Da Boy Tommy dies at age 36 following a road accident. His records, including "Halloween" and "Candyman", remain foundational documents of the genre's first commercial era.](https://qmusic.be/nieuws/da-boy-tommyis-overleden-1-1)
 - **February 26–27 (video publication)**:
   - [The Line of Best Fit presents the music video for Broke and MØ’s Let The Youth Go Mad on February 26 and identifies the lead performer as Danish Jumpstyle dancer Tobias Dahl Larsen.](https://www.thelineofbestfit.com/videos/music-video/watch-broke-feat-mo-let-the-youth-go-mad-119280) [Fake Diamond Records publishes the video on YouTube the following day.](https://www.youtube.com/watch?v=-3LwAU27o4g) <!-- jun-event:400 -->
 - **May 4**:
-  - [Linda films Ravers Nation Germany and Jumpcrew Rheinland-Pfalz meeting in Mannheim.](https://www.youtube.com/watch?v=lzbX7X5oewk&t=55s) Linda recalls meeting Infinity in person for the first time there. <!-- jun-event:497 -->
+  - [Linda films Ravers Nation Germany and Jumpcrew Rheinland-Pfalz meeting in Mannheim.](https://www.youtube.com/watch?v=lzbX7X5oewk&t=55s) Infinity and Linda meet in person for the first time there. <!-- jun-event:497 -->
 - **May 13**:
   - [Meet Up 3 in Tampico stages official Jumpstyle and Shuffle tournaments; because no separate event date is stated, the upload date is used.](https://youtu.be/nDV1pn-ti-o)
 - **June 21**:
@@ -702,7 +702,7 @@ Add your Nation's information.
 - **2012–13 school year (project)**:
   - [Class A2 at the Second General Lyceum of Kaisariani, Greece, lists Jumpstyle among street-dance styles in its school project “Ας Κρατήσουν οι Χοροί”.](https://2lyk-kaisar.att.sch.gr/wp-content/uploads/2022/08/AsKratisounOiXoroi.pdf#page=6) The project’s cover dates it to the 2012–13 school year. <!-- jun-event:423 -->
 - **During 2013 (community record)**:
-  - Linda dates Grazi and Pika joining RNG to 2013 and recalls Skyjumperz becoming less active around the same time. <!-- jun-event:498 -->
+  - Grazi and Pika join Ravers Nation Germany, and Skyjumperz activity declines around this time. [A March 2014 performance in Birkenfeld](https://www.youtube.com/watch?v=zICOtCesOfE) credits both dancers alongside fellow RNG members Linda and Toffi. <!-- jun-event:498 -->
 
 ---
 
@@ -710,9 +710,9 @@ Add your Nation's information.
 - **January**:
   - Mreaggle joins Jumpstyle Brasil on Facebook, then managed by Tibirius, but then stops due to poor adaptation to shin splints, also known as Jumper's Shin Splints.
 - **January 25**:
-  - [Jumpcrew Rheinland-Pfalz films a Jumpstyle and Shuffle meet-up in Mainz, edited by eMPii.](https://www.youtube.com/watch?v=FxK0CrH3YPo) Linda remembers it as the crew's final film and recalls that eMPii and Infinity remained active. <!-- jun-event:499 -->
+  - [Jumpcrew Rheinland-Pfalz films a Jumpstyle and Shuffle meet-up in Mainz, edited by eMPii.](https://www.youtube.com/watch?v=FxK0CrH3YPo) It is the last known crew film. eMPii and Infinity continue dancing. <!-- jun-event:499 -->
 - **March 8**:
-  - [De Nischelhupper performs at the Chemnitz Dance Parade.](https://www.youtube.com/watch?v=7PODEuo9ooQ) Linda recalls the crew giving several live performances in eastern Germany during 2014. <!-- jun-event:500 -->
+  - [De Nischelhupper performs at the Chemnitz Dance Parade.](https://www.youtube.com/watch?v=7PODEuo9ooQ) The crew also appears on the [TAF Deutschland Cup programme in Wittenberg](https://www.wittenberg.de/downloads/datei/YmI1YTNhZDcyNjAwMTc0ZG85aGpJNldPVDIwaG91MkVkOTJyVWU3RTQwNTNvNzJDeG11bEZjRFRJd3FaeHBXUHFDNXBFb1pNZTBScXBoN0dJNFk4UmV3b2hqdTNrVllKT0IyRU44YWpLY3BwK2RtN3Y2pkRUtacFUrdGdi#page=16). <!-- jun-event:500 -->
 - **April 5**:
   - [Dalter Jumper publishes the official video of the third Mexico Jumpstyle meeting, credited to SJA and SHS. The title dates the event to April 5.](https://www.youtube.com/watch?v=6NYHD-FKHX0) <!-- jun-event:356 -->
 - **April 12 (upload)**:
@@ -720,9 +720,9 @@ Add your Nation's information.
 - **April 19**:
   - [Indonesian jumpers hold a meeting at UNEX Place in Pamulang, with the event film designed around collective participation rather than isolated solos.](https://youtu.be/eODPx5RgK6w)
 - **April 24**:
-  - [Linda films the Stuttgart Jumpmeeting credited to JCBW and Ravers Nation Germany.](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) Linda credits RNG with organising what she remembers as the last Stuttgart meeting in this series. <!-- jun-event:501 -->
+  - [Linda films the Stuttgart Jumpmeeting credited to JCBW and Ravers Nation Germany.](https://www.youtube.com/watch?v=mK2jCWVN3Mk&t=45s) Ravers Nation Germany organises this last known Stuttgart meeting in the series. <!-- jun-event:501 -->
 - **April 26**:
-  - [Bleen Wave Attack films its Jumpstyle meeting in Schwerin.](https://www.youtube.com/watch?v=hIuCkRz1w40) Linda recalls the crew continuing to grow during 2014. <!-- jun-event:502 -->
+  - [Bleen Wave Attack films its Jumpstyle meeting in Schwerin.](https://www.youtube.com/watch?v=hIuCkRz1w40) The crew continues to grow in 2014. <!-- jun-event:502 -->
 - **June 20 (final video upload)**:
   - [Wiewiór wins the ninth JumpstylePolska league. His June 20 upload identifies KamiLL as the other finalist.](https://www.youtube.com/watch?v=oCya7ecivs4) [KamiLL's April group-stage video identifies the same edition.](https://www.youtube.com/watch?v=H0ncU3P1zu0) [Competition archive and participant account.](https://github.com/Mreaggle/JumpstyleUnitedNations/tree/main/JumpstyleArchive/JumpstyleCompetitionsDatabase#jumpstylepolskapl) <!-- jun-event:391 -->
 - **July 21 (upload)**:
@@ -741,7 +741,7 @@ Add your Nation's information.
 - **December 27**:
   - [Ownstylerz.ID organizes an Indonesian Jump Meeting at Gelora Bung Karno, explicitly thanking the participating jumpers and announcing a future edition.](https://youtu.be/-6S1BUMJYps)
 - **During 2014 (community record)**:
-  - Linda dates Midna's entry into Ravers Nation Germany to 2014. <!-- jun-event:503 -->
+  - Midna joins Ravers Nation Germany. [Her duo with Linda](https://www.youtube.com/watch?v=LjPr0luKZdo), reuploaded in 2021, was filmed in summer 2014. <!-- jun-event:503 -->
 
 ---
 
@@ -753,7 +753,7 @@ Add your Nation's information.
 - **April 4**:
   - [Dalter Jumper publishes the official video of the fourth Jumpstyle meeting in Mexico City, credited to SJA and AS and dated April 4.](https://www.youtube.com/watch?v=DNc-61tZx2c) <!-- jun-event:359 -->
 - **June 13**:
-  - [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- jun-event:504 -->
+  - [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Dancers attend from Germany, Poland, France, Ukraine and Czechia, with some meeting in person for the first time. Schachti of Germany defeats Shkap of Ukraine in the final of an impromptu live tournament. <!-- jun-event:504 -->
 - **July 13 (upload)**:
   - [Anthony Leclercq publishes a demonstration of the Jump he associates with Cherry Moon in 1990s Belgium.](https://www.youtube.com/watch?v=OzDRDtBvGfE&t=6s) The demonstration shows the forward-and-back steps and arm motion of the club style known as skiën. July 13, 2015 is the upload date of this retrospective demonstration. <!-- jun-event:470 -->
 - **July 26**:
@@ -770,11 +770,11 @@ Add your Nation's information.
   - [Jumpstylers.ru preserves a dedicated Russian Jumpstyle League 2015 index as well as the fourth Russian championship, showing that the competitive archive remained active well beyond its first wave.](https://jumpstylers.ru/site-map.html)
   - The [2025 community review](global-review.md) records Kuba and Jacopo in Italy taking over organization of the World Jumpstyle League.
 - **December 12**:
-  - [Owen films the second Christmas Jumpstyle Meeting.](https://www.youtube.com/watch?v=FjZ4CH8LV7o) Linda places it in Hamburg and remembers the meeting as bringing together dancers from northern and southern Germany. <!-- jun-event:505 -->
+  - [Owen films the second Christmas Jumpstyle Meeting.](https://www.youtube.com/watch?v=FjZ4CH8LV7o) The Hamburg meeting brings together dancers from northern and southern Germany. <!-- jun-event:505 -->
 - **December 29 (upload)**:
-  - [De Nischelhupper publishes Karlchen's JumpSensation Chapter 7 in Chemnitz.](https://www.youtube.com/watch?v=OpDOP1DcaZU) The film credits dancers from Rugia, JcRLP, Jumpteam Zwickau, Another Force and De Nischelhupper. Linda recalls that the crew continued both meetings and public performances. <!-- jun-event:506 -->
+  - [De Nischelhupper publishes Karlchen's JumpSensation Chapter 7 in Chemnitz.](https://www.youtube.com/watch?v=OpDOP1DcaZU) The film credits dancers from Rugia, JcRLP, Jumpteam Zwickau, Another Force and De Nischelhupper. The crew remains active in meetings and public performances. <!-- jun-event:506 -->
 - **During 2015 (community record)**:
-  - Linda recalls BWA becoming less active and Ravers Nation Germany splitting up. Former RNG dancers Linda, Grazi and Midna continued in Supporting Power Jumpstyle Team (SPJT). <!-- jun-event:507 -->
+  - Bleen Wave Attack becomes less active and Ravers Nation Germany splits. Former RNG dancers Linda, Grazi and Midna continue in Supporting Power Jumpstyle Team (SPJT). [An early SPJT film](https://www.youtube.com/watch?v=I_7Tvj0A52E), published in April 2016, features all three. <!-- jun-event:507 -->
 
 ---
 
@@ -783,11 +783,11 @@ Add your Nation's information.
 - **April 23**:
   - [De Nischelhupper hosts Karlchen's JumpSensation Chapter 8 in Chemnitz.](https://www.youtube.com/watch?v=mFJepqUaEM0) [The organiser's trailer confirms the date.](https://www.youtube.com/watch?v=WIwBxgPdpWo) [Linda's film shows her and Grazi at the meeting.](https://www.youtube.com/watch?v=NX6hN4BFQtA) <!-- jun-event:508 -->
 - **April 23 (upload)**:
-  - [Bleen Wave Attack publishes a birthday film for Ceddicus.](https://www.youtube.com/watch?v=hIbShVE_sVI) Linda identifies it as the last BWA upload she recalls. <!-- jun-event:509 -->
+  - [Bleen Wave Attack publishes a birthday film for Ceddicus.](https://www.youtube.com/watch?v=hIbShVE_sVI) It is the last known upload on the crew’s channel. <!-- jun-event:509 -->
 - **July (reported July 11–12)**:
   - [The fifth nationwide Jumpstyle meeting in Kędzierzyn-Koźle, Poland, brings several dozen dancers to the area in front of Kino Chemik. Local coverage records Kentucky's Jumpers and the municipal cultural centre as organizers and names visitors from Łódź, Pabianice, Poznań and Gliwice.](https://sbc.org.pl/Content/457778/26.pdf) [Regional report.](https://raciborz.com.pl/2016/07/11/v-ogolnopolski-zlot-jumpstyle-w-kedzierzynie-kozlu.html) <!-- jun-event:284 -->
 - **July 23**:
-  - [Owen films the second International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s) Linda records Ducj first and JC second in solo, Bartox and Radnaro of Poland first in duo, Ranelle best on-beat and Linda best female jumper. <!-- jun-event:510 -->
+  - [Owen films the second International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=ere6fDYJ3oc&t=1s) Ducj wins the solo division and [JC places second](https://www.youtube.com/watch?v=VnK-3urnMYU). Bartox and Radnaro of Poland win duo, Ranelle wins best on-beat and Linda wins best female jumper. <!-- jun-event:510 -->
 - **July 30**:
   - [The second local Jumpstyle gathering in Tuczępy, Poland, follows the 2015 youth project. The municipal bulletin documents workshops, demonstrations and a competition, with the local cultural centre and the Polish Hard Dance Team community involved.](https://www.tuczepy.pl/asp/pliki/gazeta/xviii.pdf#page=21) <!-- jun-event:297 -->
 - **August 7**:
@@ -820,13 +820,13 @@ Add your Nation's information.
 - **May 31–June 1**:
   - [Festival TransAmériques presents (LA)HORDE's To Da Bone at Théâtre Rouge du Conservatoire in Montréal. The festival archive records the May 31 and June 1 performances of the work developed with Jumpstyle dancers.](https://fta.ca/en/programme/to-da-bone) <!-- jun-event:323 -->
 - **June 3**:
-  - [De Nischelhupper holds Karlchen's JumpSensation Chapter 10 in Chemnitz.](https://www.youtube.com/watch?v=T_wYRgzNIaU) Its aftermovie dates the meetup and names B-Plan as the afterparty venue. Linda records Midna defeating Ducj in the live final. <!-- jun-event:512 -->
+  - [De Nischelhupper holds Karlchen's JumpSensation Chapter 10 in Chemnitz.](https://www.youtube.com/watch?v=T_wYRgzNIaU) Its aftermovie dates the meetup and names B-Plan as the afterparty venue. Midna defeats Ducj in the live final. <!-- jun-event:512 -->
 - **June 9**:
   - [Hardfall Festival takes place at Estação Marquês in São Paulo, with Wildstylez, Villain, D-Stroyer and Wav3motion among the advertised acts.](https://beatforbeat.com.br/site/hardfall-festival-2017/) [Dourado’s film documents Fireborn Squad dancing at the festival.](https://www.youtube.com/watch?v=_fpPZotcdV8) <!-- jun-event:440 -->
 - **July 21**:
   - [Argentina Hard Dance Generation holds the first day of its national meet-up at Puerto Madero in Buenos Aires, preserving a multi-day national gathering.](https://youtu.be/1MWGNirsNRg)
 - **August 10 (upload)**:
-  - [Hardstyle Nations footage documents the third International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=QAt0D2AZ1hA) [Vichur's report from the same meeting.](https://www.youtube.com/watch?v=VwoK9Sj015M&t=114s) Linda remembers it as the final edition of that Berlin series. <!-- jun-event:513 -->
+  - [Hardstyle Nations footage documents the third International Jumpstyle Meeting in Berlin.](https://www.youtube.com/watch?v=QAt0D2AZ1hA) [Vichur's report from the same meeting.](https://www.youtube.com/watch?v=VwoK9Sj015M&t=114s) This is the last known edition of Owen’s Berlin series. <!-- jun-event:513 -->
 - **August 12**:
   - [The organizer's film dates Jumpstyle Brasil's first national meeting in São Paulo to August 12.](https://www.youtube.com/watch?v=PVBPboYrygQ) <!-- jun-event:364 -->
 - **August 14**:
@@ -838,7 +838,7 @@ Add your Nation's information.
 - **October 6**:
   - [Hardfall Horror Show takes place at Fabrique Club in São Paulo.](https://www.sympla.com.br/evento/lgc/177582) [The advertised line-up includes Audiotricz, Adrenalize, Sickddellz, D-Stroyer and Wav3motion.](https://playbpm.com.br/noticias/18443-2/) [Dourado documents Fireborn Squad dancing at this edition.](https://www.youtube.com/watch?v=mbYB6EHc14I) <!-- jun-event:441 -->
 - **October 28 (upload)**:
-  - [FootPrints publishes Unleashed, a project filmed near Lille with twelve international dancers.](https://www.youtube.com/watch?v=HmiFJHsISI8) Linda identifies herself and Infinity among the participants. <!-- jun-event:514 -->
+  - [FootPrints publishes Unleashed, a project filmed near Lille with twelve international dancers.](https://www.youtube.com/watch?v=HmiFJHsISI8) Linda and Infinity are among the participants. <!-- jun-event:514 -->
 - **December 4 (upload)**:
   - [Jumpstyle Peru Community posts a live show that the group describes as its first Jumpstyle presentation. The upload gives no venue or performance date.](https://www.youtube.com/watch?v=iVZkkOysXX0) <!-- jun-event:366 -->
 - **December 11 (upload)**:
@@ -849,8 +849,6 @@ Add your Nation's information.
   - [Sr Gillespie posts a Jumpstyle video whose title names Montevideo and says 2018. YouTube dates the upload to December 26, 2017. The filming date remains unspecified.](https://www.youtube.com/watch?v=BBhma820n14) <!-- jun-event:368 -->
 - **During 2017**:
   - The [2025 community review](global-review.md) records an earlier collaborative Jumpstyle Timeline project becoming inactive, an important predecessor to the later JUN archive.
-- **After 2017 (community record)**:
-  - Linda recalls the German informal meeting circuit contracting after 2017. Individual dancers and small groups continued to practise and travel. <!-- jun-event:515 -->
 
 ---
 
@@ -861,10 +859,12 @@ Add your Nation's information.
   - [Teatro Municipal do Porto lists the Portuguese premiere of (LA)HORDE's To Da Bone at Rivoli. The co-producer's programme explains its focus on Jumpstyle and other online dance scenes.](https://www.teatromunicipaldoporto.pt/pt/programa/la-horde-fr-to-da-bone-estreia-nacional-coproducao/) <!-- jun-event:324 -->
 - **May 19**:
   - [(LA)HORDE and La Gaîté Lyrique organize the 150 BPM night in Paris with Jumpstyle dancers, Hardstyle and Gabber, extending "To Da Bone" into a community event.](https://collectiflahorde.com/production/age-of-content)
+- **May (Chemnitz meeting)**:
+  - German crews continue to organise Jumpstyle meetings after 2017. De Nischelhupper holds Karlchen’s JumpSensation Chapter 11 in Chemnitz in May 2018. [The organiser’s trailer](https://www.youtube.com/watch?v=v_J1_yKxs68) and [the official aftermovie](https://www.youtube.com/watch?v=uUby7IOOtsU) document the meeting. <!-- jun-event:515 -->
 - **July 14**:
   - ["To Da Bone" reaches Amsterdam's Julidans festival during an international tour that also takes the European Jumpstyle cast to Portugal, Canada and other stages.](https://www.institutfrancais.com/fr/magazine/spectacle-vivant-musique/da-bone-lahorde)
 - **July 28**:
-  - [An international Jumpstyle meeting takes place at La Villette in Paris.](https://www.youtube.com/watch?v=FzL6YlvV8uM) Linda recalls German participants Ducj, Infinity, Linda, Grazi and Midna, and records Infinity winning the live tournament. <!-- jun-event:516 -->
+  - [An international Jumpstyle meeting takes place at La Villette in Paris.](https://www.youtube.com/watch?v=FzL6YlvV8uM) The [event programme](https://www.youtube.com/watch?v=pBpHzM--lxs) includes a live tournament. German participants include Ducj, Infinity, Linda, Grazi and Midna. Infinity wins the live tournament and publishes [his own footage from the meeting](https://www.youtube.com/watch?v=yh83SLE1Pxc). <!-- jun-event:516 -->
 - **September 15**:
   - [Bass Events launches Flashback Festival in Belgium, creating a recurring event dedicated to the earlier Jump and harder-styles repertoire.](https://www.bassevents.be/tags/flashback-festival)
 - **October 29**:
@@ -872,7 +872,7 @@ Add your Nation's information.
 - **December 9 (upload)**:
   - [Zereft publishes footage of a DRL Jumpstyle match against Lixter. The title identifies Zereft with Mexico and Lixter with Nicaragua.](https://www.youtube.com/watch?v=ETIYoovxRkY) <!-- jun-event:369 -->
 - **December 23 (upload)**:
-  - [Supporting Power Jumpstyle Team publishes its 2018 crew film.](https://www.youtube.com/watch?v=isFeMNeHWq8&t=373s) The credits name Linda, Midna, Beatz and Daniel Pika. Linda identifies it as the crew's last film. <!-- jun-event:517 -->
+  - [Supporting Power Jumpstyle Team publishes its 2018 crew film.](https://www.youtube.com/watch?v=isFeMNeHWq8&t=373s) The credits name Linda, Midna, Beatz and Daniel Pika. It is the last known SPJT crew film. <!-- jun-event:517 -->
 
 ---
 
@@ -886,7 +886,7 @@ Add your Nation's information.
 - **March 29–30**:
   - [Dansens Hus programmes two main-stage performances of (LA)HORDE's To Da Bone in Stockholm on March 29 and 30. The programme describes a cast of European Jumpstyle dancers.](https://dansenshus.se/program/to-da-bone/) [Venue's year-end report.](https://dansenshus.se/wp-content/uploads/2020/10/verksamhetsberattelse_2019.pdf) <!-- jun-event:325 -->
 - **April 12**:
-  - [Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow.](https://www.youtube.com/watch?v=5rkRH0fIACw) [BioUniT's footage of the Jumpstyle division.](https://www.youtube.com/watch?v=7DvmIVSN3bA) Linda records Infinity placing second and her own role as a judge. <!-- jun-event:518 -->
+  - [Lana Tikhomirova hosts the Russian Hard Dance Championship in Moscow.](https://www.youtube.com/watch?v=5rkRH0fIACw) [BioUniT's footage of the Jumpstyle division.](https://www.youtube.com/watch?v=7DvmIVSN3bA) Infinity places second in Jumpstyle, and Linda serves as a judge. <!-- jun-event:518 -->
 - **April 13**:
   - [The municipal cultural centre in Wojkowice, Poland, hosts a national Jumpstyle tournament with 26 competitors across two categories. Its report records a panel including Polish dancers Xardas, Kadze and Sosho and Ukrainian choreographer Shkap.](https://www.mokwojkowice.pl/i-ogolnopolski-turniej-taneczny-jumpstyle/) [Dated organizer programme.](https://www.mokwojkowice.pl/wydarzenie/ogolnopolski-turniej-taneczny-jumpstyle-w-wojkowicach/) <!-- jun-event:286 -->
 - **April 21**:
@@ -896,7 +896,7 @@ Add your Nation's information.
 - **July 5 (upload)**:
   - [A dancer publishes a video titled Jumpstyle – Ecuador and describes it as Hardstyle and Jumpstyle.](https://www.youtube.com/watch?v=2bc62MJw9L4) <!-- jun-event:371 -->
 - **July 13–14**:
-  - [The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup.](https://www.youtube.com/watch?v=ev0PZ8sZNYc) [Infinity's footage.](https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s) [Linda's footage.](https://www.youtube.com/watch?v=j9yi2hfhH84) Linda recalls travelling with Infinity and Grazi. She records that she and Infinity both went out in the medium-division quarterfinals and that she and Grazi placed third in choreography. <!-- jun-event:519 -->
+  - [The World Hard Dance Championship draws dancers to Katowice for a July 13 competition and July 14 meetup.](https://www.youtube.com/watch?v=ev0PZ8sZNYc) [Infinity's footage.](https://www.youtube.com/watch?v=yzu1ZGScu94&t=43s) [Linda's footage.](https://www.youtube.com/watch?v=j9yi2hfhH84) Infinity, Linda and Grazi represent Germany. Infinity and Linda reach the quarterfinals of the medium division. Grazi and Linda place third in choreography. <!-- jun-event:519 -->
 - **September 7 (screening programme)**:
   - [The Bucharest International Dance Film Festival lists (LA)HORDE’s Novaciéries in the Corporealities programme and describes its use of Jumpstyle.](https://www.bidff.ro/emotional-bodies-ro) [The National Centre for Dance in Bucharest dates the screening to September 7.](https://cndb.ro/events/bucharest-international-dance-film-festival-5-4/) [The company’s 2015 teaser.](https://www.youtube.com/watch?v=cCDbHFHGUMI) <!-- jun-event:401 -->
 - **September 14**:
@@ -926,13 +926,13 @@ Add your Nation's information.
 - **August 31 (upload)**:
   - [The Andrea Alvarez channel posts a solo dance clip titled “Jumpstyle paraguay 2020 hardjump”.](https://www.youtube.com/watch?v=9jms_pn5Rjc) The same channel publishes [a Paraguay-labelled Melbourne Shuffle clip](https://www.youtube.com/watch?v=Qn_r8ToNvjc) and [a later video labelled with Jumpstyle, Shuffle and skank](https://www.youtube.com/watch?v=fpS7EbLzgwo). <!-- jun-event:456 -->
 - **September 12 (upload)**:
-  - [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Infinity, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) Linda recalls attending with fellow German dancers Infinity and Midna. <!-- jun-event:444 -->
+  - [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Infinity, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) Linda, Infinity and Midna attend from Germany. <!-- jun-event:444 -->
 - **October 24 (league notice)**:
   - [Jumpstyle Chile announces an extension to October 24 for submissions to its 2020 Cuadrangular and explains how late submissions affect team scores.](https://www.youtube.com/watch?v=FZ4_iXrOzII) <!-- jun-event:373 -->
 - **During 2020**:
   - The [2025 community review](global-review.md) records a WJL 2020 Bronze League and identifies Yabujin's aliases and `Yabujincore`/`Xpiritualism` aesthetics as a bridge to a TikTok generation that often discovered the dance outside established competitive communities.
-- **During 2020 (community record)**:
-  - Linda recalls the COVID-19 pandemic interrupting most German training sessions, meetings and international travel during 2020. <!-- jun-event:521 -->
+- **During 2020**:
+  - COVID-19 restrictions interrupt in-person Jumpstyle training and competitions in Germany. The [2020 German Jumpstyle and Shuffle Championship is cancelled](https://www.tanzsport.de/files/tanzsport/tanzspiegel/mantel/2020/2020_08_komplett.pdf#page=48). [Lehrter SV documents the training restrictions](https://lehrtersv.de/media/attachments/2022/01/04/zeitung-lsv_2_0521_web.pdf#page=39) and the move to an online cup in 2021. <!-- jun-event:521 -->
 
 ---
 
@@ -946,7 +946,7 @@ Add your Nation's information.
 - **October 2**:
   - [Flashback Festival resumes in Belgium after its 2020 interruption, continuing its official Jump and harder-styles programme.](https://www.bassevents.be/tags/flashback-festival)
 - **During 2021 (community record)**:
-  - Linda recalls Germany entering WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and being eliminated in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- jun-event:522 -->
+  - Germany enters WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and goes out in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- jun-event:522 -->
 
 ---
 
@@ -972,11 +972,11 @@ Add your Nation's information.
 - **May 13**:
   - [Flashback Festival stages another Belgian edition, sustaining a dedicated festival platform for Jump, Tek and related harder styles.](https://www.bassevents.be/tags/flashback-festival)
 - **May 22 (uploads)**:
-  - [Germany faces Indonesia in the WJC Nations quarterfinals.](https://www.youtube.com/watch?v=XhJRiJlNIy0) [Indonesia's quarterfinal submission.](https://www.youtube.com/watch?v=jhzPMjEMANg) [Germany's selection film](https://www.youtube.com/watch?v=d0icOwZsQsw) and the quarterfinal credit Infinity, Neon, ChrizZz, Linda and Robber. Linda recalls a quarterfinal exit and also names Ceddicus in her account of Germany's 2023 team. <!-- jun-event:523 -->
+  - [Germany faces Indonesia in the WJC Nations quarterfinals and goes out in that round.](https://www.youtube.com/watch?v=XhJRiJlNIy0) [Indonesia's quarterfinal submission.](https://www.youtube.com/watch?v=jhzPMjEMANg) [Germany's selection film](https://www.youtube.com/watch?v=d0icOwZsQsw) and the quarterfinal credit Infinity, Neon, ChrizZz, Linda and Robber. <!-- jun-event:523 -->
 - **June 10 (upload)**:
   - [Poland’s Atomic Destination Team publishes a surprise Jumpstyle performance for the wedding of teammate Kajtek. Xardas films the routine, which features Kajtek alongside his teammates.](https://www.youtube.com/watch?v=_s2jMzIqku0) <!-- jun-event:446 -->
 - **July 29**:
-  - [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- jun-event:524 -->
+  - [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda and Infinity perform alongside dancers from France and Poland. <!-- jun-event:524 -->
 - **August 4**:
   - [A self-recorded practice film dates a Jumpstyle session by the Han River to August 4. The dancer describes it as a record of practising HardJump and spins.](https://www.youtube.com/watch?v=nQHQ-j5H4yo) <!-- jun-event:327 -->
 - **August 7**:
@@ -1011,7 +1011,7 @@ Add your Nation's information.
 - **April**:
   - New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood.
 - **April 3 (release)**:
-  - [Papi Jumper releases the music video for Sky.](https://www.youtube.com/watch?v=CKjNuj3PTZY) Linda identifies herself in the cast with French jumpers. [Papi Records' single and cover.](https://music.apple.com/us/song/1736130267) <!-- jun-event:525 -->
+  - [Papi Jumper releases the music video for Sky.](https://www.youtube.com/watch?v=CKjNuj3PTZY) Linda performs in the video alongside French jumpers. [Papi Records' single and cover.](https://music.apple.com/us/song/1736130267) <!-- jun-event:525 -->
 - **August 10**:
   - [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) The organiser also credits Infinity alongside Linda among the international dancers. Both represented the German scene. <!-- jun-event:447 -->
 - **August 25**:
@@ -1093,7 +1093,7 @@ Add your Nation's information.
 - **December 21 (upload)**:
   - [Latvian jumper EV posts his World Jumpstyle League 2025 Division 2 final submission against Gvazde.](https://www.youtube.com/watch?v=v6SJkzxRa8s) The video identifies the pairing and round. [EV is listed under Latvia in the JUN contributor archive.](https://github.com/Mreaggle/JumpstyleUnitedNations/blob/main/Volunteers.md#latvia) <!-- jun-event:404 -->
 - **During 2025 (community record)**:
-  - Linda recalls filming Vanessa with Infinity in Helmond, the Netherlands, for a planned cinema preview at an art contest in Rotterdam. <!-- jun-event:526 -->
+  - Linda and Infinity film Vanessa in Helmond, the Netherlands, for a planned cinema preview at an art contest in Rotterdam. <!-- jun-event:526 -->
 
 ---
 
@@ -1127,15 +1127,15 @@ Add your Nation's information.
 - **May 15 and June 5 (releases)**:
   - [TWXNY and Innxcence release “NAME BACK JUMPSTYLE” on May 15 via 0to8. Apple Music lists it under Baile Funk.](https://music.apple.com/us/album/name-back-jumpstyle-ep/6768342405) [On June 5, 0to8 releases “MONTAGEM YUME JUMPSTYLE” with TWXNY, BellyJay, KPHK and Innxcence.](https://music.apple.com/us/album/montagem-yume-jumpstyle-ep/6776657187) [Label-supplied audio of “MONTAGEM YUME JUMPSTYLE”.](https://www.youtube.com/watch?v=r-UuhrCQi9U) <!-- jun-event:433 -->
 - **May 22 (community record)**:
-  - Linda recalls dancing to “Spring” with Infinity during Ski Aggu's Modular Festival set in Augsburg. [A local photo report documents Ski Aggu's opening-night performance.](https://presse-augsburg.de/modular-festival-ski-aggu-in-augsburg-die-besten-bilder-des-abends/1166054/) [Festival announcement.](https://modular-festival.de/wp-content/uploads/2026/02/2026-02-06_Modular_weitere-Acts-1.pdf#page=1) <!-- jun-event:527 -->
+  - Linda and Infinity dance to “Spring” during Ski Aggu's Modular Festival set in Augsburg. [A local photo report documents Ski Aggu's opening-night performance.](https://presse-augsburg.de/modular-festival-ski-aggu-in-augsburg-die-besten-bilder-des-abends/1166054/) [Festival announcement.](https://modular-festival.de/wp-content/uploads/2026/02/2026-02-06_Modular_weitere-Acts-1.pdf#page=1) <!-- jun-event:527 -->
 - **May 23**:
   - [Atomic Destination Team organizes `Jumpstyle Meeting in Lodz 2026 | Poland` at Kręgielnia Król Kul in Łódź, adding a national in-person gathering to the team's continuing Polish teaching and meeting network.](https://www.facebook.com/events/1439844597875231/)
 - **May 24 (community record)**:
-  - Linda recalls dancing to “Spring” with Infinity during Ski Aggu's set at Ikarus Festival in Memmingerberg. [A local photo gallery documents Ski Aggu on the festival's final Sunday.](https://www.allgaeuer-zeitung.de/memmingen/ikarus-festival-2026-bilder-vom-sonntag-ski-aggu-fotos-besucher-party-114305168) <!-- jun-event:528 -->
+  - Linda and Infinity dance to “Spring” during Ski Aggu's set at Ikarus Festival in Memmingerberg. [A local photo gallery documents Ski Aggu on the festival's final Sunday.](https://www.allgaeuer-zeitung.de/memmingen/ikarus-festival-2026-bilder-vom-sonntag-ski-aggu-fotos-besucher-party-114305168) <!-- jun-event:528 -->
 - **May 28 (programme)**:
   - [Promoter Pashex bills Natte Visstick at 74 Hall in Bakırköy, Istanbul.](https://ra.co/events/2451910) [Footage uploaded on June 6 identifies the performance of Polska Jumpstyle at the venue.](https://www.youtube.com/watch?v=Ua4-Jlcvxnw) <!-- jun-event:406 -->
 - **May 30 (community record)**:
-  - Linda recalls dancing to “Spring” with Infinity during Ski Aggu's set at Campus Festival Konstanz. [Local coverage documents the festival and Ski Aggu's appearance.](https://www.suedkurier.de/kreis-konstanz/kreis-konstanz/campus-festival-konstanz-2026-die-besten-bilder-videos-und-highlights-vom-festival-wochenende-03-06-26-114347373) [The timetable lists his May 30 set.](https://www.openairguide.net/festivals/deutschland/campus-festival-konstanz/ski-aggu%2Cref%3Dro) <!-- jun-event:529 -->
+  - Linda and Infinity dance to “Spring” during Ski Aggu's set at Campus Festival Konstanz. [Local coverage documents the festival and Ski Aggu's appearance.](https://www.suedkurier.de/kreis-konstanz/kreis-konstanz/campus-festival-konstanz-2026-die-besten-bilder-videos-und-highlights-vom-festival-wochenende-03-06-26-114347373) [The timetable lists his May 30 set.](https://www.openairguide.net/festivals/deutschland/campus-festival-konstanz/ski-aggu%2Cref%3Dro) <!-- jun-event:529 -->
 - **June 20 (upload)**:
   - [INDIANU publishes a Jumpstyle performance on a channel named INDIANU JUMPSTYLE. The title identifies Panama.](https://www.youtube.com/watch?v=EfV9ae85RTg) <!-- jun-event:386 -->
 - **July 6**:

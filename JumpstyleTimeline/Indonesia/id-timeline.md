@@ -1165,13 +1165,13 @@
 
 #### 2021
 
-- **During 2021 (community record)**: Linda recalls Germany entering WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and being eliminated in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->
+- **During 2021 (community record)**: Germany enters WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and goes out in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
 #### 2023
 
-- **May 22 (uploads)**: [Germany faces Indonesia in the WJC Nations quarterfinals.](https://www.youtube.com/watch?v=XhJRiJlNIy0) [Indonesia's quarterfinal submission.](https://www.youtube.com/watch?v=jhzPMjEMANg) [Germany's selection film](https://www.youtube.com/watch?v=d0icOwZsQsw) and the quarterfinal credit Infinity, Neon, ChrizZz, Linda and Robber. Linda recalls a quarterfinal exit and also names Ceddicus in her account of Germany's 2023 team. <!-- global-event:523 -->
+- **May 22 (uploads)**: [Germany faces Indonesia in the WJC Nations quarterfinals and goes out in that round.](https://www.youtube.com/watch?v=XhJRiJlNIy0) [Indonesia's quarterfinal submission.](https://www.youtube.com/watch?v=jhzPMjEMANg) [Germany's selection film](https://www.youtube.com/watch?v=d0icOwZsQsw) and the quarterfinal credit Infinity, Neon, ChrizZz, Linda and Robber. <!-- global-event:523 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

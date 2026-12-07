@@ -5325,7 +5325,8 @@
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=2PI4cNsDC5I",
       "recordIds": [
-        "474"
+        "474",
+        "477"
       ],
       "uploadDate": "2009-07-20",
       "accessDate": "2026-12-06",
@@ -5372,7 +5373,8 @@
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=XE3TJX_Rbbc",
       "recordIds": [
-        "475"
+        "475",
+        "477"
       ],
       "uploadDate": "2009-10-23",
       "accessDate": "2026-12-06",
@@ -5568,7 +5570,8 @@
       "status": "supported",
       "url": "https://www.youtube.com/watch?v=_vShWTLbko8",
       "recordIds": [
-        "487"
+        "487",
+        "489"
       ],
       "uploadDate": "2011-12-10",
       "eventDate": "2011-12-03",
@@ -6400,6 +6403,345 @@
       ],
       "accessDate": "2026-12-06",
       "notes": "Infinity’s title identifies Germany versus Indonesia as a WJC Nations group-stage pairing. Linda’s chronology supplies the year and the German team’s overall result."
+    },
+    {
+      "id": "german-chronology-WGQxTZdvcJA",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=WGQxTZdvcJA",
+      "recordIds": [
+        "476",
+        "482"
+      ],
+      "uploadDate": "2011-02-01",
+      "accessDate": "2026-12-06",
+      "notes": "StyleBreakerz credits Tommy and NoEx!T in its February 2011 crew film."
+    },
+    {
+      "id": "german-chronology-zAn9IHnQULs",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=zAn9IHnQULs",
+      "recordIds": [
+        "476"
+      ],
+      "uploadDate": "2011-12-25",
+      "accessDate": "2026-12-06",
+      "notes": "StyleBreakerz credits Tommy and LunaticZ in its Bremen crew film."
+    },
+    {
+      "id": "german-chronology--ipr54Izg5o",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=-ipr54Izg5o",
+      "recordIds": [
+        "477"
+      ],
+      "uploadDate": "2010-01-25",
+      "accessDate": "2026-12-06",
+      "notes": "A January 2010 upload credits Jump!ng_FreaK of JCBW and Mr.Jumpforce of JfP."
+    },
+    {
+      "id": "german-chronology-TuIViuRmIN0",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=TuIViuRmIN0",
+      "recordIds": [
+        "481"
+      ],
+      "uploadDate": "2011-10-11",
+      "accessDate": "2026-12-06",
+      "notes": "An October 2011 upload identifies Ravers Nation Germany as a Shuffle and Jumpstyle crew."
+    },
+    {
+      "id": "german-chronology-1kSvUTMgDDE",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=1kSvUTMgDDE",
+      "recordIds": [
+        "488"
+      ],
+      "uploadDate": "2011-11-19",
+      "accessDate": "2026-12-06",
+      "notes": "Leslee labels his final entry against EvaN a win and thanks Tommy and systm for organising and judging the league."
+    },
+    {
+      "id": "german-chronology-62eekSMsOGc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=62eekSMsOGc",
+      "recordIds": [
+        "488"
+      ],
+      "uploadDate": "2011-11-21",
+      "accessDate": "2026-12-06",
+      "notes": "EvaN publishes the other final submission against Leslee."
+    },
+    {
+      "id": "german-chronology-x_SWB7Dh3g4",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=x_SWB7Dh3g4",
+      "recordIds": [
+        "495"
+      ],
+      "uploadDate": "2012-04-05",
+      "accessDate": "2026-12-06",
+      "notes": "Rupart’s Insane Stylez film lists Tommy and Rupart in the cast."
+    },
+    {
+      "id": "german-chronology-MjDrHxUBdfM",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=MjDrHxUBdfM",
+      "recordIds": [
+        "495"
+      ],
+      "uploadDate": "2015-02-07",
+      "accessDate": "2026-12-06",
+      "notes": "Neon’s 2015 Insane Stylez league entry lists Tommy, SiZe and Neon."
+    },
+    {
+      "id": "german-chronology-NlKUwa64Jcg",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=NlKUwa64Jcg",
+      "recordIds": [
+        "495"
+      ],
+      "uploadDate": "2012-11-02",
+      "accessDate": "2026-12-06",
+      "notes": "eMPii’s 2012 video documents dancing with Infinity in Schwabsburg and links to Jumpcrew Rheinland-Pfalz."
+    },
+    {
+      "id": "german-chronology-zICOtCesOfE",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=zICOtCesOfE",
+      "recordIds": [
+        "498"
+      ],
+      "uploadDate": "2014-03-15",
+      "eventDate": "2014-03-15",
+      "accessDate": "2026-12-06",
+      "notes": "The upload names Pika, Grazi, Linda and Toffi as RNG dancers at a March 2014 performance in Birkenfeld."
+    },
+    {
+      "id": "german-chronology-LjPr0luKZdo",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=LjPr0luKZdo",
+      "recordIds": [
+        "503"
+      ],
+      "uploadDate": "2021-04-26",
+      "accessDate": "2026-12-06",
+      "notes": "A 2021 reupload identifies the footage of Linda and Midna as filmed in summer 2014. The video does not identify Midna’s crew."
+    },
+    {
+      "id": "german-chronology-I_7Tvj0A52E",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=I_7Tvj0A52E",
+      "recordIds": [
+        "507"
+      ],
+      "uploadDate": "2016-04-03",
+      "accessDate": "2026-12-06",
+      "notes": "Grazi’s April 2016 upload credits Grazi, Midna and Linda in the new SPJT team."
+    },
+    {
+      "id": "german-chronology-VnK-3urnMYU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=VnK-3urnMYU",
+      "recordIds": [
+        "510"
+      ],
+      "uploadDate": "2016-07-24",
+      "eventDate": "2016-07-23",
+      "accessDate": "2026-12-06",
+      "notes": "JC’s video identifies his second-place finish in the solo league at the second Berlin International Jumpmeeting."
+    },
+    {
+      "id": "german-chronology-v_J1_yKxs68",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=v_J1_yKxs68",
+      "recordIds": [
+        "515"
+      ],
+      "uploadDate": "2018-05-07",
+      "accessDate": "2026-12-06",
+      "notes": "The organiser’s trailer lists May 26, 2018. The aftermovie gives May 28."
+    },
+    {
+      "id": "german-chronology-uUby7IOOtsU",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uUby7IOOtsU",
+      "recordIds": [
+        "515"
+      ],
+      "uploadDate": "2018-10-19",
+      "accessDate": "2026-12-06",
+      "notes": "The official aftermovie confirms Chapter 11 took place in Chemnitz in May 2018. Its date differs by two days from the trailer."
+    },
+    {
+      "id": "german-chronology-pBpHzM--lxs",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=pBpHzM--lxs",
+      "recordIds": [
+        "516"
+      ],
+      "uploadDate": "2018-06-23",
+      "eventDate": "2018-07-28",
+      "accessDate": "2026-12-06",
+      "notes": "Event organiser Mr. Covin lists a live tournament in the main programme at La Villette."
+    },
+    {
+      "id": "german-chronology-yh83SLE1Pxc",
+      "type": "public-video",
+      "language": "und",
+      "countries": [
+        "FR",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=yh83SLE1Pxc",
+      "recordIds": [
+        "516"
+      ],
+      "uploadDate": "2018-09-05",
+      "eventDate": "2018-07-28",
+      "accessDate": "2026-12-06",
+      "notes": "Infinity’s own footage establishes his participation at the Paris meeting."
+    },
+    {
+      "id": "ravers-nation-jumpforce-pforzheim-2011-forum",
+      "type": "community-forum",
+      "language": "en",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.unrealsoftware.de/forum_posts.php?goto=253971&post=240519&start=20",
+      "recordIds": [
+        "481"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "A May 17, 2011 forum post by a dancer links the Ravers Nation and Jumpforce Pforzheim names. The post does not establish a founding date."
+    },
+    {
+      "id": "wittenberg-taf-jumpstyle-deutschland-cup-programme-2014",
+      "type": "institutional-programme",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.wittenberg.de/downloads/datei/YmI1YTNhZDcyNjAwMTc0ZG85aGpJNldPVDIwaG91MkVkOTJyVWU3RTQwNTNvNzJDeG11bEZjRFRJd3FaeHBXUHFDNXBFb1pNZTBScXBoN0dJNFk4UmV3b2hqdTNrVllKT0IyRU44YWpLY3BwK2RtN3Y2pkRUtacFUrdGdi#page=16",
+      "recordIds": [
+        "500"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "Wittenberg’s bulletin lists De Nischelhupper on the programme of the April 5 Jumpstyle Deutschland Cup."
+    },
+    {
+      "id": "tanzspiegel-2020-german-jumpstyle-championship-cancellation",
+      "type": "institutional-publication",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.tanzsport.de/files/tanzsport/tanzspiegel/mantel/2020/2020_08_komplett.pdf#page=48",
+      "recordIds": [
+        "521"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "The German DanceSport Federation’s August bulletin lists the 2020 TAF Jumpstyle and Shuffle championship as cancelled."
+    },
+    {
+      "id": "lehrter-sv-2020-jumpstyle-training-and-2021-online-cup",
+      "type": "sports-club-publication",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://lehrtersv.de/media/attachments/2022/01/04/zeitung-lsv_2_0521_web.pdf#page=39",
+      "recordIds": [
+        "521"
+      ],
+      "accessDate": "2026-12-06",
+      "notes": "The club records the cancellation of the 2020 championship, limits on training and the 2021 Jumpstyle On Air Cup."
     }
   ]
 }

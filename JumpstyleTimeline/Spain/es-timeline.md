@@ -1157,7 +1157,7 @@
 
 #### 2021
 
-- **During 2021 (community record)**: Linda recalls Germany entering WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and being eliminated in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->
+- **During 2021 (community record)**: Germany enters WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and goes out in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

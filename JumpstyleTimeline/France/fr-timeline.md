@@ -1207,7 +1207,7 @@
 
 #### 2015
 
-- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Linda recalls dancers from Germany, Poland, France, Ukraine and Czechia meeting in person for the first time and a spontaneous live tournament in which Schachti of Germany defeated Shkap of Ukraine in the final. <!-- global-event:504 -->
+- **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Dancers attend from Germany, Poland, France, Ukraine and Czechia, with some meeting in person for the first time. Schachti of Germany defeats Shkap of Ukraine in the final of an impromptu live tournament. <!-- global-event:504 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
@@ -1218,17 +1218,17 @@
 #### 2017
 
 - **September 27**: [(LA)HORDE premieres "To Da Bone" at the Charleroi Dance Biennale with eleven jumpers recruited across Europe, bringing an internet-native Jumpstyle community onto a major contemporary-dance stage.](https://collectiflahorde.com/production/age-of-content) <!-- global-event:219 -->
-- **October 28 (upload)**: [FootPrints publishes Unleashed, a project filmed near Lille with twelve international dancers.](https://www.youtube.com/watch?v=HmiFJHsISI8) Linda identifies herself and Infinity among the participants. <!-- global-event:514 -->
+- **October 28 (upload)**: [FootPrints publishes Unleashed, a project filmed near Lille with twelve international dancers.](https://www.youtube.com/watch?v=HmiFJHsISI8) Linda and Infinity are among the participants. <!-- global-event:514 -->
 
 #### 2018
 
 - **May 19**: [(LA)HORDE and La Gaîté Lyrique organize the 150 BPM night in Paris with Jumpstyle dancers, Hardstyle and Gabber, extending "To Da Bone" into a community event.](https://collectiflahorde.com/production/age-of-content) <!-- global-event:221 -->
 - **July 14**: ["To Da Bone" reaches Amsterdam's Julidans festival during an international tour that also takes the European Jumpstyle cast to Portugal, Canada and other stages.](https://www.institutfrancais.com/fr/magazine/spectacle-vivant-musique/da-bone-lahorde) <!-- global-event:222 -->
-- **July 28**: [An international Jumpstyle meeting takes place at La Villette in Paris.](https://www.youtube.com/watch?v=FzL6YlvV8uM) Linda recalls German participants Ducj, Infinity, Linda, Grazi and Midna, and records Infinity winning the live tournament. <!-- global-event:516 -->
+- **July 28**: [An international Jumpstyle meeting takes place at La Villette in Paris.](https://www.youtube.com/watch?v=FzL6YlvV8uM) The [event programme](https://www.youtube.com/watch?v=pBpHzM--lxs) includes a live tournament. German participants include Ducj, Infinity, Linda, Grazi and Midna. Infinity wins the live tournament and publishes [his own footage from the meeting](https://www.youtube.com/watch?v=yh83SLE1Pxc). <!-- global-event:516 -->
 
 #### 2020
 
-- **September 12 (upload)**: [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Infinity, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) Linda recalls attending with fellow German dancers Infinity and Midna. <!-- global-event:444 -->
+- **September 12 (upload)**: [Snak’e posts the aftermovie of the 2020 French Jumpstyle Meeting in Lille, naming dancers including Linda, Midna, Infinity, Killzy, Covin, Cyber and Edx.](https://www.youtube.com/watch?v=uuZ9QjohWKA) [Snak’e’s French Jumpstyle video archive.](https://www.youtube.com/@SnakeJumpstyle/videos) Linda, Infinity and Midna attend from Germany. <!-- global-event:444 -->
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
@@ -1238,14 +1238,14 @@
 
 #### 2023
 
-- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda identifies herself and Infinity in the cast alongside dancers from France and Poland. <!-- global-event:524 -->
+- **July 29**: [Complexe Cap’tain stages Jumpstyle Is My Style in La Glanerie with solo, duo, trio and group performances and battles.](https://www.cap-tain.com/agenda/jumpstyle-my-style-0) [The club's aftermovie credits Post Neo.](https://www.youtube.com/watch?v=E6AZGILTYQ4) Linda and Infinity perform alongside dancers from France and Poland. <!-- global-event:524 -->
 - **August**: [Poland's Atomic Destination Team defeats France after a nearly seven-month World Jumpstyle Cup — Nations campaign, retaining the team world title and documenting the endurance of international video-league competition.](https://www.piekary.info/grupa-taneczna-z-piekar-mistrzem-swiata-atomic-destination-team-po-raz-drugi-siegnelo-po-zloto) <!-- global-event:244 -->
 - **December 9 (premiere)**: [Amala Dianor's DUB premieres in Cannes with Touka Danses CDCN Guyane among its credited co-producers.](https://www.amaladianor.com/creation/dub/) [Maison de la Danse identifies Jumpstyle as one of its choreographic influences.](https://maisondeladanse.com/programmation/saison2024-2025/dub) [The company's teaser, uploaded in 2024.](https://www.youtube.com/watch?v=qcdIjWTSdiw) <!-- global-event:394 -->
 
 #### 2024
 
 - **March**: Snak'e and Atomic Destination Team come together to dance at a hardstyle festival in front of the entire crowd. Lauth from Chile visits Poland together with IvaN from Argentina, and videos are shot in historical places such as the Palace of Culture and Science in Warsaw. <!-- global-event:248 -->
-- **April 3 (release)**: [Papi Jumper releases the music video for Sky.](https://www.youtube.com/watch?v=CKjNuj3PTZY) Linda identifies herself in the cast with French jumpers. [Papi Records' single and cover.](https://music.apple.com/us/song/1736130267) <!-- global-event:525 -->
+- **April 3 (release)**: [Papi Jumper releases the music video for Sky.](https://www.youtube.com/watch?v=CKjNuj3PTZY) Linda performs in the video alongside French jumpers. [Papi Records' single and cover.](https://music.apple.com/us/song/1736130267) <!-- global-event:525 -->
 - **August 10**: [Jumpstyle Is My Style returns to Complexe Cap’tain in Belgium.](https://www.cap-tain.com/album/jumpstyle-my-style-1) [The club credits Atomic Destination Team and Snak’e.](https://www.youtube.com/watch?v=FRzMxPJJ_iU) [Snak’e’s film credits an international group including Phantom, Philip, Lauth, Linda, Cyber and Magali.](https://www.youtube.com/watch?v=M0Bq6WZTwrE) [Snak’e and Magali Casters also dance in “To Da Bone” by (LA)HORDE.](https://archive2024.serendipityartsfestival.com/programmes/to-da-bone) The organiser also credits Infinity alongside Linda among the international dancers. Both represented the German scene. <!-- global-event:447 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era

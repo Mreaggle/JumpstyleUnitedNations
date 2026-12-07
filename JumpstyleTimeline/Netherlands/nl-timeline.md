@@ -1308,7 +1308,7 @@
 
 #### 2025
 
-- **During 2025 (community record)**: Linda recalls filming Vanessa with Infinity in Helmond, the Netherlands, for a planned cinema preview at an art contest in Rotterdam. <!-- global-event:526 -->
+- **During 2025 (community record)**: Linda and Infinity film Vanessa in Helmond, the Netherlands, for a planned cinema preview at an art contest in Rotterdam. <!-- global-event:526 -->
 
 #### 2026
 
