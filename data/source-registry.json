@@ -6742,6 +6742,84 @@
       ],
       "accessDate": "2026-12-06",
       "notes": "The club records the cancellation of the 2020 championship, limits on training and the 2021 Jumpstyle On Air Cup."
+    },
+    {
+      "id": "vanessa-a-day-with-jip-project",
+      "type": "creator-project-page",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://www.voordekunst.nl/projecten/19707-korte-film-a-day-with-jip",
+      "recordIds": [
+        "526"
+      ],
+      "accessDate": "2026-12-07",
+      "notes": "Vanessa’s public funding page links the working title A Day with Jip to the film and music video for Helmond Lang’s single Oxygen."
+    },
+    {
+      "id": "vanessa-oxygen-infinity-reel",
+      "type": "official-social-video",
+      "language": "en",
+      "countries": [
+        "DE",
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://www.instagram.com/reel/DW1AH3lDQ3z/",
+      "recordIds": [
+        "526"
+      ],
+      "accessDate": "2026-12-07",
+      "uploadDate": "2026-04-07",
+      "notes": "The producer’s public reel credits Infinity as a participant in Oxygen and shows him dancing in a white I AM VANESSA shirt."
+    },
+    {
+      "id": "oxygen-go-short-programme",
+      "type": "official-festival-programme",
+      "language": "nl",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://www.goshort.nl/festivalprogramma/film-block/festival-film?idnr=2026-1713&movieId=50977&programId=2986",
+      "recordIds": [
+        "526"
+      ],
+      "accessDate": "2026-12-07",
+      "notes": "Go Short lists Oxygen as a 23-minute Vanessa Film production dated 2025 and supplies official film stills."
+    },
+    {
+      "id": "oxygen-iffr-film-entry",
+      "type": "official-festival-programme",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://iffr.com/en/iffr/2026/films/oxygen",
+      "recordIds": [
+        "526"
+      ],
+      "accessDate": "2026-12-07",
+      "notes": "International Film Festival Rotterdam lists the 23-minute Dutch film as a world premiere in its 2026 edition."
+    },
+    {
+      "id": "oxygen-export-rotterdam-screening",
+      "type": "official-venue-listing",
+      "language": "en",
+      "countries": [
+        "NL"
+      ],
+      "status": "verified",
+      "url": "https://exportrotterdam.weticket.io/a-night-with-vanessa/shop",
+      "recordIds": [
+        "526"
+      ],
+      "accessDate": "2026-12-07",
+      "eventDate": "2026-07-04",
+      "notes": "The venue’s ticket listing confirms a film screening as part of A Night with Vanessa on July 4, 2026."
     }
   ]
 }

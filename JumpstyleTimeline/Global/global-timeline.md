@@ -1093,7 +1093,7 @@ Add your Nation's information.
 - **December 21 (upload)**:
   - [Latvian jumper EV posts his World Jumpstyle League 2025 Division 2 final submission against Gvazde.](https://www.youtube.com/watch?v=v6SJkzxRa8s) The video identifies the pairing and round. [EV is listed under Latvia in the JUN contributor archive.](https://github.com/Mreaggle/JumpstyleUnitedNations/blob/main/Volunteers.md#latvia) <!-- jun-event:404 -->
 - **During 2025 (community record)**:
-  - Linda and Infinity film Vanessa in Helmond, the Netherlands, for a planned cinema preview at an art contest in Rotterdam. <!-- jun-event:526 -->
+  - German Jumpstyle dancers Linda and Infinity take part in filming with Vanessa in Helmond, the Netherlands. [The collective’s project page](https://www.voordekunst.nl/projecten/19707-korte-film-a-day-with-jip) describes a short film built around Helmond Lang’s debut single “Oxygen”. [Vanessa’s April 2026 promotional video](https://www.instagram.com/reel/DW1AH3lDQ3z/) shows Infinity dancing in an “I AM VANESSA” shirt and identifies him as a participant in the film. [Go Short](https://www.goshort.nl/festivalprogramma/film-block/festival-film?idnr=2026-1713&movieId=50977&programId=2986) dates the production to 2025. [International Film Festival Rotterdam](https://iffr.com/en/iffr/2026/films/oxygen) lists the 23-minute short as a 2026 world premiere. [Export Rotterdam schedules a further screening for July 4, 2026.](https://exportrotterdam.weticket.io/a-night-with-vanessa/shop) <!-- jun-event:526 -->
 
 ---
 
