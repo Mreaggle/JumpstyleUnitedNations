@@ -1146,7 +1146,7 @@
 #### 1991
 
 - **Context**: "Jump" is a new music genre in Belgium (mainly Antwerp and Lokeren), born as an alternative to Dutch "Hardcore/Gabber" scene, mixing it with another similar genre: the Spanish "Makina" and some Belgium "New-Beat" elements. The purpose is to take out the speed of hardcore and make it cooler for non-hard-dance enjoyers (note: Hakken means Chopping (slicing) as Jumpen means Jumping, in Dutch language). <!-- global-event:000 -->
-- **During 1991**: [T99's `Gardiac` release includes "Catwalk", preserving an early Belgian techno track later cited in Jump retrospectives; the surviving catalogue supports the year, but not the review's former May date.](https://www.discogs.com/pt_BR/release/64709-T99-Gardiac) <!-- global-event:009 -->
+- **During 1991**: [T99 releases "Catwalk" on `Gardiac` in 1991. Later histories of Jump cite the track as an early example of Belgian techno.](https://www.discogs.com/pt_BR/release/64709-T99-Gardiac) <!-- global-event:009 -->
 
 #### 1992
 
@@ -1169,7 +1169,7 @@
 
 #### 1996
 
-- **During 1996**: [Jeremy and DJ François release "The Back Bone Beat", one of the Belgian records later retained in Jump retrospectives.](https://www.beatport.com/it/track/the-back-bone-beat/16437946) <!-- global-event:022 -->
+- **During 1996**: [Jeremy and DJ François release "The Back Bone Beat", a Belgian record later cited in histories of Jump.](https://www.beatport.com/it/track/the-back-bone-beat/16437946) <!-- global-event:022 -->
 
 ### The Undeground/Club | Skien/Stamping Era
 
@@ -1200,7 +1200,7 @@
 - **January**: [Rise of Jump in Belgium. Jump is experiencing a lasting revival in Belgium and northern France. Jump received less attention in the Netherlands at the time, probably because of the then popular hardstyle.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:034 -->
 - **February**: [Hardstyle is recognized as a separated genre in The Netherlands, making Hardcore lose its total power. "Jumpstyle" rises as the official alternative from Belgium and France, adapting the name when it achieves The Netherlands. Hardcore/Gabber loses power due to Dutch people reaction to Hakken as a "childish dance" after Hakken et Zaagen.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:035 -->
 - **During the early 2000s**: [The Tecktonik Killer club nights begin at the Metropolis near Paris, programming Belgian Jump and Dutch Hardstyle; contemporary accounts place the first nights in 2000, while the formal Tecktonik Events project is documented in 2002.](https://www.letemps.ch/societe/tecktonik-continent-adolescent) <!-- global-event:036 -->
-- **During the early 2000s**: [The 2025 community review places the earliest Tekstyle experiments in this cross-border Belgian-French period. Public documentation is stronger for the club nights than for a single creation date, so Tekstyle's later visibility in 2005 is retained below.](https://www.letemps.ch/societe/tecktonik-continent-adolescent) <!-- global-event:037 -->
+- **During the early 2000s**: [Early Tekstyle experiments take place in the Belgian–French club circuit, where Belgian Jumpstyle and Dutch Hardstyle play alongside other electronic styles. The date of Tekstyle’s emergence remains uncertain.](https://www.letemps.ch/societe/tecktonik-continent-adolescent) <!-- global-event:037 -->
 
 #### 2001
 
@@ -1233,10 +1233,10 @@
 
 - **January**: Jumpstyle moves from club circulation toward a youth-led internet culture in Belgium and the Netherlands. <!-- global-event:050 -->
 - **March**: [MarjinV (aka Marry) and one of the main contributors, uploads his solo as ""my own jumpstyle"" being the first one to use Own + Jumpstyle in the same sentence.](https://www.youtube.com/watch?v=C1wkZEwV18E) <!-- global-event:052 -->
-- **May**: The community begins distinguishing the faster four-step Hardjump stamp from the five-step Oldschool basis; public documentation supports a gradual process rather than one creation date. <!-- global-event:054 -->
+- **May**: Dancers gradually distinguish the faster four-step Hardjump stamp from the five-step Oldschool basic. <!-- global-event:054 -->
 - **July**: [DJ Coone emerges into the Belgium Jump scene, with tracks such as 'Life is Complex', dedicated to Complex nightclub. Patrick Jumpen (Patrick Pereira and Dion Teurlings) becomes one of the first successful projects on YouTube history, reaching millions of views with Tutorials and Jumpstyle Vlogs. Jumpstyle is already generating communities Globalwide and specific technical structures start to develop. 'Jumpstyle' term represents more a dance than a music genre at this point.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:056 -->
 - **July**: [Dirty Workz is founded in Belgium in 2006, establishing the label platform that would carry Coone and a new generation of harder dance music to an international audience.](https://shop.dirtyworkz.com/service/about/) <!-- global-event:057 -->
-- **September 1**: [Binum releases his first album on Babaorum Records, including a new version of Bountyhunter's "Woops"; this is the 2006 recording, distinct from the original 1993 release documented above.](https://www.shazam.com/en-us/song/299563004/woops) <!-- global-event:059 -->
+- **September 1**: [Binum releases his first album on Babaorum Records, including his version of Bountyhunter’s 1993 track "Woops".](https://www.shazam.com/en-us/song/299563004/woops) <!-- global-event:059 -->
 - **During 2006**: [Highstreet Allstars footage associated with Mark With A K preserves the Belgian club-side scene.](https://www.youtube.com/watch?v=Cl-pZtaY3Q0) <!-- global-event:064 -->
 - **During 2006**: The [2025 community review](global-review.md) also records Jump Crew Lokeren as active during this transition from club circulation to YouTube. <!-- global-event:066 -->
 

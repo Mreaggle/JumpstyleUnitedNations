@@ -621,7 +621,7 @@
 #### 1970
 
 - **During the 1970s**: [Hip-hop culture and breaking take shape in the Bronx around block parties, DJs extending percussion breaks and dancers responding to those breaks.](https://americanhistory.si.edu/explore/stories/sazon-hip-hop) <!-- global-event:002 -->
-- **During the 1970s**: [The C-Walk emerges in the Los Angeles area as intricate footwork associated with first-generation Crip members before later circulating through hip-hop and popular dance. Community histories often credit Robert "Sugar Bear" Jackson among its early practitioners, but a single-creator attribution is not treated as settled here.](https://en.wikipedia.org/wiki/Crip_Walk) <!-- global-event:003 -->
+- **During the 1970s**: [The C-Walk emerges in the Los Angeles area as intricate footwork associated with first-generation Crip members before later circulating through hip-hop and popular dance. Community histories name Robert "Sugar Bear" Jackson among its early practitioners. The identity of a single creator remains disputed.](https://en.wikipedia.org/wiki/Crip_Walk) <!-- global-event:003 -->
 - **During the 1970s**: [Disco club culture expands during the decade and helps establish the continuous, DJ-led dancefloor that later electronic scenes inherit.](https://sirismm.si.edu/EADpdfs/NMAH.AC.1614.pdf) <!-- global-event:004 -->
 
 #### 1987

@@ -1175,7 +1175,7 @@
 
 #### 2024
 
-- **August 20**: Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project. This date is confirmed here through the maintainer's approved first-person record and the repository's surviving 2024 history. <!-- global-event:251 -->
+- **August 20**: Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project. <!-- global-event:251 -->
 - **August 24**: The [2025 community review](global-review.md) records the WJL publishing an apology, while JUN creates its public Instagram identity and begins gathering dancers and artists from multiple generations and countries. <!-- global-event:252 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

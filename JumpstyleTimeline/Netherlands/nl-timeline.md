@@ -1161,7 +1161,7 @@
 
 #### 1991
 
-- **During 1991**: [Speedy J releases "Pull Over" in 1991. Retrospective community histories often treat its bouncy kick as a prototype for the later Jump sound, but the artist's archive does not support the review's former December date.](https://speedyj.bandcamp.com/album/pull-over) <!-- global-event:010 -->
+- **During 1991**: [Speedy J releases "Pull Over" in 1991. Its bouncy kick is cited in community histories as a precursor to the Jump sound.](https://speedyj.bandcamp.com/album/pull-over) <!-- global-event:010 -->
 - **During 1991**: [Speedy J's Dutch techno catalogue becomes an important reference point for the harder, bouncing records circulating between the Netherlands and Belgium.](https://en.wikipedia.org/wiki/Speedy_J) <!-- global-event:011 -->
 
 #### 1992
@@ -1181,7 +1181,7 @@
 
 #### 1999
 
-- **Around the turn of the millennium**: [Hardstyle begins rising as a more melodic Dutch alternative within the harder-dance continuum. Q-dance's official history anchors the first Qlimax and Qlubtempo events in 2001 and the registration of the `hardstyle` name in 2002, rather than supporting a single creation date in 1999.](https://www.q-dance.com/en/static/hardstyle) <!-- global-event:032 -->
+- **Around the turn of the millennium**: [Hardstyle begins rising as a more melodic Dutch alternative within the harder-dance continuum. Q-dance dates its first Qlimax and Qlubtempo events to 2001 and the registration of the `hardstyle` name to 2002.](https://www.q-dance.com/en/static/hardstyle) <!-- global-event:032 -->
 
 #### 2000
 
@@ -1216,14 +1216,14 @@
 - **January**: Jumpstyle moves from club circulation toward a youth-led internet culture in Belgium and the Netherlands. <!-- global-event:050 -->
 - **February**: [Chris (aka Twisty, aka DJTwisty) would get 4 million views in his solo, DJ Twisty - Feel The Force would be registered under Aiden Music company as TikTok Jumpstyle in the future.](https://www.youtube.com/watch?v=PCSEEK6IpyU) <!-- global-event:051 -->
 - **April**: [JumpingJob would be one of the first ever to record a Jumpstyle tutorial on YouTube](https://www.youtube.com/watch?v=m_IUdeG5OgI) <!-- global-event:053 -->
-- **May**: The community begins distinguishing the faster four-step Hardjump stamp from the five-step Oldschool basis; public documentation supports a gradual process rather than one creation date. <!-- global-event:054 -->
+- **May**: Dancers gradually distinguish the faster four-step Hardjump stamp from the five-step Oldschool basic. <!-- global-event:054 -->
 - **June**: [Twisty (aka DJTwisty) records himself dancing in his room for JumpForce.NL](https://www.youtube.com/watch?v=PCSEEK6IpyU) <!-- global-event:055 -->
 - **July**: [DJ Coone emerges into the Belgium Jump scene, with tracks such as 'Life is Complex', dedicated to Complex nightclub. Patrick Jumpen (Patrick Pereira and Dion Teurlings) becomes one of the first successful projects on YouTube history, reaching millions of views with Tutorials and Jumpstyle Vlogs. Jumpstyle is already generating communities Globalwide and specific technical structures start to develop. 'Jumpstyle' term represents more a dance than a music genre at this point.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:056 -->
 - **August**: The 4-step 'Stamp' basis of Jumpstyle is defined as Hardjump Stamp and new styles emerge from this definition. <!-- global-event:058 -->
 - **September 23**: [Jeckyll & Hyde's "Frozen Flame" enters the Dutch singles chart. It remains there for 42 weeks and reaches number 10 on that chart, while peaking at number 11 in the Dutch Top 40.](https://www.dutchcharts.nl/bestall.asp?start=2) <!-- global-event:060 -->
 - **October**: [Dutch teenagers were already learning through shared online videos, giving demonstrations and lessons, and distinguishing standard Jumpstyle from Hardjump before the 2007 commercial peak.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html) <!-- global-event:061 -->
 - **During 2006**: [Dion Teurlings films `Jumpen in de Mediamarkt`; the public video anchors the account that his rooftop clips led Patrick Pereira to ask him to teach the dance.](https://youtu.be/8c_NRKdf3Kk?si=g4fupud4N4L0UcaA) <!-- global-event:062 -->
-- **During 2006**: [A surviving 2006-era video documents the slogan "Jumping is not a crime" inside Jumpstyle culture. The phrase adapts the earlier skateboarding campaign documented above.](https://www.youtube.com/watch?v=Xp8Z-A-LQXs) <!-- global-event:063 -->
+- **During 2006**: [A surviving 2006-era video documents the slogan "Jumping is not a crime" inside Jumpstyle culture. The phrase adapts the earlier slogan "Skateboarding Is Not a Crime".](https://www.youtube.com/watch?v=Xp8Z-A-LQXs) <!-- global-event:063 -->
 - **During 2006**: [Jumpstyle demonstration videos become visible on YouTube by July, and the `Jump Is The Style` tutorial-and-forum website launches in November, creating an early dedicated learning hub.](https://knowyourmeme.com/memes/jumpstyle) <!-- global-event:065 -->
 
 ### Internet/Patrick Jumpen | Meetings/HardJump Era

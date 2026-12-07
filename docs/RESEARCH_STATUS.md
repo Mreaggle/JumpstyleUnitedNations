@@ -1,6 +1,6 @@
 # Research Status
 
-Last reviewed: 2026-12-06
+Last reviewed: 2026-12-07
 
 ## Continental research checklist
 
@@ -29,6 +29,10 @@ Linda contributed a chronology spanning 2009–2026. The update added 57 records
 - Germany’s 2023 WJC Nations selection and quarterfinal submissions credit Robber alongside Linda, Infinity, ChrizZz and Neon. Linda’s account also names Ceddicus in connection with the 2023 team. The submitted videos establish the credits for those rounds.
 - The first publicly corroborated appearances of several crews and dancers are later than the dates in the chronology. The May 2011 forum post connects JfP and RNG, and the March 2014 Birkenfeld video identifies Grazi and Pika as RNG dancers. The summer 2014 footage of Midna and Linda establishes that they danced together. Grazi’s April 2016 upload credits the three dancers in SPJT. Their exact joining dates remain community details.
 - The 2025 Vanessa film and planned Rotterdam preview remain a community record without a public source. Searches of Dutch film programmes, project pages and the dancers’ uploads did not tie them to a public listing. Festival reports confirm Ski Aggu’s 2026 appearances. Linda’s and Infinity’s performances to “Spring” remain community details.
+
+## Archive copy review
+
+The December 7 review removed production notes and references to past drafts from the public timeline. The record for the April 2010 Prague meeting still marks the event as unconfirmed. The 2020 entry for Fortnite's “Springy” supplies the release date. Record 116 supplies the date and country for Gigi's profile. The review preserved the existing timeline IDs, dates and source URLs.
 
 ## Dance video review
 

@@ -19,7 +19,7 @@ Add your Nation's information.
 #### 1970–1979 🇺🇸 :
 - **During the 1970s**:
   - [Hip-hop culture and breaking take shape in the Bronx around block parties, DJs extending percussion breaks and dancers responding to those breaks.](https://americanhistory.si.edu/explore/stories/sazon-hip-hop)
-  - [The C-Walk emerges in the Los Angeles area as intricate footwork associated with first-generation Crip members before later circulating through hip-hop and popular dance. Community histories often credit Robert "Sugar Bear" Jackson among its early practitioners, but a single-creator attribution is not treated as settled here.](https://en.wikipedia.org/wiki/Crip_Walk)
+  - [The C-Walk emerges in the Los Angeles area as intricate footwork associated with first-generation Crip members before later circulating through hip-hop and popular dance. Community histories name Robert "Sugar Bear" Jackson among its early practitioners. The identity of a single creator remains disputed.](https://en.wikipedia.org/wiki/Crip_Walk)
   - [Disco club culture expands during the decade and helps establish the continuous, DJ-led dancefloor that later electronic scenes inherit.](https://sirismm.si.edu/EADpdfs/NMAH.AC.1614.pdf)
 
 ---
@@ -51,8 +51,8 @@ Add your Nation's information.
 ---
 
 - **During 1991**:
-  - [T99's `Gardiac` release includes "Catwalk", preserving an early Belgian techno track later cited in Jump retrospectives; the surviving catalogue supports the year, but not the review's former May date.](https://www.discogs.com/pt_BR/release/64709-T99-Gardiac)
-  - [Speedy J releases "Pull Over" in 1991. Retrospective community histories often treat its bouncy kick as a prototype for the later Jump sound, but the artist's archive does not support the review's former December date.](https://speedyj.bandcamp.com/album/pull-over)
+  - [T99 releases "Catwalk" on `Gardiac` in 1991. Later histories of Jump cite the track as an early example of Belgian techno.](https://www.discogs.com/pt_BR/release/64709-T99-Gardiac)
+  - [Speedy J releases "Pull Over" in 1991. Its bouncy kick is cited in community histories as a precursor to the Jump sound.](https://speedyj.bandcamp.com/album/pull-over)
   - [Speedy J's Dutch techno catalogue becomes an important reference point for the harder, bouncing records circulating between the Netherlands and Belgium.](https://en.wikipedia.org/wiki/Speedy_J)
 
 ---
@@ -91,7 +91,7 @@ Add your Nation's information.
 
 #### 1996 🇧🇪 : 
 - **During 1996**:
-  - [Jeremy and DJ François release "The Back Bone Beat", one of the Belgian records later retained in Jump retrospectives.](https://www.beatport.com/it/track/the-back-bone-beat/16437946)
+  - [Jeremy and DJ François release "The Back Bone Beat", a Belgian record later cited in histories of Jump.](https://www.beatport.com/it/track/the-back-bone-beat/16437946)
 
 ---
 ### The Undeground/Club | Skien/Stamping Era
@@ -127,7 +127,7 @@ Add your Nation's information.
 
 #### 1999 🇳🇱 : 
 - **Around the turn of the millennium**:
-  - [Hardstyle begins rising as a more melodic Dutch alternative within the harder-dance continuum. Q-dance's official history anchors the first Qlimax and Qlubtempo events in 2001 and the registration of the `hardstyle` name in 2002, rather than supporting a single creation date in 1999.](https://www.q-dance.com/en/static/hardstyle)
+  - [Hardstyle begins rising as a more melodic Dutch alternative within the harder-dance continuum. Q-dance dates its first Qlimax and Qlubtempo events to 2001 and the registration of the `hardstyle` name to 2002.](https://www.q-dance.com/en/static/hardstyle)
 - **October**:
   - [Da Boy Tommy's "Halloween" becomes a defining Belgian Jump hit and reaches number one on the official Flemish Ultratop chart for three weeks.](https://www.ultratop.be/nl/ultratop50/1999/19991113) [Da Rick's official history records more than 60,000 singles sold.](https://www.da-rick.com/info-bio/music)
 - **During 1999 (club VHS)**:
@@ -142,7 +142,7 @@ Add your Nation's information.
   - [Hardstyle is recognized as a separated genre in The Netherlands, making Hardcore lose its total power. "Jumpstyle" rises as the official alternative from Belgium and France, adapting the name when it achieves The Netherlands. Hardcore/Gabber loses power due to Dutch people reaction to Hakken as a "childish dance" after Hakken et Zaagen.](https://www.youtube.com/watch?v=B4FP-ACzWks)
 - **During the early 2000s**:
   - [The Tecktonik Killer club nights begin at the Metropolis near Paris, programming Belgian Jump and Dutch Hardstyle; contemporary accounts place the first nights in 2000, while the formal Tecktonik Events project is documented in 2002.](https://www.letemps.ch/societe/tecktonik-continent-adolescent)
-  - [The 2025 community review places the earliest Tekstyle experiments in this cross-border Belgian-French period. Public documentation is stronger for the club nights than for a single creation date, so Tekstyle's later visibility in 2005 is retained below.](https://www.letemps.ch/societe/tecktonik-continent-adolescent)
+  - [Early Tekstyle experiments take place in the Belgian–French club circuit, where Belgian Jumpstyle and Dutch Hardstyle play alongside other electronic styles. The date of Tekstyle’s emergence remains uncertain.](https://www.letemps.ch/societe/tecktonik-continent-adolescent)
 
 ---
 
@@ -204,7 +204,7 @@ Add your Nation's information.
 - **April**:
   - [JumpingJob would be one of the first ever to record a Jumpstyle tutorial on YouTube](https://www.youtube.com/watch?v=m_IUdeG5OgI)
 - **May**:
-  - The community begins distinguishing the faster four-step Hardjump stamp from the five-step Oldschool basis; public documentation supports a gradual process rather than one creation date.
+  - Dancers gradually distinguish the faster four-step Hardjump stamp from the five-step Oldschool basic.
 - **June**:
   - [Twisty (aka DJTwisty) records himself dancing in his room for JumpForce.NL](https://www.youtube.com/watch?v=PCSEEK6IpyU)
 - **July**:
@@ -213,14 +213,14 @@ Add your Nation's information.
 - **August**:
   - The 4-step 'Stamp' basis of Jumpstyle is defined as Hardjump Stamp and new styles emerge from this definition.
 - **September 1**:
-  - [Binum releases his first album on Babaorum Records, including a new version of Bountyhunter's "Woops"; this is the 2006 recording, distinct from the original 1993 release documented above.](https://www.shazam.com/en-us/song/299563004/woops)
+  - [Binum releases his first album on Babaorum Records, including his version of Bountyhunter’s 1993 track "Woops".](https://www.shazam.com/en-us/song/299563004/woops)
 - **September 23**:
   - [Jeckyll & Hyde's "Frozen Flame" enters the Dutch singles chart. It remains there for 42 weeks and reaches number 10 on that chart, while peaking at number 11 in the Dutch Top 40.](https://www.dutchcharts.nl/bestall.asp?start=2)
 - **October**:
   - [Dutch teenagers were already learning through shared online videos, giving demonstrations and lessons, and distinguishing standard Jumpstyle from Hardjump before the 2007 commercial peak.](https://3voor12.vpro.nl/lokaal/utrecht/artikelen/overzicht/2007/maart/utracks-musical-the-utrecht-story-en-jumpin-radio.html)
 - **During 2006**:
   - [Dion Teurlings films `Jumpen in de Mediamarkt`; the public video anchors the account that his rooftop clips led Patrick Pereira to ask him to teach the dance.](https://youtu.be/8c_NRKdf3Kk?si=g4fupud4N4L0UcaA)
-  - [A surviving 2006-era video documents the slogan "Jumping is not a crime" inside Jumpstyle culture. The phrase adapts the earlier skateboarding campaign documented above.](https://www.youtube.com/watch?v=Xp8Z-A-LQXs)
+  - [A surviving 2006-era video documents the slogan "Jumping is not a crime" inside Jumpstyle culture. The phrase adapts the earlier slogan "Skateboarding Is Not a Crime".](https://www.youtube.com/watch?v=Xp8Z-A-LQXs)
   - [Highstreet Allstars footage associated with Mark With A K preserves the Belgian club-side scene.](https://www.youtube.com/watch?v=Cl-pZtaY3Q0)
   - [Jumpstyle demonstration videos become visible on YouTube by July, and the `Jump Is The Style` tutorial-and-forum website launches in November, creating an early dedicated learning hub.](https://knowyourmeme.com/memes/jumpstyle)
   - The [2025 community review](global-review.md) also records Jump Crew Lokeren as active during this transition from club circulation to YouTube.
@@ -363,7 +363,7 @@ Add your Nation's information.
 - **During 2008**:
   - The [2025 community review](global-review.md) records Jelle beginning to publish videos and names DannieL, Samurai, Rumun, Yarche, Cebul, Gigi, Styl3dd and Brik among the period's visible figures.
   - [Mroziu's spin footage](https://youtu.be/Dn2LdHUlDaw?si=IAMF-ijFN0KK-kT1) and [gym recording](https://m.youtube.com/watch?v=ulQG3gfEmQ4) preserve the multi-spin vocabulary that the community review associates with figure-skating influence on Polish Ownstyle.
-  - The same review attributes the [large Kraków gathering preserved above](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB) to Fantom and records roughly 70 participants; it also records Vlad SheVa encountering Jumpstyle during the year.
+  - The same review attributes the [large Kraków gathering](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB) to Fantom and records roughly 70 participants; it also records Vlad SheVa encountering Jumpstyle during the year.
 
 ---
 
@@ -374,7 +374,7 @@ Add your Nation's information.
   - [An archived February 2009 snapshot of Jumpstylers.ru preserves the First Russian Jumpstyle League brackets, previews and battle links, including freestyle semifinals and a separate new-jumpers division.](https://web.archive.org/web/20090210025827/http://jumpstylers.ru/)
   - [The Back In Time meeting is held in Eindhoven on January 25; the surviving video description records the date and the EHV location.](https://youtu.be/7z_wJQj0cZg)
 - **February**:
-  - [The Polish Jumpstyle league is also in full swing and they work in the same way on the JumpstylePolska.pl forum. DannieL and Iceman are great legends and in March we have the biggest national meeting registered in Poland.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
+  - [Polish dancers use the JumpstylePolska.pl forum to organise leagues. DannieL and Iceman are active in the Polish scene. A national meeting takes place in March.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
   - [A preserved April 2009 snapshot of JumpstylePolska.pl shows dedicated forum sections for `Zloty` (meetings) and `Liga Jumpstyle Polska`, confirming the community infrastructure behind Poland's events and leagues.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/)
   - [A JumpForce UK meeting in Cardiff is preserved by a video published on February 11; because the event date is not stated, the upload date is used.](https://youtu.be/F_jQO7fKimA)
 - **March**:
@@ -455,7 +455,7 @@ Add your Nation's information.
   - [Bilbao hosts what organizers call the biggest Jump Meeting in northern Spain at Plaza Moyúa; the exact date survives in the video's description.](https://youtu.be/2bO2br4i7m8)
 - **During 2009**:
   - The [2025 community review](global-review.md) records Snak'e joining Hardzone, Jumperz Evolution merging with Hard Zone, Dutch-style influence reaching German and Spanish dancers through JumperKelvin, and a period of intense Russian-Ukrainian experimentation.
-  - The same review preserves the planned Furious Squad/Wawa Jumpers collaboration and the Tapsik versus DannieL battle at a Kraków meeting as community testimony requiring further event-level documentation.
+  - The same review describes plans for a Furious Squad and Wawa Jumpers collaboration and a battle between Tapsik and DannieL at a Kraków meeting.
 - **December 6 (upload)**:
   - [A participant video published on December 6 identifies the Jumpstyle duo as Irish in its title and names the dancers as Tommy and Shane in its description. The filming date and town remain unknown.](https://www.youtube.com/watch?v=LSKT0JVTRHo) <!-- jun-event:332 -->
 - **During 2009**:
@@ -485,7 +485,7 @@ Add your Nation's information.
   - [Dance Generation USA publishes `Binda Jump Style Promo`, documenting Connecticut jumper Binda in the United States; no separate recording date survives, so the YouTube upload date is used.](https://youtu.be/YLgdoXLyab8)
 - **April**:
   - From 2010 onwards, Russia and Poland emerged as the biggest powers in Jumpstyle, definitively tracing its destiny and evolution. The leagues became increasingly international and more serious and consequently the rivalries too. Here the competitiveness evolved the jumpstyle in the repertoire of tricks (maneuvers) to be performed and each one developed their own style following the bases.
-  - The former Prague attribution for this date is unresolved. The [video previously cited for Prague](https://youtu.be/hx0jyzKvTTo) uses the Hungarian title “JumpStyle Találkozó Hősök Terénél” and does not establish a Czech event. The 2013 film below supplies separate documentation of the Prague scene.
+  - An April 2010 meeting in Prague remains unconfirmed. The film associated with this date, [“JumpStyle Találkozó Hősök Terénél”](https://youtu.be/hx0jyzKvTTo), refers to Heroes’ Square in its Hungarian title.
 - **April 3 (announced start)**:
   - [A contemporary notice announces the first Czech–Slovak Jumpstyle league, organized online by Jump4.cz and Jumpstyle.sk. It names April 3 as the scheduled start and describes video submissions from both countries.](https://www.chrudimka.cz/1-esko-slovenska-jumpstyle-liga) <!-- jun-event:318 -->
 - **April 3**:
@@ -959,7 +959,7 @@ Add your Nation's information.
 - **December 11 (upload)**:
   - [A participant publishes a film of the international Jumpstyle meet in Santiago de Chile. The title identifies the gathering as a 2022 event.](https://www.youtube.com/watch?v=POdaBQ5LlCw) <!-- jun-event:375 -->
 - **During 2022**:
-  - The [2025 community review](global-review.md) records Jumpstyle gaining renewed mass visibility through Yabujin, RomancePlanet and short-form distorted aesthetics on TikTok, with Roblox experiences also becoming an entry point for newcomers. Fortnite's relevant emote is the correctly named **Springy**, released in 2020 above, rather than a separate 2022 `Jumpy` release.
+  - The [2025 community review](global-review.md) records Jumpstyle gaining renewed mass visibility through Yabujin, RomancePlanet and short-form distorted aesthetics on TikTok, with Roblox experiences also becoming an entry point for newcomers.
 #### 2023 🇧🇷 🇺🇸 🌎 🇩🇪 :
 - **January**:
   - Jumpstyle is rekindled in the country thanks to the popularity of the dance on TikTok. Digo_3492 (Digo/Diguin) comments on a video of Mreaggle and Dourado asking them to start dancing again, and through this video Mreaggle would come to understand the popularity attributed to Yabujin. Mreaggle uses previous knowledge of YouTube and digital communication to promote the scene and filter new jumpers, allowing them to join the Brazilian Jumpstyle Community group (Jumpstyle Brasil) where projects, events, meetings, training and tutorials are held remotely for free.
@@ -998,7 +998,7 @@ Add your Nation's information.
 
 #### 2024 🇧🇷 🌎 🇩🇪 :
 - **February**:
-  - Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`. The event and creative collaboration are documented by Jumpstyle Brasil's public archive and the maintainer's approved first-person record.
+  - Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`.
   - The WJL'24 solo edition takes place during the opening months of the year, before the separate team edition in August.
 - **March 5**:
   - [Jumpstyle dancers perform live for eight minutes on Rede Globo's national morning programme `Mais Você`, one of the largest Brazilian television exposures in the dance's history.](https://gshow.globo.com/tv/mais-voce/episodio/2024/03/05/videos-do-episodio-de-mais-voce-de-terca-feira-5-de-marco-de-2024.ghtml)
@@ -1030,7 +1030,7 @@ Add your Nation's information.
 
 #### 2024 🌎 : 
 - **August 20**:
-  - Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project. This date is confirmed here through the maintainer's approved first-person record and the repository's surviving 2024 history.
+  - Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project.
 - **August 24**:
   - The [2025 community review](global-review.md) records the WJL publishing an apology, while JUN creates its public Instagram identity and begins gathering dancers and artists from multiple generations and countries.
 - **September**:
@@ -1038,7 +1038,7 @@ Add your Nation's information.
 - **October 9**:
   - [A data breach and DDoS attack takes the Internet Archive and much of the Wayback Machine offline, directly affecting the public web archives used to reconstruct early Jumpstyle history.](https://www.wired.com/story/internet-archive-hacked/)
 - **During October**:
-  - The community review records JUN testing and then reverting a WhatsApp Community configuration; no private messages or group links are preserved here.
+  - JUN tests a WhatsApp Community configuration and later reverses the change.
 - **November 21**:
   - [Geck-o and Cut Sphere release "That Boogie", preserving a contemporary Dutch connection to the harder, retro-informed dance sound.](https://hardstyle.com/en/tracks/749790a0-a0ea-4e66-8b62-388772c4b116/that-boogie)
 - **During November**:

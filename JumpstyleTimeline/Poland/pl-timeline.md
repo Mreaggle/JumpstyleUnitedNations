@@ -1161,13 +1161,13 @@
 - **December**: [A major Krakow meeting gathers jumpers from across Poland; footage preserves the scale of the Polish scene as Ownstyle and competitive formats take shape.](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB) <!-- global-event:114 -->
 - **During 2008**: The [2025 community review](global-review.md) records Jelle beginning to publish videos and names DannieL, Samurai, Rumun, Yarche, Cebul, Gigi, Styl3dd and Brik among the period's visible figures. <!-- global-event:116 -->
 - **During 2008**: [Mroziu's spin footage](https://youtu.be/Dn2LdHUlDaw?si=IAMF-ijFN0KK-kT1) and [gym recording](https://m.youtube.com/watch?v=ulQG3gfEmQ4) preserve the multi-spin vocabulary that the community review associates with figure-skating influence on Polish Ownstyle. <!-- global-event:117 -->
-- **During 2008**: The same review attributes the [large Kraków gathering preserved above](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB) to Fantom and records roughly 70 participants; it also records Vlad SheVa encountering Jumpstyle during the year. <!-- global-event:118 -->
+- **During 2008**: The same review attributes the [large Kraków gathering](https://youtu.be/5EAadhCfrLs?si=gNh-_UamFItl2jkB) to Fantom and records roughly 70 participants; it also records Vlad SheVa encountering Jumpstyle during the year. <!-- global-event:118 -->
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
 #### 2009
 
-- **February**: [The Polish Jumpstyle league is also in full swing and they work in the same way on the JumpstylePolska.pl forum. DannieL and Iceman are great legends and in March we have the biggest national meeting registered in Poland.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/) <!-- global-event:122 -->
+- **February**: [Polish dancers use the JumpstylePolska.pl forum to organise leagues. DannieL and Iceman are active in the Polish scene. A national meeting takes place in March.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/) <!-- global-event:122 -->
 - **February**: [A preserved April 2009 snapshot of JumpstylePolska.pl shows dedicated forum sections for `Zloty` (meetings) and `Liga Jumpstyle Polska`, confirming the community infrastructure behind Poland's events and leagues.](https://web.archive.org/web/20090416222333/http://www.jumpstylepolska.pl/) <!-- global-event:123 -->
 - **March**: [A surviving film records the large Polish national gathering remembered by the community review as receiving RMF MAXXX support.](https://www.youtube.com/watch?v=3SUriHS1L5Y) <!-- global-event:126 -->
 - **June**: [Atomic Destination Team founded in 2009 (ADT) participates in Poland's Got Talent program.](https://www.youtube.com/watch?v=B4FP-ACzWks) <!-- global-event:134 -->
@@ -1177,7 +1177,7 @@
 - **July**: [The Summer Jumpstyle League begins on July 15 at Jumpstylers.ru, with separate Freestyle and Sidejump divisions won by k4^Jumpen and Jagr, respectively.](https://jumpstylers.ru/jumpstyle-league-winners.html) <!-- global-event:136 -->
 - **September**: [Jumpers like DannieL and Samurai are already well-recognized for their own styles.](https://www.youtube.com/watch?v=XHk4fOR9Bts) <!-- global-event:140 -->
 - **November 28**: [Gliwice hosts its third regional Polish Jump Meeting, preserved in the multilingual event archive at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/925-3rd-regional-jumpmeeting-in-gliwice-pl-28th-november-2009.html) <!-- global-event:144 -->
-- **During 2009**: The same review preserves the planned Furious Squad/Wawa Jumpers collaboration and the Tapsik versus DannieL battle at a Kraków meeting as community testimony requiring further event-level documentation. <!-- global-event:147 -->
+- **During 2009**: The same review describes plans for a Furious Squad and Wawa Jumpers collaboration and a battle between Tapsik and DannieL at a Kraków meeting. <!-- global-event:147 -->
 
 #### 2010
 

@@ -1226,7 +1226,7 @@
 
 #### 2024
 
-- **February**: Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`. The event and creative collaboration are documented by Jumpstyle Brasil's public archive and the maintainer's approved first-person record. <!-- global-event:245 -->
+- **February**: Jumpstyle Brasil holds a national meeting at Ibirapuera Park in São Paulo, where the community records material for D-Stroyer's `Jumpstyle Never Dies`. <!-- global-event:245 -->
 - **March 5**: [Jumpstyle dancers perform live for eight minutes on Rede Globo's national morning programme `Mais Você`, one of the largest Brazilian television exposures in the dance's history.](https://gshow.globo.com/tv/mais-voce/episodio/2024/03/05/videos-do-episodio-de-mais-voce-de-terca-feira-5-de-marco-de-2024.ghtml) <!-- global-event:247 -->
 - **March 27**: [D-Stroyer releases `Jumpstyle Never Dies` through Hardfall Records. The public release date distinguishes the finished single from the February community recording.](https://www.beatport.com/release/jumpstyle-never-dies/4500792) [Official music video.](https://www.youtube.com/watch?v=AxL1BJcTx00) [D-Stroyer founded Hardfall.](https://r.shotgun.live/en/artists/dstroyerofficial) Jumpstyle Brasil’s community account describes Hardfall as a home for Brazilian jumpers, from Fireborn Squad’s appearances at its events to this recording and release. <!-- global-event:249 -->
 - **April**: New and old names emerge on the scene and some join the FBS roster, among them: Digo, Tauan/NegaoJumper, DinamarK, BeatrixJumper, Lux, All Ass, XafiiX, Tibirius, Blackzin, Whitejumper, Blaze, Comila, RafaJumpen, Neo'Trox, Luviskh, Bento, Japa, LuFe, GeloQuente, Well Rodrigues and Hamood. <!-- global-event:250 -->
@@ -1235,7 +1235,7 @@
 
 #### 2024
 
-- **August 20**: Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project. This date is confirmed here through the maintainer's approved first-person record and the repository's surviving 2024 history. <!-- global-event:251 -->
+- **August 20**: Following an offensive incident in WJLTeams'24 between Italy's Snack Bros and Brazil's Fireborn Squad, team and community leaders reach a resolution. Mreaggle and Jumpstyle Brasil administrators found **JUN — Jumpstyle United Nations** on August 20 as an international, open-source knowledge and cooperation project. <!-- global-event:251 -->
 - **August 24**: The [2025 community review](global-review.md) records the WJL publishing an apology, while JUN creates its public Instagram identity and begins gathering dancers and artists from multiple generations and countries. <!-- global-event:252 -->
 - **December**: The community review records Kauan sharing a technique PDF and Filip promoting the Warsaw meeting scheduled for January 18, 2025. <!-- global-event:258 -->
 

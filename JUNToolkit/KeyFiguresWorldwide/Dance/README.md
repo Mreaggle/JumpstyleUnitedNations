@@ -96,7 +96,7 @@ Those people have meaningful impact over their Nation-communities and Global Jum
 ### 🇵🇱 Poland 🇵🇱 
 > Ownstyle Kings! 👑 Known for their technique cleanness! 
 
-- [Gigi](#)
+- [Gigi](https://jumpstyle.com.br/JUN/#jun-record-116) — Active in the Polish Ownstyle and online league scene in 2008.
 - [Cebul](#)
 - [Hyper-X](https://www.youtube.com/watch?v=nnb9dhV0POQ)
 - [DannieL](https://youtu.be/LxxqlHv6X7k?si=J1JqBg9Rt-Hpm-YZ)

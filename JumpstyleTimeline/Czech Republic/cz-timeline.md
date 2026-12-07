@@ -1145,7 +1145,7 @@
 
 #### 2010
 
-- **April**: The former Prague attribution for this date is unresolved. The [video previously cited for Prague](https://youtu.be/hx0jyzKvTTo) uses the Hungarian title “JumpStyle Találkozó Hősök Terénél” and does not establish a Czech event. The 2013 film below supplies separate documentation of the Prague scene. <!-- global-event:156 -->
+- **April**: An April 2010 meeting in Prague remains unconfirmed. The film associated with this date, [“JumpStyle Találkozó Hősök Terénél”](https://youtu.be/hx0jyzKvTTo), refers to Heroes’ Square in its Hungarian title. <!-- global-event:156 -->
 
 #### 2011
 
