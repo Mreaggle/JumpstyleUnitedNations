@@ -1196,6 +1196,7 @@
 
 - **February**: [An International Meet Up in Bilbao brings together jumpers from Brazil, France and Spain; because no event date is stated, the February 6 upload date is used.](https://youtu.be/5fRHXHdWSnI) <!-- global-event:169 -->
 - **April**: [Paris hosts its first documented Jumpstyle reunion on April 23, preserved by the event catalogue at Jumpstylers.ru.](https://jumpstylers.ru/forum/23-Event-Movies/33785-i-reunion-de-jumpstyle-paris-le-23-04-2011-htt.html) <!-- global-event:172 -->
+- **April 23**: [The third French Jumpstyle League opens with a Paris meeting filmed near the Eiffel Tower. The uploader credits Killzy for the edit.](https://www.youtube.com/watch?v=u2CJu_YaEmE) <!-- global-event:617 -->
 
 #### 2012
 

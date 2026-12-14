@@ -17,4 +17,10 @@ This national view is synchronized from sourced records in the Global Timeline.
 
 - **July**: [The first Hungarian Jumpstyle meeting is held in Budapest on July 27, with a contemporary video explicitly identifying it as Hungary's inaugural national gathering.](https://youtu.be/iYMwHPlDeWg) <!-- global-event:106 -->
 
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2026
+
+- **January 30 (upload)**: [The JumpzA publishes a Hungarian Hard Dance compilation combining Jumpstyle, Hardjump and Shuffle. The credits include Tries2jump, Beatzz and Shion.](https://www.youtube.com/watch?v=hexlgOwTRaw) <!-- global-event:568 -->
+
 <!-- JUN:GLOBAL-SYNC:END -->

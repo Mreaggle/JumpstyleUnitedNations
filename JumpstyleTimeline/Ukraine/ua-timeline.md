@@ -1155,6 +1155,7 @@
 
 #### 2011
 
+- **August 6–7**: [A participant in the Ukraine Jumpstyle meeting reports nearly 60 Ukrainian jumpers and one Russian guest, Sheva.](https://www.youtube.com/watch?v=dQ1XuouZbes) <!-- global-event:616 -->
 - **October 26**: [The JTP Cup announces an open Jumpstyle championship of Ukraine in Kyiv with international participation; because the competition day is not preserved in the description, the upload date is used.](https://youtu.be/JjTxxsAWJ54) <!-- global-event:175 -->
 - **During 2011**: The [2025 community review](global-review.md) records Rooler competing in Italy, Wiewior/Kamilkadze leading a Czech league, Cost winning a Russian New Generation division, Shkap organizing in Ukraine, PowerJumper active with 2f2j and Luksy attending his first Kraków meeting. <!-- global-event:177 -->
 

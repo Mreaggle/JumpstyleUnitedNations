@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Cyprus._
+### Internet/Patrick Jumpen | Meetings/HardJump Era
+
+#### 2007
+
+- **September 17 (upload)**: JJDestructo shares [“Jumpen in Cyprus II”](https://www.youtube.com/watch?v=hraoWYcDq60), a film of two dancers practising Jumpstyle by the sea. <!-- global-event:540 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

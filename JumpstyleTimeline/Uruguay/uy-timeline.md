@@ -13,6 +13,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
+#### 2016
+
+- **November 7 (upload)**: [A dancer documents learning Jumpstyle in Noblía, in Uruguay’s Cerro Largo department.](https://www.youtube.com/watch?v=cHuqy4PEbYQ) <!-- global-event:582 -->
+
 #### 2017
 
 - **December 26 (upload)**: [Sr Gillespie posts a Jumpstyle video whose title names Montevideo and says 2018. YouTube dates the upload to December 26, 2017. The filming date remains unspecified.](https://www.youtube.com/watch?v=BBhma820n14) <!-- global-event:368 -->

@@ -13,6 +13,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
+#### 2009
+
+- **June 27 (upload)**: [gHz and sNx share HDJ practice footage from Hørning, Denmark.](https://www.youtube.com/watch?v=wIRQMkun9tA) <!-- global-event:598 -->
+
 #### 2010
 
 - **August 18 (upload)**: [IsMusicfromDance posts a Jumpstyle video titled 2Fast2Jump Denmark — JumpingMathii, 1 Year in Jumpstyle.](https://www.youtube.com/watch?v=Z7sXGQlc0qk) The country and dancer are identified in the title. <!-- global-event:397 -->

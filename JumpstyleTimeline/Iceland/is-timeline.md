@@ -17,6 +17,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **December 26 (forum post)**: [A post in the Icelandic Hugi.is dance forum calls for local Jumpstyle, Shuffle and other electronic-dance practitioners to meet and practise together.](https://www.hugi.is/dans/korkar/684980/allir-sem-dansa-jumpstyleshuffletecktonikelectronicog-adra-tekkno-dansa/) The post documents an invitation to organize. <!-- global-event:396 -->
 
+#### 2010
+
+- **July 16 (upload)**: [The Sheffield Jumpers publish concert footage of their performance with Scooter to “Stuck on Replay” in Iceland.](https://www.youtube.com/watch?v=v5CAFZsSPI0) <!-- global-event:592 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

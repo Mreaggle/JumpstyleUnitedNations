@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **August 24 (upload)**: [Two friends share footage of themselves dancing Jumpstyle while on holiday in Greece.](https://www.youtube.com/watch?v=71Yx0qa5_Ck) <!-- global-event:591 -->
+
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
 #### 2013

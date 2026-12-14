@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-06",
+  "lastReviewed": "2026-12-14",
   "sources": [
     {
       "id": "jumper-records",
@@ -6820,6 +6820,1669 @@
       "accessDate": "2026-12-07",
       "eventDate": "2026-07-04",
       "notes": "The venue’s ticket listing confirms a film screening as part of A Night with Vanessa on July 4, 2026."
+    },
+    {
+      "id": "otmane-ifrane-duo",
+      "type": "creator-video",
+      "language": "en",
+      "countries": [
+        "MA"
+      ],
+      "status": "supported",
+      "url": "https://www.tiktok.com/@otmanejumpstyle/video/7701750024291536160",
+      "recordIds": [
+        "530"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2026-10-28",
+      "notes": "The public post by @otmanejumpstyle tags Ifrane, Morocco. Publication time comes from TikTok metadata. The two covers show a similar paved path, lights and clothing. A shared filming date is unconfirmed."
+    },
+    {
+      "id": "otmane-ifrane-solo",
+      "type": "creator-video",
+      "language": "en",
+      "countries": [
+        "MA"
+      ],
+      "status": "supported",
+      "url": "https://www.tiktok.com/@otmanejumpstyle/video/7702899013766368544",
+      "recordIds": [
+        "530"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2026-10-31",
+      "notes": "The public post by @otmanejumpstyle tags Ifrane, Morocco. Publication time comes from TikTok metadata. The two covers show a similar paved path, lights and clothing. A shared filming date is unconfirmed."
+    },
+    {
+      "id": "scooter-sydney-official",
+      "type": "official-music-video",
+      "language": "en",
+      "countries": [
+        "AU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=AzplOkW3-p4&t=226s",
+      "recordIds": [
+        "531"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-12-10",
+      "notes": "The closing sequence shows the trio dancing in Sydney from 3:46."
+    },
+    {
+      "id": "scooter-sydney-wide",
+      "type": "video-repost",
+      "language": "en",
+      "countries": [
+        "AU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=yZHOOjxcR8M&t=17s",
+      "recordIds": [
+        "531"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-11-09",
+      "notes": "The wider shot from 0:17 shows the steps and the waterfront. The uploader identifies the three members and Australia."
+    },
+    {
+      "id": "scooter-sydney-music-feeds",
+      "type": "artist-interview",
+      "language": "en",
+      "countries": [
+        "AU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://musicfeeds.com.au/features/hp-baxxter-on-how-scooter-have-kept-the-rave-alive-for-25-years-whats-in-store-for-their-new-aussie-tour/",
+      "recordIds": [
+        "531"
+      ],
+      "accessDate": "2026-12-14",
+      "publicationDate": "2018-08-15",
+      "eventDate": "2007-11",
+      "notes": "H.P. Baxxter recalls the group trying Jumpstyle and filming it in Sydney during their 2007 tour. The account concerns visiting musicians and does not establish a local scene."
+    },
+    {
+      "id": "scooter-sydney-tour-itinerary",
+      "type": "tour-archive",
+      "language": "en",
+      "countries": [
+        "AU",
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.scootertechno.ru/dates.htm",
+      "recordIds": [
+        "531"
+      ],
+      "accessDate": "2026-12-14",
+      "eventDate": "2007-11",
+      "notes": "The archive lists the Australian dates from November 16 to 24, including a Sydney appearance on November 17. The performance date is not a filming date."
+    },
+    {
+      "id": "video-krurxzwdvx8",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "AE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=KruRXzwDVX8",
+      "recordIds": [
+        "532"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2025-05-14",
+      "notes": "The creator tags both the hotel and the city. The location is attributed to the post. The recording date is unknown."
+    },
+    {
+      "id": "video-fyduuqs30-4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "AL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=FyDuUqs30-4",
+      "recordIds": [
+        "533"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-05-03",
+      "notes": "The description says “from Albania”. No city or filming date is stated."
+    },
+    {
+      "id": "video-gu1c4emvtu8",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=GU1C4EMvtU8",
+      "recordIds": [
+        "534"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-04-05",
+      "notes": "The two uploads document the same group. The first description identifies the participants as the uploader and friends. The second title names the venue."
+    },
+    {
+      "id": "video-wuzfkg6aqna",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=wuZFkG6AqNA",
+      "recordIds": [
+        "534"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-04-09",
+      "notes": "The two uploads document the same group. The first description identifies the participants as the uploader and friends. The second title names the venue."
+    },
+    {
+      "id": "uzzal-dance-academy-jumpstyle",
+      "type": "dance-school-article",
+      "language": "en",
+      "countries": [
+        "BD"
+      ],
+      "status": "supported",
+      "url": "https://www.udanceacademy.net/jumpstyle-dance-jumpstyle-dance-wiki-jumpstyle-dance-history/",
+      "recordIds": [
+        "535"
+      ],
+      "accessDate": "2026-12-14",
+      "publicationDate": "2018-03-01",
+      "notes": "The page dates the publication and identifies the academy in Dhaka. It does not establish a course or performance in Bangladesh."
+    },
+    {
+      "id": "video--pu-55kvyrq",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=_PU_55KvYrQ",
+      "recordIds": [
+        "536"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-06-07",
+      "eventDate": "2006",
+      "notes": "The year is the uploader’s attribution in the title. The 2011 posting date is separate."
+    },
+    {
+      "id": "video-vegojmykje4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BN",
+        "MY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=VeGOJMyKje4",
+      "recordIds": [
+        "537"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-11-16",
+      "notes": "Both countries appear in the title and description. The upload establishes the pairing, with no venue or result given."
+    },
+    {
+      "id": "video-c2wzvkkrsoi",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=C2wZvKKRSoI",
+      "recordIds": [
+        "538"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-11-29",
+      "notes": "The description identifies the footage as the uploader’s training and the title names Brunei."
+    },
+    {
+      "id": "video-6om-l6fwdre",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=6om_l6fWDRE",
+      "recordIds": [
+        "539"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-12-10",
+      "notes": "The description associates the dancer with the Cook Islands. The indoor footage supplies no filming location."
+    },
+    {
+      "id": "video-hraowycdq60",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hraoWYcDq60",
+      "recordIds": [
+        "540"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-09-17",
+      "notes": "The title identifies Cyprus and the video tags specify Jumpstyle. The shore and the date of filming are unspecified."
+    },
+    {
+      "id": "video-imfeokvvouk",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "DO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=IMfeoKvvOuk",
+      "recordIds": [
+        "541"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-03-24",
+      "notes": "The title and description identify the country and group. No city is stated."
+    },
+    {
+      "id": "video-gdkwiuwrx9o",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "DO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=gdkWIUWRx9o",
+      "recordIds": [
+        "542"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-04-07",
+      "notes": "The description identifies the uploader as the dancer. The film is distinct from the group release."
+    },
+    {
+      "id": "video-qpg9dpkkz8c",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "DZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Qpg9DPkKz8c",
+      "recordIds": [
+        "543"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-04-10",
+      "notes": "The two films identify an Algerian affiliation. The training description and the duo’s opening credits supply the names. Neither specifies a venue."
+    },
+    {
+      "id": "video-xmfnqkt9g5e",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "DZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=xMfnqkT9G5E",
+      "recordIds": [
+        "543"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-05-09",
+      "notes": "The two films identify an Algerian affiliation. The training description and the duo’s opening credits supply the names. Neither specifies a venue."
+    },
+    {
+      "id": "video-xjylwqrmigu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "EG"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=xjyLwQrMiGU",
+      "recordIds": [
+        "544"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-01-07",
+      "notes": "The title and holiday tags associate the clip with Egypt. The venue and track remain unidentified."
+    },
+    {
+      "id": "video-qfzzjmza4s4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "IL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=qFZZjMza4s4",
+      "recordIds": [
+        "545"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-01-22",
+      "notes": "The title and uploader description name Israel. No city is specified."
+    },
+    {
+      "id": "video-umpspz8pyug",
+      "type": "public-video",
+      "language": "he",
+      "countries": [
+        "IL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uMpsPz8pyug",
+      "recordIds": [
+        "546"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-06-07",
+      "notes": "The bilingual description identifies the dancer as the uploader and names Ra’anana."
+    },
+    {
+      "id": "video-vdnzmlzwlky",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "KE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=vdnZMLZwlkY",
+      "recordIds": [
+        "547"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-07-06",
+      "notes": "The title card and description explicitly identify a Kenyan connection. The room cannot be geolocated."
+    },
+    {
+      "id": "video-ljz-janomxk",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "LB"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=LjZ-jaNOmXk",
+      "recordIds": [
+        "548"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-11-28",
+      "notes": "The dancer lists both places without identifying the exact location of each sequence."
+    },
+    {
+      "id": "video-vc3ni1zfa3k",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "LB"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Vc3Ni1zfA3k",
+      "recordIds": [
+        "549"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2012-02-11",
+      "notes": "The uploader gives the crew’s country and dance styles in the description."
+    },
+    {
+      "id": "video-emfweguss-o",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "NZ",
+        "AU",
+        "IE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=EMFwEGUSS-o",
+      "recordIds": [
+        "550"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-05-19",
+      "notes": "The description names the performers and both destinations. The title identifies the Irish connection. The upload gives no travel dates."
+    },
+    {
+      "id": "video-bi81yzmhaks",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "PH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=bI81yZMhaKs",
+      "recordIds": [
+        "551"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-07-23",
+      "notes": "The title and description agree on the national attribution. The uploader does not specify the city."
+    },
+    {
+      "id": "video-gg4igw6sqt8",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "RE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=gg4iGw6sqt8",
+      "recordIds": [
+        "552"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-01-14",
+      "notes": "The description places the session in the heights of Réunion. The exact site is unspecified."
+    },
+    {
+      "id": "video-mgzj5gt-bkq",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "SM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mGzj5Gt_BkQ",
+      "recordIds": [
+        "553"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-05-20",
+      "notes": "The title and the uploader’s Repubblica di San Marino tag identify the country. The publication date is the fallback."
+    },
+    {
+      "id": "video-9iizbdvkhea",
+      "type": "public-video",
+      "language": "nl",
+      "countries": [
+        "TH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=9iIZBDvkHEA",
+      "recordIds": [
+        "554"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-08-07",
+      "notes": "The title identifies Thailand and describes an old temple. No more precise location is supplied."
+    },
+    {
+      "id": "video-qfk8zp3ka1m",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "TH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QfK8Zp3Ka1M",
+      "recordIds": [
+        "555"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-03-11",
+      "notes": "The title and description identify the steps and venue. The date is the third instalment’s upload."
+    },
+    {
+      "id": "video-v9xdq0hzaf8",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "TN",
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=v9xDQ0HZAF8",
+      "recordIds": [
+        "556"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-07-30",
+      "notes": "Credits and country references appear in the French description. The filming day is unknown."
+    },
+    {
+      "id": "video-azlp-myk6yi",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "TN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=azLp_MYK6yI",
+      "recordIds": [
+        "557"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-09-12",
+      "notes": "The uploader explicitly identifies Zied as Tunisian. The footage supplies no city."
+    },
+    {
+      "id": "video-cgu2fdm0bzo",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "TN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cgu2FDM0Bzo",
+      "recordIds": [
+        "558"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-04-28",
+      "eventDate": "2009",
+      "notes": "The title supplies the island and year. No filming month is stated."
+    },
+    {
+      "id": "video-cok6lk4yp4g",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "VA",
+        "IT",
+        "NL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=coK6LK4yp4g",
+      "recordIds": [
+        "559"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-06-12",
+      "notes": "The film shows the colonnade and basilica. The location is visible in the footage. The account of the encounter with officials in the video title has no independent confirmation."
+    },
+    {
+      "id": "video-ue56j1gmjz4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "AM"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=uE56J1GMJz4",
+      "recordIds": [
+        "560"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-02-23",
+      "notes": "The title supplies the Armenian connection. The venue is unknown."
+    },
+    {
+      "id": "video-s7d2eg3-4-0",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "MV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=s7d2EG3-4-0",
+      "recordIds": [
+        "561"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2023-08-12",
+      "notes": "The uploader identifies the country without naming an island."
+    },
+    {
+      "id": "video-lkyol-uhazw",
+      "type": "public-video",
+      "language": "fr",
+      "countries": [
+        "EG"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=LkYoL_uhazw",
+      "recordIds": [
+        "562"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-10-31",
+      "notes": "The French description identifies the style and setting."
+    },
+    {
+      "id": "video-drpjhnti9i4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BG"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=DRPjHnti9I4",
+      "recordIds": [
+        "563"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-08-23",
+      "notes": "The description lists the dancers under the JumpStylerZ title."
+    },
+    {
+      "id": "video-wm4ezonppsu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=wm4ezOnPPsU",
+      "recordIds": [
+        "564"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-11-12",
+      "notes": "The title and closing credit identify the dancer."
+    },
+    {
+      "id": "video-zjbkugflspy",
+      "type": "public-video",
+      "language": "et",
+      "countries": [
+        "EE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=zJbKuGfLsPY",
+      "recordIds": [
+        "565"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-06-22",
+      "notes": "The Estonian title identifies the dancers."
+    },
+    {
+      "id": "video-t3w0i1wggv8",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "HN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=t3w0I1wGGV8",
+      "recordIds": [
+        "566"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-08-26",
+      "notes": "The dancer numbers this as his second upload."
+    },
+    {
+      "id": "video-ogwdvzhg-pi",
+      "type": "public-video",
+      "language": "hr",
+      "countries": [
+        "HR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=oGwDvzHg_pI",
+      "recordIds": [
+        "567"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-07-03",
+      "notes": "The participants state their region of origin."
+    },
+    {
+      "id": "video-hexlgowtraw",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "HU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hexlgOwTRaw",
+      "recordIds": [
+        "568"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2026-01-30",
+      "notes": "The description lists the performers. Individual recording dates are unknown."
+    },
+    {
+      "id": "video-przvb--elcu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "IE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PrZVb__ELcU",
+      "recordIds": [
+        "569"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-08-15",
+      "eventDate": "2010-08-14",
+      "notes": "The title and participant account give August 14. The film appeared the following day."
+    },
+    {
+      "id": "video-h3ahdqpkdlo",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "IN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=H3aHDqPkdlo",
+      "recordIds": [
+        "570"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2017-11-27",
+      "notes": "The upload credits both performers and identifies the choreographer."
+    },
+    {
+      "id": "video-xktn-nkt9ou",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "LV"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=xKTN-nkT9oU",
+      "recordIds": [
+        "571"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-01-09",
+      "notes": "The title identifies the competition and group."
+    },
+    {
+      "id": "video-p2mdfh0haec",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "MD"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=p2MDFH0HAec",
+      "recordIds": [
+        "572"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2024-08-07",
+      "notes": "The title names the city and the footage shows the arch."
+    },
+    {
+      "id": "video-lv9hf7nqexg",
+      "type": "public-video",
+      "language": "de",
+      "countries": [
+        "MT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lv9hF7nQExg",
+      "recordIds": [
+        "573"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-05-09",
+      "notes": "The German description specifies the setting."
+    },
+    {
+      "id": "video-sr1xnippg5k",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "MY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=sR1XnIppg5k",
+      "recordIds": [
+        "574"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-05-21",
+      "notes": "The title identifies Malaysia and the dancers’ billing."
+    },
+    {
+      "id": "video-lm9brsri7jy",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "NO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lM9brsRI7jY",
+      "recordIds": [
+        "575"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-10-11",
+      "notes": "The description identifies the country without naming a town."
+    },
+    {
+      "id": "video-zrfubb73z8q",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "PA"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Zrfubb73z8Q",
+      "recordIds": [
+        "576"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2026-05-13",
+      "notes": "The title supplies the affiliation. Its claim of priority is unverified."
+    },
+    {
+      "id": "video-d1xwyilvrvg",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "PT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=D1xwyilVRvg",
+      "recordIds": [
+        "577"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-10-25",
+      "notes": "The description identifies the uploader as the dancer."
+    },
+    {
+      "id": "video-v7nhijp-b2o",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "SE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=v7NhiJp_B2o",
+      "recordIds": [
+        "578"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-04-07",
+      "eventDate": "2011-01-02",
+      "notes": "The title and description use the Swedish day/month order. The video appeared in April."
+    },
+    {
+      "id": "video-xtsc6qabliu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "SG"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=XTSC6qABliU",
+      "recordIds": [
+        "579"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-10-10",
+      "notes": "The title names the performer and country. The description distinguishes both styles."
+    },
+    {
+      "id": "video-mrggczbvcay",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "SI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mRGGczBVcaY",
+      "recordIds": [
+        "580"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-04-07",
+      "notes": "The upload title lists Slovenia and the styles."
+    },
+    {
+      "id": "video-e3f4doppd4g",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "SK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=E3F4dOpPd4g",
+      "recordIds": [
+        "581"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-03-04",
+      "notes": "The opening caption also identifies Slovakia."
+    },
+    {
+      "id": "video-chuqy4pebyq",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "UY"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cHuqy4PEbYQ",
+      "recordIds": [
+        "582"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-11-07",
+      "notes": "The uploader names the locality and department."
+    },
+    {
+      "id": "video-p6fdvcdkwbs",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "XK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=P6fDVCDkWBs",
+      "recordIds": [
+        "583"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-07-31",
+      "notes": "The uploader explicitly states the filming location."
+    },
+    {
+      "id": "video-tr4-ye4wc74",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "AT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=tR4_YE4wc74",
+      "recordIds": [
+        "584"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2024-07-21",
+      "notes": "Both the title and description name Hallstatt."
+    },
+    {
+      "id": "video-av3n6mqikxw",
+      "type": "public-video",
+      "language": "ru",
+      "countries": [
+        "AZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=av3N6MQikxw",
+      "recordIds": [
+        "585"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2020-12-21",
+      "notes": "The description names both dancers and identifies Baku in English and Russian."
+    },
+    {
+      "id": "video-yqihwabbq3i",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CA"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=yQiHWABbq3I",
+      "recordIds": [
+        "586"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-02-21",
+      "notes": "The description separates the performers by style. The date is the upload."
+    },
+    {
+      "id": "video-kij2ptrattu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CA"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=kiJ2PTRATTU",
+      "recordIds": [
+        "587"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2012-06-29",
+      "eventDate": "2012-07-03",
+      "notes": "The invitation was published on June 29. Attendance remains unconfirmed."
+    },
+    {
+      "id": "video-nvqkrhqtxie",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=nVqkrHqTXiE",
+      "recordIds": [
+        "588"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-03-24",
+      "eventDate": "2010-03-20",
+      "notes": "The title identifies the event, the date and the dance shown."
+    },
+    {
+      "id": "video-q-l2mhwo-o0",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "EC"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Q_l2Mhwo_o0",
+      "recordIds": [
+        "589"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-05-21",
+      "notes": "The team and country are named in the title."
+    },
+    {
+      "id": "video-anz79wtrj38",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "FI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=aNZ79wTRj38",
+      "recordIds": [
+        "590"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-07-04",
+      "notes": "The 2011 title and publication year agree. No filming day is stated."
+    },
+    {
+      "id": "video-71yx0qa5-ck",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "GR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=71Yx0qa5_Ck",
+      "recordIds": [
+        "591"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-08-24",
+      "notes": "The uploader describes the trip. The film documents visitors."
+    },
+    {
+      "id": "video-v5cafzsspi0",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "IS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=v5CAFZsSPI0",
+      "recordIds": [
+        "592"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-07-16",
+      "notes": "The performers identify the country and event as Open Air Galtaek."
+    },
+    {
+      "id": "video-cvbvcu-fjjm",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "JP"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cvbvcu-FJJM",
+      "recordIds": [
+        "593"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-10-15",
+      "notes": "The title gives the city. The description supplies the soundtrack."
+    },
+    {
+      "id": "video-ifjraityf8s",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "JP"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ifJRAiTYf8s",
+      "recordIds": [
+        "594"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2019-09-16",
+      "notes": "The film names both performers and the event."
+    },
+    {
+      "id": "video-posuswiymku",
+      "type": "public-video",
+      "language": "zh",
+      "countries": [
+        "TW"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=posUsWiymkU",
+      "recordIds": [
+        "595"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2019-03-15",
+      "notes": "The title names the dancer and his affiliation."
+    },
+    {
+      "id": "video-etgfoq7slp0",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "VN"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ETGfOQ7sLP0",
+      "recordIds": [
+        "596"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-05-25",
+      "notes": "The title supplies the year and numbering. The upload date is the only precise date."
+    },
+    {
+      "id": "video-jt9csgmtlks",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "CR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=jT9cSGmTlKs",
+      "recordIds": [
+        "597"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2012-07-10",
+      "notes": "The description explains that rain kept the dancer indoors."
+    },
+    {
+      "id": "video-wirqmkun9ta",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "DK"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=wIRQMkun9tA",
+      "recordIds": [
+        "598"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-06-27",
+      "notes": "The title names both dancers and the town."
+    },
+    {
+      "id": "video-jwownaffpa4",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "RO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=JWoWnAFfPa4",
+      "recordIds": [
+        "599"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-10-22",
+      "notes": "The country comes from the uploader’s title."
+    },
+    {
+      "id": "video-zksed-zq6em",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "CZ"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=zksED-ZQ6eM",
+      "recordIds": [
+        "600"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-03-07",
+      "eventDate": "2013-03-02",
+      "notes": "The title dates the meeting. The upload followed on March 7."
+    },
+    {
+      "id": "video-smli5injwvk",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "GT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=sMli5iNjWVk",
+      "recordIds": [
+        "601"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-07-03",
+      "notes": "The performer’s alias appears in the title and credits."
+    },
+    {
+      "id": "video-txt-7gaifxu",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "PE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=TxT-7gaIfXU",
+      "recordIds": [
+        "602"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2020-05-03",
+      "notes": "The description looks back on meetings. The posting date does not date the footage."
+    },
+    {
+      "id": "video-bsphfbhjmmo",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "RS"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=bSphFBhJmMo",
+      "recordIds": [
+        "603"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2014-01-25",
+      "notes": "The title names the pair and the description specifies the steps."
+    },
+    {
+      "id": "video-hnty8caltg0",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "CO"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hNty8cALtg0",
+      "recordIds": [
+        "604"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2013-07-07",
+      "eventDate": "2013-06-29",
+      "notes": "The description specifies Saturday, June 29. The July 2013 upload anchors the year."
+    },
+    {
+      "id": "video-yv7wgwujfiw",
+      "type": "public-video",
+      "language": "pl",
+      "countries": [
+        "KZ",
+        "PL",
+        "IT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=Yv7wgwujfIw",
+      "recordIds": [
+        "605"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2015-03-10",
+      "notes": "The title names the three countries. The bilingual credits associate CrAzY_JuMpER with Kazakhstan and Monster with Italy."
+    },
+    {
+      "id": "video-w80rfskkrmg",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "NI"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=W80RFskKRMg",
+      "recordIds": [
+        "606"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2012-03-19",
+      "notes": "The country and styles appear in the title."
+    },
+    {
+      "id": "video-4ab0vakr0ac",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "AR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=4AB0VaKr0ac",
+      "recordIds": [
+        "607"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2017-01-22",
+      "eventDate": "2017-01-13/2017-01-17",
+      "notes": "The organisers specify all five days and distinguish Jumpstyle from Shuffle."
+    },
+    {
+      "id": "video-ihtpd26kqxo",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "ES"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=ihTpd26kQXo",
+      "recordIds": [
+        "608"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-12-13",
+      "eventDate": "2016-12-10",
+      "notes": "The title gives the date in day/month/year order."
+    },
+    {
+      "id": "video-faccre5ib3q",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=facCRE5Ib3Q",
+      "recordIds": [
+        "609"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-05-09",
+      "notes": "The film documents an international compilation. It gives no shared venue."
+    },
+    {
+      "id": "video-piig1s8l84m",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "VE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=PiiG1s8L84M",
+      "recordIds": [
+        "610"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-06-29",
+      "notes": "The title names both the city and country."
+    },
+    {
+      "id": "video-rb4xyvjbpp8",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "LT"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=rB4XYVjBPP8",
+      "recordIds": [
+        "611"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-12-19",
+      "notes": "The upload identifies the country and the season. The performance day is unknown."
+    },
+    {
+      "id": "video-lna02jt6o9i",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "IT",
+        "RU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=lNA02JT6O9I",
+      "recordIds": [
+        "612"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2010-06-07",
+      "notes": "The title credits the two dancers and national affiliations."
+    },
+    {
+      "id": "video-xiamjfc0q1m",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=XIamjfc0q1M",
+      "recordIds": [
+        "613"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2015-09-06",
+      "notes": "The description credits Jumpstyle Chile as organiser and names the venue."
+    },
+    {
+      "id": "video-uul4coqgo48",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "CL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=UuL4cOqgO48",
+      "recordIds": [
+        "614"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2016-12-31",
+      "eventDate": "2016-12-17",
+      "notes": "The description gives the event date, edition and city."
+    },
+    {
+      "id": "video-ex0hjdauxmc",
+      "type": "public-video",
+      "language": "es",
+      "countries": [
+        "MX"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=eX0HJdauXmc",
+      "recordIds": [
+        "615"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-11-01",
+      "notes": "The uploader lists the participating crews and dancers."
+    },
+    {
+      "id": "video-dq1xuouzbes",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=dQ1XuouZbes",
+      "recordIds": [
+        "616"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-09-06",
+      "eventDate": "2011-08-06/2011-08-07",
+      "notes": "The uploader gives August 6–7. The upload year supplies the year and the attendance estimate is the participant’s."
+    },
+    {
+      "id": "video-u2cju-yaeme",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "FR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=u2CJu_YaEmE",
+      "recordIds": [
+        "617"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2011-05-01",
+      "eventDate": "2011-04-23",
+      "notes": "The title dates the Paris meeting. The description identifies the league edition."
+    },
+    {
+      "id": "video-gr49qdoo5ag",
+      "type": "public-video",
+      "language": "pt",
+      "countries": [
+        "BR"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=gR49QdOO5Ag",
+      "recordIds": [
+        "618"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-06-28",
+      "notes": "The Portuguese description records the dancers’ own assessment."
+    },
+    {
+      "id": "video-hx77kz07mpu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "RU"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=hx77KZ07MpU",
+      "recordIds": [
+        "619"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2019-04-20",
+      "eventDate": "2019-04-13/2019-04-14",
+      "notes": "Lana Tikhomirova separates the April 12 competition from the following meeting."
+    },
+    {
+      "id": "video-cqupegorf4o",
+      "type": "public-video",
+      "language": "pl",
+      "countries": [
+        "PL"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=cQUpeGorF4o",
+      "recordIds": [
+        "620"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2007-10-15",
+      "notes": "The title and description identify the location and participants."
+    },
+    {
+      "id": "video-h1ae0jkpyfu",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "BE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=H1aE0jKPyfU",
+      "recordIds": [
+        "621"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2008-08-10",
+      "notes": "The upload names both locations."
+    },
+    {
+      "id": "video-qgaie086vrc",
+      "type": "public-video",
+      "language": "de",
+      "countries": [
+        "DE"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=QgaIE086vRc",
+      "recordIds": [
+        "622"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2009-11-05",
+      "eventDate": "2009-10-10",
+      "notes": "The participant supplies the date in the description and the meeting number in the title."
+    },
+    {
+      "id": "video-lqksbdq7izk",
+      "type": "public-video",
+      "language": "en",
+      "countries": [
+        "ID"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=LqKSbDq7IZk",
+      "recordIds": [
+        "623"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2012-10-29",
+      "notes": "The retrospective describes the dancer’s own experience. The upload dates the film."
+    },
+    {
+      "id": "video-miimxruhbvk",
+      "type": "official-audio",
+      "language": "en",
+      "countries": [
+        "KH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/watch?v=mIimxrUHBVk",
+      "recordIds": [
+        "624"
+      ],
+      "accessDate": "2026-12-14",
+      "uploadDate": "2024-08-10",
+      "eventDate": "2024-08-10",
+      "notes": "The artist credits himself as producer. The official audio dates the publication."
+    },
+    {
+      "id": "whahapun-artist-channel",
+      "type": "artist-profile",
+      "language": "en",
+      "countries": [
+        "KH"
+      ],
+      "status": "supported",
+      "url": "https://www.youtube.com/channel/UCH7z98HHyJIceSsvglPHm3w",
+      "recordIds": [
+        "624"
+      ],
+      "accessDate": "2026-12-14",
+      "notes": "The channel description explicitly associates the project with Cambodia. The release documents music."
     }
   ]
 }

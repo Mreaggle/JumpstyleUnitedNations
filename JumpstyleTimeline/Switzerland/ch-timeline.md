@@ -23,4 +23,8 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **March 14–October 3**: [Jumpstyle Switzerland's 2009 calendar lists numbered Swiss Jumpstyle and Hardstyle meetings in Zürich on March 14, Aarau on June 13 and Bern on October 3, tracing the series beyond its 2008 opening in Zürich.](https://www.jump-style.ch/jumpstyleswitzerland/Event/Index/2009) <!-- global-event:293 -->
 
+#### 2010
+
+- **March 20**: [A participant films Shuffle dancers at a joint Hardstyle and Jumpstyle meeting in Zürich, Switzerland.](https://www.youtube.com/watch?v=nVqkrHqTXiE) <!-- global-event:588 -->
+
 <!-- JUN:GLOBAL-SYNC:END -->

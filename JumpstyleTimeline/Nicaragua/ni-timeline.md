@@ -17,6 +17,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **August 17 (upload)**: [A participant publishes Jumpstyle and Shuffle footage and identifies Cuesta del Plomo in Managua, Nicaragua, as the filming location.](https://www.youtube.com/watch?v=PqCQYNWgYTk) <!-- global-event:345 -->
 
+#### 2012
+
+- **March 19 (upload)**: [A Nicaraguan dance compilation brings Jumpstyle, Shuffle and Electro Dance together.](https://www.youtube.com/watch?v=W80RFskKRMg) <!-- global-event:606 -->
+
 #### 2015
 
 - **December 9 (upload)**: [Jumpstyle Nicaragua publishes a solo by Penguinz. The video description identifies the 14 de Septiembre neighbourhood in Managua as the filming location.](https://www.youtube.com/watch?v=md0ciS_MXbA) <!-- global-event:361 -->

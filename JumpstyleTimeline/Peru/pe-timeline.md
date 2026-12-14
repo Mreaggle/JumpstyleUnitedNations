@@ -27,6 +27,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **December 4 (upload)**: [Jumpstyle Peru Community posts a live show that the group describes as its first Jumpstyle presentation. The upload gives no venue or performance date.](https://www.youtube.com/watch?v=iVZkkOysXX0) <!-- global-event:366 -->
 
+#### 2020
+
+- **May 3 (upload)**: [Hard Dancers share memories of their Jumpstyle and Shuffle gatherings in Tacna, Peru.](https://www.youtube.com/watch?v=TxT-7gaIfXU) <!-- global-event:602 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2025

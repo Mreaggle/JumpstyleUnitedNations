@@ -21,5 +21,6 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **January 23 (upload)**: [Costa Rica's BaZh Crew publishes a video featuring Melbourne Shuffle, Jumpstyle and Tecktonik.](https://www.youtube.com/watch?v=5ANK2u6lcy0) <!-- global-event:350 -->
 - **June 14 (publication)**: [Kendall Montenegro publishes the first part of a Jumpstyle tutorial labelled Costa Rica.](https://www.youtube.com/watch?v=OdgFSMrXolg) <!-- global-event:352 -->
+- **July 10 (upload)**: [Kendall Montenegro publishes “Dancing the Night”, a Costa Rican home practice film combining Tecktonik, Shuffle and Jumpstyle.](https://www.youtube.com/watch?v=jT9cSGmTlKs) <!-- global-event:597 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

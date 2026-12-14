@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2011
+
+- **January 9 (upload)**: [The account er4uks24 publishes a Group 1 entry for the opening round of the Latvian Jumpstyle League.](https://www.youtube.com/watch?v=xKTN-nkT9oU) <!-- global-event:571 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2025

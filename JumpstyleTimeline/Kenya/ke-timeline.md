@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Kenya._
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2013
+
+- **July 6 (upload)**: Alex Ambeyi publishes [“Kenyan Boy Jump Style”](https://www.youtube.com/watch?v=vdnZMLZwlkY). The opening title introduces a Kenyan solo dancer and the description discusses the spread of the dance to Kenya. <!-- global-event:547 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

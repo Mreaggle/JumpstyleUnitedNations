@@ -1141,6 +1141,12 @@
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **June 29 (upload)**: [A recording from Valencia, Venezuela, credits Eduard Navarro in a Hardjump performance.](https://www.youtube.com/watch?v=PiiG1s8L84M) <!-- global-event:610 -->
+
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
 #### 2009

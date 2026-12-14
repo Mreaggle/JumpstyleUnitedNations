@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2020
+
+- **December 21 (upload)**: [Yegor and Samir dance Jumpstyle at several outdoor locations in Baku, Azerbaijan.](https://www.youtube.com/watch?v=av3N6MQikxw) <!-- global-event:585 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2025

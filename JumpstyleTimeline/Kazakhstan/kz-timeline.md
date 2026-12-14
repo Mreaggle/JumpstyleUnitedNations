@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2015
+
+- **March 10 (upload)**: [CrAzY_JuMpER, Break and Monster collaborate on an international Jumpstyle film linking Kazakhstan, Poland and Italy.](https://www.youtube.com/watch?v=Yv7wgwujfIw) <!-- global-event:605 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2025

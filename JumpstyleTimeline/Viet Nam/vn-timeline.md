@@ -17,6 +17,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 - **June 7 (upload)**: [A video on a Singapore Jumpstyle account is titled as the second of its Vietnam clips. June 7 is the upload date. The surviving title identifies the country, while the description gives no city or filming date.](https://www.youtube.com/watch?v=1v0hhb6Lv_0) <!-- global-event:316 -->
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2011
+
+- **May 25 (upload)**: [Vietnam Jumpstyle dancers gather outdoors in footage the uploader describes as their first meeting of 2011.](https://www.youtube.com/watch?v=ETGfOQ7sLP0) <!-- global-event:596 -->
+
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
 
 #### 2024

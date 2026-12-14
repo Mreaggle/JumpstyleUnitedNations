@@ -15,6 +15,7 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2010
 
+- **July 3 (upload)**: [Mario Garcia publishes a Guatemalan practice film credited to B4R4KUS JUMP3R.](https://www.youtube.com/watch?v=sMli5iNjWVk) <!-- global-event:601 -->
 - **November 18 (upload)**: [A video titled Jumpstyle Guatemala introduces its dancers as The Jumpers of Guatemala.](https://www.youtube.com/watch?v=punW2OVJu7w) <!-- global-event:343 -->
 
 #### 2012

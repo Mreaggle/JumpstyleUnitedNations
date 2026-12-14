@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to United Arab Emirates._
+### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
+
+#### 2025
+
+- **May 14 (upload)**: Vladimir posts a [short Jumpstyle solo](https://www.youtube.com/watch?v=KruRXzwDVX8) tagged Atlantis The Royal and Dubai, United Arab Emirates. <!-- global-event:532 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -11,6 +11,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
-_No Global Timeline event is currently attributed specifically to Maldives._
+### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2023
+
+- **August 12 (upload)**: [JUMPSTYLE42 publishes a beach solo titled “Jumpstyle in the Maldives”.](https://www.youtube.com/watch?v=s7d2EG3-4-0) <!-- global-event:561 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2013
+
+- **October 22 (upload)**: [David Aagren publishes “Jumpstyle all around in Romania”, with outdoor solos and group dancing.](https://www.youtube.com/watch?v=JWoWnAFfPa4) <!-- global-event:599 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2019

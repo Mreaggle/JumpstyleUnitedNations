@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2011
+
+- **January 2**: [Janis performs Hard Jumpstyle at Experience Black in Stockholm, Sweden.](https://www.youtube.com/watch?v=v7NhiJp_B2o) <!-- global-event:578 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2019

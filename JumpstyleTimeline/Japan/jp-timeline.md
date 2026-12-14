@@ -1141,11 +1141,21 @@
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2009
+
+- **October 15 (upload)**: [The uploader maxideko shares a Jumpstyle solo filmed in Kobe, Japan, to D-Mind’s “The Rising Sun”.](https://www.youtube.com/watch?v=cvbvcu-FJJM) <!-- global-event:593 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2018
 
 - **October 29**: [A Jumpstyle meet presented by Tasshi is documented in Osaka; because no separate event date is stated, the upload date is used.](https://youtu.be/hrx4WNu1Rzg) <!-- global-event:224 -->
+
+#### 2019
+
+- **September 16 (upload)**: [Sakamorun shares a Jumpstyle performance from Harddance Generations Osaka Vol. 2, with Tasshi and Sakamorun credited on screen.](https://www.youtube.com/watch?v=ifJRAiTYf8s) <!-- global-event:594 -->
 
 #### 2020
 

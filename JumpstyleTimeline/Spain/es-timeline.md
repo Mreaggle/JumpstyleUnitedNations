@@ -1155,6 +1155,10 @@
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
+#### 2016
+
+- **December 10**: [The Spanish J documents a Jumpstyle meeting in Madrid with dancers performing in a circle.](https://www.youtube.com/watch?v=ihTpd26kQXo) <!-- global-event:608 -->
+
 #### 2021
 
 - **During 2021 (community record)**: Germany enters WJC Nations with Infinity, Neon, ChrizZz, Ravestar and Robber and goes out in the group stage. [The German team’s group-stage submission against Spain.](https://www.youtube.com/watch?v=YerZWRTEbYU) [Its submission against Indonesia.](https://www.youtube.com/watch?v=419a6wgTfks) <!-- global-event:522 -->

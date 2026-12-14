@@ -27,6 +27,7 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2014
 
+- **January 25 (upload)**: [Freddy and Vedr perform a basic Hardjump duo representing Serbia.](https://www.youtube.com/watch?v=bSphFBhJmMo) <!-- global-event:603 -->
 - **August 24 (broadcast)**: [Serbian broadcaster RTS covers the fourth Jumpstyle meeting in its morning programme. The organizing crew dates the broadcast to August 24 and later publishes a separate aftermovie.](https://www.youtube.com/watch?v=uMv_I6W_gsw) [Organizer's aftermovie.](https://www.youtube.com/watch?v=fNVsMibAeX4) <!-- global-event:322 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

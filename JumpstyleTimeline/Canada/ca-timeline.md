@@ -11,6 +11,16 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2009
+
+- **February 21 (upload)**: [A Toronto meeting brings together Melbourne Shuffle and Jumpstyle dancers. The participant who uploaded the film credits Robert for Jumpstyle.](https://www.youtube.com/watch?v=yQiHWABbq3I) <!-- global-event:586 -->
+
+#### 2012
+
+- **July 3 (announced date)**: [A public invitation announces a meeting for Jumpstyle, Hardstyle and Tecktonik at Nathan Phillips Square in Toronto.](https://www.youtube.com/watch?v=kiJ2PTRATTU) <!-- global-event:587 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2017

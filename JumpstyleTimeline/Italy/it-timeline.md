@@ -1141,10 +1141,17 @@
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **June 12 (upload)**: [Jumpstyle Italia’s film of Patrick Jumpen and Dion](https://www.youtube.com/watch?v=coK6LK4yp4g) follows the Dutch dancers from the Colosseum in Rome to St Peter’s Square in Vatican City. The segment in the square begins around 2:50. <!-- global-event:559 -->
+
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
 #### 2010
 
+- **June 7 (upload)**: [Spriz and Rush bring together Italian and Russian Jumpstyle in their collaboration “Magic City”.](https://www.youtube.com/watch?v=lNA02JT6O9I) <!-- global-event:612 -->
 - **December 27**: [The first NHD meeting is held in Genoa, Italy, connecting the country's emerging Jumpstyle crews through an official meeting film.](https://youtu.be/_XpyLydSFzs) <!-- global-event:164 -->
 
 #### 2011
@@ -1163,6 +1170,7 @@
 
 #### 2015
 
+- **March 10 (upload)**: [CrAzY_JuMpER, Break and Monster collaborate on an international Jumpstyle film linking Kazakhstan, Poland and Italy.](https://www.youtube.com/watch?v=Yv7wgwujfIw) <!-- global-event:605 -->
 - **During 2015**: The [2025 community review](global-review.md) records Kuba and Jacopo in Italy taking over organization of the World Jumpstyle League. <!-- global-event:210 -->
 
 ### Internet/Competitive | Instagram/Global Projects Era

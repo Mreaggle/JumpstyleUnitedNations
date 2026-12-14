@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era
+
+#### 2024
+
+- **August 7 (upload)**: [Tries2jump publishes a Jumpstyle film from Chișinău, Moldova, with a solo in front of the Triumphal Arch.](https://www.youtube.com/watch?v=p2MDFH0HAec) <!-- global-event:572 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

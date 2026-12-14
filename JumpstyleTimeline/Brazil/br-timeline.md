@@ -1152,6 +1152,7 @@
 #### 2008
 
 - **January**: Anaobr, Tibirius, Viitiinho, Natin, Iolando and Grilox are names that emerge between this year and the next. Teams like Xtreme - Phodonikus and Drop Jumperz emerge. <!-- global-event:091 -->
+- **June 28 (upload)**: [KayeJumpstyle publishes “Jumpstyle Practice Brazil”, a night practice film whose participants describe themselves as learners.](https://www.youtube.com/watch?v=gR49QdOO5Ag) <!-- global-event:618 -->
 - **July 5**: [A participant records the third Jumpstyle and Hardstyle meeting in Brasília. He dates it to July 5, places it in the parking area of the Nossa Senhora de Fátima church and reports 22 attendees.](https://www.youtube.com/watch?v=guVHTv38jrM) <!-- global-event:334 -->
 - **August 28 (upload)**: [A participant publishes footage of the fifth Jumpstyle and Melbourne Shuffle meeting in Brasília. The description says experienced dancers taught the basic steps to beginners.](https://www.youtube.com/watch?v=m4QiSVwFKEM) <!-- global-event:335 -->
 - **November 2 (upload)**: [A copy of Olympikus's Brazilian commercial featuring Jumpstyle is published online. The upload documents the 2008 advertising campaign; the national meeting remembered by the Brazilian community is separately recorded in 2009.](https://www.youtube.com/watch?v=tXq1O-RtMqs) <!-- global-event:280 -->

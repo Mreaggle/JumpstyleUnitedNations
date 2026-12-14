@@ -38,6 +38,7 @@ This national view is synchronized from sourced records in the Global Timeline.
 #### 2010
 
 - **April 27 (upload)**: [A video titled Jumpforce-Pforzheim in London documents the German crew abroad.](https://www.youtube.com/watch?v=PIZQw6Bb9Bs) <!-- global-event:480 -->
+- **May 9 (upload)**: [International Jump Army publishes a compilation pairing British and American jumpers, with country flags beside the dancers’ names.](https://www.youtube.com/watch?v=facCRE5Ib3Q) <!-- global-event:609 -->
 
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 

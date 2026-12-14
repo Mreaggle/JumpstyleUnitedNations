@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **August 23 (upload)**: [The film “Bulgarian Jumpstyle” credits Den!, Reload and Style3D in a series of solos.](https://www.youtube.com/watch?v=DRPjHnti9I4) <!-- global-event:563 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2021

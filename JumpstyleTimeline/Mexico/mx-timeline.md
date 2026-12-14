@@ -1146,6 +1146,7 @@
 #### 2011
 
 - **February 26 (publication)**: [El Informador profiles Jump Lords in Guadalajara, Mexico. The reporting documents Sunday practice on Avenida Chapultepec since September 2010, learning from YouTube, local filming and an exchange with the German scene.](https://www.informador.mx/Jalisco/Jumpstyle-un-salto-de-internet-a-las-calles-de-la-ciudad-20110226-0198.html) [The video embedded in the report.](https://www.youtube.com/watch?v=jVWWvNR21f0) <!-- global-event:282 -->
+- **November 1 (upload)**: [Dalter Jumper presents members of SJA and MBS in “Love To Dance”, a Mexican Jumpstyle and Shuffle collaboration.](https://www.youtube.com/watch?v=eX0HJdauXmc) <!-- global-event:615 -->
 - **December 7 (upload)**: [AttackSkills Morelia posts footage of its second Jumpstyle and Shuffle meeting in Morelia, Michoacán.](https://www.youtube.com/watch?v=za0rp9UNl0o) <!-- global-event:349 -->
 
 #### 2012

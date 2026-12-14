@@ -1146,6 +1146,7 @@
 #### 2007
 
 - **By October 11**: [The earliest surviving hardjump.lt snapshot documents a Lithuanian Jumpstyle community portal with dedicated event, forum and gallery sections, establishing organized national infrastructure by this date.](https://web.archive.org/web/20071011092338/http://hardjump.lt/) <!-- global-event:084 -->
+- **December 19 (upload)**: [A Lithuanian Christmas dance programme features hip-hop and Jumpstyle performances on stage.](https://www.youtube.com/watch?v=rB4XYVjBPP8) <!-- global-event:611 -->
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 

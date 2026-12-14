@@ -1146,6 +1146,7 @@
 #### 2007
 
 - **May**: The Jumpstyle Polska league is created, and Cebul is the first jumper to gain notoriety, along with Rumun (also known by his DJ name: Freakaz, who made great music for the community) and Queyd, taking part in the first meeting recorded in Poland. <!-- global-event:073 -->
+- **October 15 (upload)**: [A Kraków gathering features solo and duo performances. The uploader identifies Cieply, Watek, Mazur and Yako by their clothing.](https://www.youtube.com/watch?v=cQUpeGorF4o) <!-- global-event:620 -->
 - **During 2007**: The [2025 community review](global-review.md) records Jelle beginning to watch and practise, Styl3dd emerging online and Fantom starting in Poland during the summer; it also preserves the group name "Jumping on hs is a crime", TMF's `NK Jumpen` championship programme and Patje the Legend's association with the `Hopping` move. <!-- global-event:090 -->
 
 ### Internet/Competitive | Random Terminology Era
@@ -1209,6 +1210,7 @@
 
 #### 2015
 
+- **March 10 (upload)**: [CrAzY_JuMpER, Break and Monster collaborate on an international Jumpstyle film linking Kazakhstan, Poland and Italy.](https://www.youtube.com/watch?v=Yv7wgwujfIw) <!-- global-event:605 -->
 - **June 13**: [Owen hosts the first edition of his International Jumpstyle Meeting series in Berlin.](https://www.youtube.com/watch?v=r7A5c__QM6I) [Owen's group choreography film identifies Berlin and the June 13 date.](https://www.youtube.com/watch?v=qCEUGIm6GMw) Dancers attend from Germany, Poland, France, Ukraine and Czechia, with some meeting in person for the first time. Schachti of Germany defeats Shkap of Ukraine in the final of an impromptu live tournament. <!-- global-event:504 -->
 - **Early September**: [The first local Jumpstyle gathering in Tuczępy, Poland, closes the youth project “Skacząc w dorosłość”. Its participant report names visiting dancers from Piekary Śląskie, Katowice, Bielsko-Biała, Kraków and Pabianice; the Piekary youth centre confirms Total Monkey Squad attended.](https://www.tuczepy.pl/asp/pliki/gazeta/glos_nr_14_tuczepy.pdf) [Youth centre record.](https://mdk2.piekary.pl/page/96/) <!-- global-event:283 -->
 

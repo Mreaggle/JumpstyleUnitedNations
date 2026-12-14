@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2009
+
+- **October 25 (upload)**: [XzybiT shares a solo under the title “JumpStyle @Portugal”.](https://www.youtube.com/watch?v=D1xwyilVRvg) <!-- global-event:577 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
 
 #### 2018

@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Random Terminology Era
+
+#### 2008
+
+- **May 9 (upload)**: [A dancer performs Jumpstyle at night on a pedestrian crossing in Malta.](https://www.youtube.com/watch?v=lv9hF7nQExg) <!-- global-event:573 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

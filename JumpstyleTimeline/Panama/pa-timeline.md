@@ -15,6 +15,7 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 #### 2026
 
+- **May 13 (upload)**: [INDIANU JUMPSTYLE posts an outdoor solo and identifies the dancer with Panama.](https://www.youtube.com/watch?v=Zrfubb73z8Q) <!-- global-event:576 -->
 - **June 20 (upload)**: [INDIANU publishes a Jumpstyle performance on a channel named INDIANU JUMPSTYLE. The title identifies Panama.](https://www.youtube.com/watch?v=EfV9ae85RTg) <!-- global-event:386 -->
 
 <!-- JUN:GLOBAL-SYNC:END -->

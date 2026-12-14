@@ -19,6 +19,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
+#### 2016
+
+- **May 21 (upload)**: [ARSEN4K publishes a film of a 5JZ Team Jumpstyle meeting in Ecuador.](https://www.youtube.com/watch?v=Q_l2Mhwo_o0) <!-- global-event:589 -->
+
 #### 2019
 
 - **July 5 (upload)**: [A dancer publishes a video titled Jumpstyle – Ecuador and describes it as Hardstyle and Jumpstyle.](https://www.youtube.com/watch?v=2bc62MJw9L4) <!-- global-event:371 -->

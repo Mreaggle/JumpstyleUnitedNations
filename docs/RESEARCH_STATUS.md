@@ -1,6 +1,8 @@
 # Research Status
 
-Last reviewed: 2026-12-07
+Last reviewed: 2026-12-14
+
+[December 14 global review and country ledger](GLOBAL_REVIEW_2026-12-14.md) · 624 detailed records, 106 documented entries and 144 open entries.
 
 ## Continental research checklist
 
@@ -12,11 +14,11 @@ Last reviewed: 2026-12-07
 - [x] Europe, fifth follow-up on the 16 pending entries. Checked additional radio logs, regional charts and competition entries. The cruise programme locates Coone’s stage in Mariehamn during the port stop. The set’s tracklist is still open. [Sources and results](EUROPE_RESEARCH.md#follow-up-on-the-remaining-16-entries)
 - [x] Europe, December 1 follow-up on the 16 pending entries. Kosovo and Montenegro gain their first records. [Results and remaining leads](EUROPE_RESEARCH.md#december-1-follow-up-on-the-remaining-16-entries)
 - [x] Europe, December 2 follow-up on all 14 pending entries. Reviewed 567 daily radio logs and cross-checked club listings, festival programmes and release credits. The Monaco broadcast and the 2008 Åland club listing remain leads. [Sources by entry](EUROPE_RESEARCH.md#december-2-follow-up-on-the-remaining-14-entries)
-- [ ] Europe, a record in each country. The European scope has 40 of 46 countries documented. Six countries, seven territories and one supplementary entry await evidence.
+- [ ] Europe, a record in each country. The December 14 review brings Europe to 44 of 46 countries. Liechtenstein, Monaco and seven territories remain open.
 - [x] Americas, initial pass and November 30 follow-up. [Americas research log](AMERICAS_RESEARCH.md)
 - [x] Americas, December 2 dance-first pass. Bermuda, Paraguay and Cuba gained their first records. The regional count is 25 documented entries and 31 in the queue. [Sources and pending entries](AMERICAS_RESEARCH.md#december-2-dance-first-pass-on-the-34-pending-entries)
 - [x] Americas, December 2 follow-up on all 31 entries. Four dance records document Bolivia, El Salvador and Puerto Rico for the first time. The regional count is 28 documented entries and 28 in the queue. [Sources and pending entries](AMERICAS_RESEARCH.md#december-2-follow-up-on-the-remaining-31-entries)
-- [ ] Americas, follow the remaining countries and territories, starting with dance in each entry.
+- [ ] Americas, follow the remaining 27 entries after the Dominican Republic additions on December 14.
 - [ ] Asia. The initial country screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). A dedicated regional pass is pending.
 - [ ] Africa, Oceania and Antarctic entries. The initial screening is recorded in [Round 2](COUNTRY_RESEARCH_ROUND_2.md). Dedicated follow-up is pending.
 

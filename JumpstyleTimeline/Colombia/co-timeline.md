@@ -25,6 +25,10 @@ This national view is synchronized from sourced records in the Global Timeline.
 
 - **September 10**: [Tyco publishes a film titled 1er JumpMeeting Bogotá. His description dates the gathering to September 10 and lists Jumpstyle and Shuffle.](https://www.youtube.com/watch?v=RVykgyaZ6FQ) <!-- global-event:347 -->
 
+#### 2013
+
+- **June 29**: [Lycans Hard Dancers document the Colombia Jumpstyle League in Bogotá. The credits include Nazhul, Lyk4n, Nosiej and Tyco.](https://www.youtube.com/watch?v=hNty8cALtg0) <!-- global-event:604 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2025

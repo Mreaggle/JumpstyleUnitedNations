@@ -1153,7 +1153,15 @@
 
 - **January**: [Chile's "First Summer Meet Up" is preserved by a video published on January 8; because no separate event date is stated, the upload date is used.](https://youtu.be/3MT35IfrKGs) <!-- global-event:190 -->
 
+#### 2015
+
+- **September 6 (upload)**: [Jumpstyle Chile and Hardstyle Shuffle Chile appear in the Winter Together meeting film from Plaza de Maipú.](https://www.youtube.com/watch?v=XIamjfc0q1M) <!-- global-event:613 -->
+
 ### Internet/Competitive | Instagram/Global Projects Era
+
+#### 2016
+
+- **December 17**: [Viña del Mar hosts the second Chilean interregional Jumpstyle championship. Zeal Jumper publishes a selection of battles on December 31.](https://www.youtube.com/watch?v=UuL4cOqgO48) <!-- global-event:614 -->
 
 #### 2019
 

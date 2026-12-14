@@ -1147,6 +1147,7 @@
 
 - **April**: A new internationally visible generation expands the map beyond Europe, including [Dany in Italy](https://youtu.be/RVzg5YvG6k0?si=M6SME41IskQXaMBB), [Walle in Mexico](https://youtu.be/yiLAYlTyR4g?si=SkabFusK1aK4gG9X), [Lauth in Chile](https://youtu.be/1_Z3f4ZFfxQ?si=4LoSb9p35vwbYG1E) and [Cosmic in Indonesia](https://youtu.be/dR5fJsl9dXw?si=5pJfj-LB-1AoaAD8). <!-- global-event:183 -->
 - **April**: The [2025 community review](global-review.md) additionally records Lukier, Sosho, Phantom, Mr. Covin, J*Air, Belir, Shkap, Kamilkadze, Wiewior and Cost in the international generation and notes that Sidejump was fading as a separate Russian category. <!-- global-event:184 -->
+- **October 29 (upload)**: [Reyjumper dedicates a three-year retrospective to Indonesian jumpers and credits Cosmo with introducing him to the dance.](https://www.youtube.com/watch?v=LqKSbDq7IZk) <!-- global-event:623 -->
 
 #### 2013
 

@@ -11,6 +11,12 @@ This national or territorial view is synchronized from sourced records in the Gl
 > Edit the global source and `data/global-event-countries.json`, then run
 > `npm run sync:national`. Do not edit this block manually.
 
+### Internet/Competitive | Polish Ownstyle/Russian Sidejump
+
+#### 2010
+
+- **July 3 (upload)**: [Dancers from Međimurje, Croatia, introduce their Hardjump practice in their first video together.](https://www.youtube.com/watch?v=oGwDvzHg_pI) <!-- global-event:567 -->
+
 ### Internet/Competitive | Internet/Music | Jumpstyle Peace Era
 
 #### 2026

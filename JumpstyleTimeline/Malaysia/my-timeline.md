@@ -1143,6 +1143,11 @@
 
 ### Internet/Competitive | Polish Ownstyle/Russian Sidejump
 
+#### 2009
+
+- **May 21 (upload)**: [The channel yagamiinferno posts a Malaysian Hardjump film credited to HJC and Glowgold.](https://www.youtube.com/watch?v=sR1XnIppg5k) <!-- global-event:574 -->
+- **November 16 (upload)**: [“Battle of asian jumpstyle”](https://www.youtube.com/watch?v=VeGOJMyKje4) pairs Brunei and Malaysia in a video battle. The uploader invites viewers to vote. <!-- global-event:537 -->
+
 #### 2013
 
 - **December**: [A Malaysian Jumpstyle Meeting by Lepax Boyzz Jumpen is preserved by a video published on December 17; because no separate event date is stated, the upload date is used.](https://youtu.be/FjW2o8VJDoU) <!-- global-event:198 -->

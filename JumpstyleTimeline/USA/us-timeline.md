@@ -639,6 +639,7 @@
 #### 2010
 
 - **March 16**: [Dance Generation USA publishes `Binda Jump Style Promo`, documenting Connecticut jumper Binda in the United States; no separate recording date survives, so the YouTube upload date is used.](https://youtu.be/YLgdoXLyab8) <!-- global-event:154 -->
+- **May 9 (upload)**: [International Jump Army publishes a compilation pairing British and American jumpers, with country flags beside the dancers’ names.](https://www.youtube.com/watch?v=facCRE5Ib3Q) <!-- global-event:609 -->
 - **May 21**: [Dance Generation USA publishes Binda's solo film `Illusion!`, preserving another early record of the Connecticut jumper and the American Hardjump scene; the upload date is used because no filming date is stated.](https://youtu.be/wGpCu410u2A) <!-- global-event:159 -->
 - **December 8**: [Los Angeles Hard Jumperz perform a surprise Jumpstyle demonstration at Electro Afternoon 4 in Venice Beach, California; the video credits Hops, Enik, Flash, Fuzer and Force, and the upload date is used because no separate performance date is stated.](https://youtu.be/OEldnGwP0VU) <!-- global-event:162 -->
 

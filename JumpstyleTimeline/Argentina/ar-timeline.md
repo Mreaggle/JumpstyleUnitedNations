@@ -1152,6 +1152,7 @@
 
 #### 2017
 
+- **January 13–17**: [Argentina Hard Dance Generation holds a five-day meeting in Rosario. Ferchii, Braash, Bandicoot and Dacz receive the Jumpstyle credits.](https://www.youtube.com/watch?v=4AB0VaKr0ac) <!-- global-event:607 -->
 - **July 21**: [Argentina Hard Dance Generation holds the first day of its national meet-up at Puerto Madero in Buenos Aires, preserving a multi-day national gathering.](https://youtu.be/1MWGNirsNRg) <!-- global-event:217 -->
 
 ### TikTok/Phantom | Yabujin/RomancePlanet | Gavrax/DayerteQ Era

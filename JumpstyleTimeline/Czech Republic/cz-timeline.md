@@ -1153,6 +1153,7 @@
 
 #### 2013
 
+- **March 2**: [Fresh Gold Jumpers film a Jumpstyle meeting in Prague, with group routines and individual turns.](https://www.youtube.com/watch?v=zksED-ZQ6eM) <!-- global-event:600 -->
 - **June 21**: ["The Republic of Jumpstyle 4: Together in Prague" is published as a Czech community film; because no separate event date is stated, the upload date is used.](https://youtu.be/48b5BNfX94o) <!-- global-event:195 -->
 
 #### 2015

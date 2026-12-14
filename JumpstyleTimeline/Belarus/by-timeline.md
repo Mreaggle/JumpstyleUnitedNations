@@ -13,6 +13,10 @@ This national or territorial view is synchronized from sourced records in the Gl
 
 ### Internet/Competitive | Instagram/Global Projects Era
 
+#### 2016
+
+- **November 12 (upload)**: [FootPrints Community introduces Anor from Belarus in the fifth instalment of its dancer profiles.](https://www.youtube.com/watch?v=wm4ezOnPPsU) <!-- global-event:564 -->
+
 #### 2019
 
 - **December 7 (upload)**: [Anor, a jumper from Belarus, publishes his semifinal entry against Bio' in the seventh edition of IJL UK.](https://www.youtube.com/watch?v=4yHXmLFpfEM) <!-- global-event:333 -->
